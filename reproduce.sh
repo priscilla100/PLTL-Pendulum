@@ -5,7 +5,7 @@
 #   ./artifact/reproduce.sh --verify   Level 1, then Level 2: re-derive every stored correctness flag
 #                                      with the BLACK solver (about 10 min; needs BLACK and the parser)
 #   ./artifact/reproduce.sh --check    Only report which tools are installed (see INSTALL.md)
-# Level 3 (rerunning the models) is ../rebuttal_runs/run_all.sh; see README.md.
+# Level 3 (rerunning the models) is not part of this release; see README.md.
 set -euo pipefail
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 cd "$HERE"

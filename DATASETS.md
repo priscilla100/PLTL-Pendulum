@@ -23,14 +23,14 @@ Nearly all rows are future-only (2 rows use past operators).
 
 | File | Rows | Frozen | Role | When it is used |
 |---|---|---|---|---|
-| `data/original/nl2ltl306_pre_audit.csv` (= `../priscilla_ds/InputData/input_data/nl2ltl_finalized.csv`) | 306 | 2026-09-15 | Sentences and **pre-audit** references | Input to all synthesis before the audit: the frozen pools (July 2026), the one-shot baselines, Compass and the interventions. Those outputs are **re-scored** against the audited references; never score with this file. |
+| `data/original/nl2ltl306_pre_audit.csv` | 306 | 2026-09-15 | Sentences and **pre-audit** references | Input to all synthesis before the audit: the frozen pools (July 2026), the one-shot baselines, Compass and the interventions. Those outputs are **re-scored** against the audited references; never score with this file. |
 | `data/nl2ltl306_corrected.csv` | 306 | 2026-11-28 | Same sentences, **audited** references (equal to `revised_gt` in the manifest on all 306 rows) | Input and reference for every GPU-run arm (E0–E12), December 2026. |
 | `data/nl2ltl306_audit_manifest.json` | 306 | 2026-11-22 (audit review) | Per-row `status`, `original_gt`, `revised_gt`, `changed`, `reason`, `alternative_formulas` | Defines the evaluation set for every table. Determinate = status not `AMBIGUOUS*`/`EXCLUDED*` → **248 rows** (219 KEEP, 9 CORRECTED, 12 intentional-convention, 6 models-wrong, 2 intentional-challenge). Ambiguous 56, excluded 2. Convention set = 14 rows (convention + challenge). Changed among determinate rows: 48 (the robustness table). |
 | `data/nl2ltl_finalized_determinate_248.csv` | 248 | 2026-11-22 | The 248 determinate rows with audited references and an `id` column | Convenience copy of the evaluation set. |
 | `data/gt_corrections_post_audit.json` | — | 2026-07-28 → 2026-11-22 | Reference corrections made after the first audit, including n062 (unsatisfiable reference) | Audit provenance (§ audit, App. audit). |
 | `data/audit/audit_*.csv` | 306 / 56 / 39 / 14 / 46 / 2 | 2026-11-22 | The paper's supplementary audit tables: all rows, ambiguous, bare-“if”, convention, corrections, excluded | Released with the paper; source of the audit figures. |
 
-Superseded, **do not use**: `../priscilla_ds/nl2ltl306_audit_manifest.pre_review_2026-11-22.json`
+Superseded, **do not use**: `nl2ltl306_audit_manifest.pre_review_2026-11-22.json` (not included)
 (258 determinate rows, the ICLR version), and the **303-row anchor** (306 minus parse-repaired
 n014/n017/n234, pre-audit references), which the appendix cites only for continuity with earlier
 numbers.
@@ -64,13 +64,13 @@ Raw sources stay in the repository: `../rebuttal_runs/data/fret_casestudies/` (F
 | Data | File | Rows | Status |
 |---|---|---|---|
 | PURE annotation pool | `../rebuttal_runs/data/pure_corpus/{pool,sample_320,annotation_template}.csv` | 788 / 315 / 315 | Sampling frame for PURE-30. No references beyond PURE-30. |
-| Textbook corpus | `../priscilla_ds/InputData/input_data/textbook_data.csv` (99 temporal rows → E3b) | 140 | Ran only in the 4-row smoke test of the GPU run, not in the full run; no results in the paper. |
+| Textbook corpus | `textbook_data.csv`, not included (99 temporal rows → E3b) | 140 | Ran only in the 4-row smoke test of the GPU run, not in the full run; no results in the paper. |
 | VLTL-Bench | fetched at commit `383baea` by `../rebuttal_runs/datasets/build_vltl.py` (E3) | — | Opt-in only, not run: templated, AI-generated. Cited in related work only. |
 
 ## 4. In the repository but unrelated to this paper
 
 `../test_inputs_ground_truth.txt` (internal agent development set, 994 lines),
-`../priscilla_ds/InputData/input_data/{past_ltl,past_ast,nl2pl*,wff*,trace_ast*,ast_test,textbook_test}.csv`:
+`{past_ltl,past_ast,nl2pl*,wff*,trace_ast*,ast_test,textbook_test}.csv`:
 earlier projects and parser tests. None feeds a number in the paper.
 
 ## 5. Timeline

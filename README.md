@@ -1,4 +1,4 @@
-# Coverage vs. Selection in NL-to-LTL Translation
+# Artifact: Coverage vs. Selection in NL-to-LTL Translation
 
 This folder holds everything needed to check the paper's numbers: data, frozen candidate pools,
 every per-row output, and scripts that recompute the tables. Datasets are described in full in
@@ -21,10 +21,10 @@ Linux), or follow **[INSTALL.md](INSTALL.md)** step by step.
 |---|---|---|---|
 | 1 Recompute | Every count, interval and test in the paper from stored per-row results | Python 3 (stdlib only) | seconds |
 | 2 Re-score | That every stored `top1_correct` / `any_correct` flag is right, by BLACK equivalence against the reference | BLACK 26.05 LTL solver, the bundled OCaml parser (`cd parser && dune build main.exe`); see INSTALL.md | ≈10 min (laptop; one row, n292, takes BLACK about 4 min) |
-| 3 Rerun | The model runs themselves | NVIDIA GPU (run on a 16 GB Quadro P5000), Ollama 0.40.19, Gemma-4 31B and 12B, BLACK, Docker/Podman (SALT); Codex CLI for fresh synthesis on the real-world sets | ≈4 days on one Quadro P5000 |
+| 3 Rerun | The model runs themselves (pipeline code not included in this release) | NVIDIA GPU (run on a 16 GB Quadro P5000), Ollama 0.40.19, Gemma-4 31B and 12B, BLACK, Docker/Podman (SALT); Codex CLI for fresh synthesis on the real-world sets | ≈4 days on one Quadro P5000 |
 
-Level 3: `../rebuttal_runs/setup_linux_gpu.sh`, then `../rebuttal_runs/run_all.sh --check` and
-`../rebuttal_runs/run_all.sh` (resumable, smoke-tests first; see `../rebuttal_runs/README.md`).
+Level 3 needs the pipeline and experiment runner, which are not part of this release; the
+settings below record how the stored outputs were produced.
 Decoding is seeded (`PENDULUM_OLLAMA_SEED`, default 7; temperature 0) and GGUF weights honor the seed, so repeated passes give
 identical outputs (checked: `E0_paraphrase_r1` = `r2`). Other GPUs or Ollama versions may move a few rows.
 
@@ -91,12 +91,12 @@ decoding seed. They are not rerun; their stored outputs are re-scored against th
   failing; set a larger value to decide them.
 - BLACK has no weak until and groups unbracketed `&`/`->` differently from the benchmark, so
   `rescore.py` re-prints every formula fully bracketed with `W`, `R`, `T` rewritten
-  (as in `../rust/src/analysis/black_solver.rs`). Calling BLACK on raw strings gives wrong verdicts.
+  (as the pipeline's own solver interface does). Calling BLACK on raw strings gives wrong verdicts.
 
 ## Licenses
 
 Our code (scripts, parser, setup) and our data (audit labels, corrected references, manifest,
 candidate pools and per-row results) are released under **Apache-2.0** (`LICENSE.txt`).
-<!-- Third-party material keeps its own license: BLACK (MIT, installed separately, not included),
+Third-party material keeps its own license: BLACK (MIT, installed separately, not included),
 NASA FRET case studies (Apache-2.0). **To confirm before release:** the terms of DS_tricky
-(Greenman et al., 2022) and PURE (Ferrari et al., 2017), whose sentences are included in `data/`. -->
+(Greenman et al., 2022) and PURE (Ferrari et al., 2017), whose sentences are included in `data/`.

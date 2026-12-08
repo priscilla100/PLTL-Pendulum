@@ -85,11 +85,7 @@ Then:
 
 ## 4. Rerunning the models (Level 3)
 
-Level 3 needs the full code repository, not just this folder. On Linux with an NVIDIA GPU,
-`rebuttal_runs/setup_linux_gpu.sh` installs everything above plus Ollama, the Gemma-4 31B and
-12B weights, Docker or Podman (for the SALT compiler) and the Rust tool server, then
-`rebuttal_runs/run_all.sh --check` and `rebuttal_runs/run_all.sh` run all experiments
-(resumable). See `rebuttal_runs/README.md`. We used Ubuntu, one 16 GB Quadro P5000 and
-Ollama 0.40.19; the full run took about 115 hours. Codex CLI (paid) is only needed to
-regenerate the real-world candidate pools; the stored pools in `pools/` and `data/` make
-this unnecessary.
+Level 3 needs the pipeline and experiment runner, which are not part of this release. For the
+record, the stored outputs were produced on Ubuntu with one 16 GB Quadro P5000, Ollama 0.40.19
+and the Gemma-4 31B and 12B GGUF weights (seed 7, temperature 0); the full run took about
+115 hours. Levels 1 and 2 check every number without rerunning anything.
