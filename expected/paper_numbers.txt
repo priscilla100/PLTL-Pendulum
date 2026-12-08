@@ -1,0 +1,81 @@
+
+== Configurations (VM)
+Codex + 31B: n=248 cov 232 (93.5% [89.8,96.0]) sel 219 (88.3% [83.7,91.7]) gap 13 (5.2 pts) | coverage@k 88.3, 91.1, 93.1, 93.5, 93.5
+Codex + 12B: n=248 cov 232 (93.5% [89.8,96.0]) sel 214 (86.3% [81.5,90.0]) gap 18 (7.3 pts) | coverage@k 86.3, 89.1, 93.1, 93.5, 93.5
+Gemma + 31B: n=247 cov 216 (87.4% [82.7,91.0]) sel 194 (78.5% [73.0,83.2]) gap 22 (8.9 pts) | coverage@k 78.5, 83.0, 87.0, 87.4, 87.4
+Gemma + 12B: n=247 cov 221 (89.5% [85.0,92.7]) sel 192 (77.7% [72.1,82.5]) gap 29 (11.7 pts) | coverage@k 77.7, 82.6, 88.3, 88.7, 89.5
+31B vs 12B (Codex pool): n=248 219 vs 214 b=5 c=0 p=0.062
+
+== Repeats
+E0_paraphrase_r1 vs E0_paraphrase_r2: n=248 219 vs 219 b=0 c=0 p=1.000
+E0_solver_r1 vs E0_solver_r2: n=248 220 vs 220 b=0 c=0 p=1.000
+E0b_12b_paraphrase vs E0b_12b_solver: n=248 214 vs 218 b=3 c=7 p=0.344
+
+== Robustness: corrected vs unchanged references
+Codex + 31B: changed 87.5 / 83.3 gap 4.2 (n=48) | unchanged 95.0 / 89.5 gap 5.5 (n=200)
+Codex + 12B: changed 87.5 / 81.2 gap 6.2 (n=48) | unchanged 95.0 / 87.5 gap 7.5 (n=200)
+Gemma + 31B: changed 81.2 / 68.8 gap 12.5 (n=48) | unchanged 88.9 / 80.9 gap 8.0 (n=199)
+Gemma + 12B: changed 89.6 / 68.8 gap 20.8 (n=48) | unchanged 89.4 / 79.9 gap 9.5 (n=199)
+
+== Gap rows (headline)
+n055 VALID (intentional-convention) rank 2  returned 'G (((x1 | x2) | x3) -> F G x4)'  correct '(((x1 | x2) | x3) -> F G x4)'  gt '(x1 | x2 | x3) -> F G(x4)'
+n072 CORRECTED                    rank 3  returned 'G (x1 U F !x2)'  correct 'G (x1 U !x2)'  gt 'G(x1 U !x2)'
+n103 KEEP                         rank 3  returned '(x2 U x1)'  correct '(G x2 & F x1)'  gt 'F(x1) & G(x2)'
+n137 KEEP                         rank 3  returned 'F (a & b)'  correct '(F a & F b)'  gt 'F(a) & F(b)'
+n154 VALID (intentional-convention) rank 4  returned 'G (x1 -> (x2 U (x3 & x4)))'  correct '(x1 -> X (x2 U (x3 & x4)))'  gt 'x1 -> X(x2 U (x3 & x4))'
+n155 INTENTIONAL-CHALLENGE        rank 2  returned 'G (x1 -> F !x1)'  correct '(x1 -> F !x1)'  gt 'F(x1 -> F(!x1))'
+n170 KEEP                         rank 3  returned '(r -> b)'  correct '(F r -> G b)'  gt 'F(r) -> G(b)'
+n184 VALID (intentional-convention) rank 2  returned 'G (x1 -> F x2)'  correct '(x1 -> F x2)'  gt 'x1 -> F(x2)'
+n185 VALID (intentional-convention) rank 2  returned 'G (x1 -> F x2)'  correct '(x1 -> F x2)'  gt 'x1 -> F(x2)'
+n187 VALID (intentional-convention) rank 2  returned 'G (x1 -> (x2 U x3))'  correct '(x1 -> (x2 U x3))'  gt 'x1 -> (x2 U x3)'
+n189 VALID (intentional-convention) rank 2  returned 'G (x1 -> (x2 U x3))'  correct '(x1 -> (x2 U x3))'  gt 'x1 -> (x2 U x3)'
+n208 KEEP                         rank 3  returned 'G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2))'  correct 'G (((x1 & x2) & x3) -> (x2 U x4))'  gt 'G (x1 & x2 & x3 -> (x2 U x4))'
+n252 VALID (intentional-convention) rank 2  returned 'G (x1 -> X x1)'  correct '(x1 -> X x1)'  gt 'x1 -> X(x1)'
+ranks: Counter({2: 7, 3: 5, 4: 1})
+convention/challenge: rows 14 cov 12 sel 4 gap 8
+other: rows 234 cov 220 sel 215 gap 5
+gap in all four configs: ['n055', 'n154', 'n155', 'n185', 'n187', 'n189', 'n252'] ['VALID (intentional-convention)', 'VALID (intentional-convention)', 'INTENTIONAL-CHALLENGE', 'VALID (intentional-convention)', 'VALID (intentional-convention)', 'VALID (intentional-convention)', 'VALID (intentional-convention)']
+
+== Bare-'if' split (headline outcomes)
+one-time: 26 rows  correct 17  gap 8 ['n055', 'n155', 'n170', 'n184', 'n185', 'n187', 'n189', 'n252']  not covered 1
+G: 13 rows  correct 10  gap 0 []  not covered 3
+gap rows by reference reading: Counter({'one-time': 11, 'G': 2})
+
+== Evidence arms (paired vs headline paraphrase judge, and vs solver base)
+E0_solver_r1: n=248 cov 232 sel 220 | vs E0_paraphrase: n=248 220 vs 219 b=2 c=1 p=1.000 | vs E0_solver: net +0
+E1_first_candidate: n=248 cov 231 sel 214 | vs E0_paraphrase: n=248 214 vs 219 b=2 c=7 p=0.180 | vs E0_solver: net -6
+E1_solver_tnl: n=248 cov 232 sel 220 | vs E0_paraphrase: n=248 220 vs 219 b=2 c=1 p=1.000 | vs E0_solver: net +0
+E1_solver_tnlonly: n=248 cov 232 sel 220 | vs E0_paraphrase: n=248 220 vs 219 b=3 c=2 p=1.000 | vs E0_solver: net +0
+E1_solver_disttrace: n=248 cov 232 sel 220 | vs E0_paraphrase: n=248 220 vs 219 b=2 c=1 p=1.000 | vs E0_solver: net +0
+E7_explain: n=248 cov 232 sel 220 | vs E0_paraphrase: n=248 220 vs 219 b=2 c=1 p=1.000 | vs E0_solver: net +0
+E7_dist_explain: n=248 cov 232 sel 219 | vs E0_paraphrase: n=248 219 vs 219 b=2 c=2 p=1.000 | vs E0_solver: net -1
+E2_convention_paraphrase: n=248 cov 232 sel 217 | vs E0_paraphrase: n=248 217 vs 219 b=4 c=6 p=0.754 | vs E0_solver: net -3
+E2_convention_solver: n=248 cov 232 sel 218 | vs E0_paraphrase: n=248 218 vs 219 b=5 c=6 p=1.000 | vs E0_solver: net -2
+E2_convention_paraphrase on convention rows: sel 7 vs headline 4; other rows: 210 vs 215
+E2_convention_solver on convention rows: sel 7 vs headline 4; other rows: 211 vs 215
+
+== Five-source pool (E6)
+vote: n/cov/sel (248, 241, 220)
+judge paraphrase: n/cov/sel (246, 237, 211)
+judge solver: n/cov/sel (246, 237, 200)
+judge paraphrase vs vote: n=246 211 vs 218 b=6 c=13 p=0.167
+judge solver vs judge paraphrase: n=246 200 vs 211 b=4 c=15 p=0.019
+judge paraphrase vs headline: n=246 211 vs 217 b=3 c=9 p=0.146
+vote vs headline: n=248 220 vs 219 b=6 c=5 p=1.000
+
+== Real-world sets
+pure15/first_candidate: n=15 cov 4 (26.7% [10.9,52.0]) sel 3 (20.0% [7.0,45.2]) gap 1
+pure15/paraphrase: n=15 cov 6 (40.0% [19.8,64.3]) sel 3 (20.0% [7.0,45.2]) gap 3
+pure15/solver: n=15 cov 6 (40.0% [19.8,64.3]) sel 3 (20.0% [7.0,45.2]) gap 3
+pure15/first_candidate_published: n=14 cov 3 (21.4% [7.6,47.6]) sel 2 (14.3% [4.0,39.9]) gap 1
+pure15/paraphrase_published: n=14 cov 5 (35.7% [16.3,61.2]) sel 2 (14.3% [4.0,39.9]) gap 3
+pure15/solver_published: n=14 cov 5 (35.7% [16.3,61.2]) sel 2 (14.3% [4.0,39.9]) gap 3
+  pure15 paraphrase vs solver: n=15 3 vs 3 b=0 c=0 p=1.000
+pure30/first_candidate: n=31 cov 12 (38.7% [23.7,56.2]) sel 12 (38.7% [23.7,56.2]) gap 0
+pure30/paraphrase: n=31 cov 18 (58.1% [40.8,73.6]) sel 12 (38.7% [23.7,56.2]) gap 6
+pure30/solver: n=31 cov 18 (58.1% [40.8,73.6]) sel 12 (38.7% [23.7,56.2]) gap 6
+  pure30 paraphrase vs solver: n=31 12 vs 12 b=0 c=0 p=1.000
+fret/first_candidate: n=32 cov 10 (31.2% [18.0,48.6]) sel 9 (28.1% [15.6,45.4]) gap 1
+fret/paraphrase: n=32 cov 16 (50.0% [33.6,66.4]) sel 10 (31.2% [18.0,48.6]) gap 6
+fret/solver: n=32 cov 16 (50.0% [33.6,66.4]) sel 10 (31.2% [18.0,48.6]) gap 6
+  fret paraphrase vs solver: n=32 10 vs 10 b=0 c=0 p=1.000

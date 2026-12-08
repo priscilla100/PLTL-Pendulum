@@ -1,0 +1,364 @@
+dataset,arm,row_id,rank,returned,reference,nl
+agreement,E6_agreement_vote,n010,2,G (x1 -> F (x2 | X !x3)),G(x1 -> (F(x2) | X(!x3))),"Every time x1 is true, eventually x2 is true or the next x3 is false"
+agreement,E6_agreement_vote,n027,2,G ((!x1 & !x3) -> x2),(!x1 & !x3) -> G(x2),x2 always holds if x1 and x3 do not hold
+agreement,E6_agreement_vote,n029,2,(x1 -> (!x2 & Y x2)),G(x1 -> (Y(x2) & !x2)),"If x1 is true, then x2 must have just transitioned from true to false."
+agreement,E6_agreement_vote,n035,3,F G ((!x2 & !x3) -> x1),F(!x2 & !x3 -> G(x1)),It is eventually true that x1 is always true when x2 and x3 false.
+agreement,E6_agreement_vote,n042,2,(x1 U (O x2 & O x3)),x1 U (x2 & x3),x1 is always true until both x2 and x3 once to be true.
+agreement,E6_agreement_vote,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+agreement,E6_agreement_vote,n057,3,(x1 & G (X x1 <-> !x1)),G((x1 U !x1) & (!x1 U x1)),x1 repeated flips truth values (goes from true to false and back again forever)
+agreement,E6_agreement_vote,n147,4,G !F (p & F (p & F p)),!F(p & X(F(p & X(F(p))))),an event has to occur at most 2 times in the future.
+agreement,E6_agreement_vote,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+agreement,E6_agreement_vote,n181,2,!(G x1 & G !x2),!(G(F(x1)) & G(!x2)),"it is not the case that the system continually re-sends a request, but never sees it completed"
+agreement,E6_agreement_vote,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+agreement,E6_agreement_vote,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+agreement,E6_agreement_vote,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+agreement,E6_agreement_vote,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+agreement,E6_agreement_vote,n194,4,G (x1 -> (!x2 U x3)),G(x1 -> (!x2 W x3)),"If the door is locked, it will not open until someone unlocks it"
+agreement,E6_agreement_vote,n211,3,G (x1 -> F x2),G (x1 -> X(x2)),"If a TSAFE command is sent to an aircraft, controller/AutoResolver should then hand off the control of this aircraft"
+agreement,E6_agreement_vote,n223,2,G ((X x1 <-> x2) & (x2 <-> X !x2)),G(X(x1) <-> (x2 <-> X(!x2))),it is always the case that in the next state x1 is true if and only if x2 is true if and only if in the next state x2 is false
+agreement,E6_agreement_vote,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+agreement,E6_agreement_vote,n260,2,G ((x1 -> X x1) & (X x1 -> X X x1)),(x1 -> X(x1)) & (X(x1) -> X(X(x1))),if x1 is true then in the next state x1 is true and if in the next state x1 is true then it is the case that in the state after the next state x1 is true
+agreement,E6_agreement_vote,n266,3,G (X X x1 -> x2),G(X(X(X(x1))) -> x2),it is always the case that if the state after the next state after the next state x1 is true then x2 is true
+agreement,E6_agreement_vote,n282,2,(G ((x1 & !x2) & (x1 -> !x2)) -> G !x2),G(x1 & !x2),it is always the case that x1 is true and x2 is false and if x1 is true x2 cannot be true in the same state then it is always the case that x2 is false
+agreement,E6_judge_paraphrase,n019,2,(((x1 <-> X X X x1) & (X x1 <-> X X X X x1)) & (X X x1 <-> X X X X X x1)),G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1))))),The pattern of true and false of x1 in the first 3 entries repeats.
+agreement,E6_judge_paraphrase,n027,3,G ((!x1 & !x3) -> x2),(!x1 & !x3) -> G(x2),x2 always holds if x1 and x3 do not hold
+agreement,E6_judge_paraphrase,n035,3,F G ((!x2 & !x3) -> x1),F(!x2 & !x3 -> G(x1)),It is eventually true that x1 is always true when x2 and x3 false.
+agreement,E6_judge_paraphrase,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+agreement,E6_judge_paraphrase,n057,5,G (x1 <-> X !x1),G((x1 U !x1) & (!x1 U x1)),x1 repeated flips truth values (goes from true to false and back again forever)
+agreement,E6_judge_paraphrase,n059,2,G (((x1 & x2) & x3) -> F G ((x1 & x2) & x3)),(x1 & x2 & x3) -> F(G(x1 & x2 & x3)),"if x2 is true and x1 is true and x3 is true, then it eventually holds that x1 and x2 and x3 are alwa"
+agreement,E6_judge_paraphrase,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+agreement,E6_judge_paraphrase,n103,5,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+agreement,E6_judge_paraphrase,n133,3,!F (a & X F (a & X F a)),!F(!a & X(F(!a & X(F(!a))))),not a holds at most two timestamps
+agreement,E6_judge_paraphrase,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+agreement,E6_judge_paraphrase,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+agreement,E6_judge_paraphrase,n170,3,G (r -> b),F(r) -> G(b),"if any r, then all b"
+agreement,E6_judge_paraphrase,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+agreement,E6_judge_paraphrase,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+agreement,E6_judge_paraphrase,n186,2,G (x1 -> x2),x1 -> x2,if you win a lottery then you are rich
+agreement,E6_judge_paraphrase,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+agreement,E6_judge_paraphrase,n188,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if one is born then the person is alive until the person is dead
+agreement,E6_judge_paraphrase,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+agreement,E6_judge_paraphrase,n194,5,G (x1 -> (!x2 U x3)),G(x1 -> (!x2 W x3)),"If the door is locked, it will not open until someone unlocks it"
+agreement,E6_judge_paraphrase,n208,5,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+agreement,E6_judge_paraphrase,n211,5,G (x1 -> F x2),G (x1 -> X(x2)),"If a TSAFE command is sent to an aircraft, controller/AutoResolver should then hand off the control "
+agreement,E6_judge_paraphrase,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+agreement,E6_judge_paraphrase,n266,3,G (X X x1 -> x2),G(X(X(X(x1))) -> x2),it is always the case that if the state after the next state after the next state x1 is true then x2
+agreement,E6_judge_paraphrase,n268,5,G (!X x1 -> X x1),G(X(!x1) -> x1),it is always the case that if in the next state x1 is false then x1 is true
+agreement,E6_judge_paraphrase,n282,3,(G ((x1 & !x2) & (x1 -> !x2)) -> G !x2),G(x1 & !x2),it is always the case that x1 is true and x2 is false and if x1 is true x2 cannot be true in the sam
+agreement,E6_judge_paraphrase,n301,2,G (x1 -> X X X x1),x1 -> X(X(X(x1))),"If the engine is on, the engine will be on 3 states from now"
+agreement,E6_judge_solver,n009,3,(x1 -> G (x2 W !x3)),x1 -> G(x2 U !x3),"If x1, then it is always the case that x2 is true until x3 is false."
+agreement,E6_judge_solver,n019,2,(((x1 <-> X X X x1) & (X x1 <-> X X X X x1)) & (X X x1 <-> X X X X X x1)),G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1))))),The pattern of true and false of x1 in the first 3 entries repeats.
+agreement,E6_judge_solver,n027,3,G ((!x1 & !x3) -> x2),(!x1 & !x3) -> G(x2),x2 always holds if x1 and x3 do not hold
+agreement,E6_judge_solver,n034,3,(F (x1 & F (x1 & G !x1)) & G !(x1 & F (x1 & F x1))),!x1 U (x1 & X (!x1 U (x1 & X G !x1))),x1 is true exactly twice
+agreement,E6_judge_solver,n035,3,F G ((!x2 & !x3) -> x1),F(!x2 & !x3 -> G(x1)),It is eventually true that x1 is always true when x2 and x3 false.
+agreement,E6_judge_solver,n042,3,((x1 U x2) & (x1 U x3)),x1 U (x2 & x3),x1 is always true until both x2 and x3 once to be true.
+agreement,E6_judge_solver,n051,7,G (((x1 & X x2) | (x2 & X x3)) | (x3 & X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+agreement,E6_judge_solver,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+agreement,E6_judge_solver,n057,5,G (x1 <-> X !x1),G((x1 U !x1) & (!x1 U x1)),x1 repeated flips truth values (goes from true to false and back again forever)
+agreement,E6_judge_solver,n059,2,G (((x1 & x2) & x3) -> F G ((x1 & x2) & x3)),(x1 & x2 & x3) -> F(G(x1 & x2 & x3)),"if x2 is true and x1 is true and x3 is true, then it eventually holds that x1 and x2 and x3 are alwa"
+agreement,E6_judge_solver,n063,3,(G x1 -> (x2 W !x3)),G(x1) -> (x2 U !x3),"If x1 is always true, then x2 will always be true until x3 is false"
+agreement,E6_judge_solver,n081,3,(G !x2 | (x2 W x1)),G(!x2) | (x2 U x1),x2 is never true or x2 is true until x1 is true
+agreement,E6_judge_solver,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+agreement,E6_judge_solver,n142,3,G (a -> (c W b)),G(a -> (c U b)),Globally if a holds then c is true until b.
+agreement,E6_judge_solver,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+agreement,E6_judge_solver,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+agreement,E6_judge_solver,n170,3,G (r -> b),F(r) -> G(b),"if any r, then all b"
+agreement,E6_judge_solver,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+agreement,E6_judge_solver,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+agreement,E6_judge_solver,n186,2,G (x1 -> x2),x1 -> x2,if you win a lottery then you are rich
+agreement,E6_judge_solver,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+agreement,E6_judge_solver,n188,4,G (x1 -> (x2 W x3)),x1 -> (x2 U x3),if one is born then the person is alive until the person is dead
+agreement,E6_judge_solver,n189,4,G (x1 -> (x2 W x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+agreement,E6_judge_solver,n199,3,G (((x1 & x2) & x3) -> (x2 W x4)),G((x1 & x2 & x3) -> (x2 U x4)),An upward going lift at the second floor keeps going up if a passenger requests the fifth floor
+agreement,E6_judge_solver,n208,5,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+agreement,E6_judge_solver,n211,3,G (x1 -> F x2),G (x1 -> X(x2)),"If a TSAFE command is sent to an aircraft, controller/AutoResolver should then hand off the control "
+agreement,E6_judge_solver,n235,3,F (x2 -> X (!x2 U (x1 & x3))),F(x2 -> (!x2 U (x1 & x3))),eventually if x2 is true then x2 is false until x1 and x3 are true
+agreement,E6_judge_solver,n243,3,G (x1 -> (x1 W !x1)),F((x1) -> G((x1) U (!x1))),eventually if x1 is true then always x1 is true until x1 is false
+agreement,E6_judge_solver,n245,3,G X x1,G(F(X(x1))),it is always the case thate eventually in the next state x1 will be true
+agreement,E6_judge_solver,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+agreement,E6_judge_solver,n255,5,G ((x1 -> (x1 W !x1)) & (!x1 -> (!x1 W x1))),G(x1 U !x1 & !x1 U x1),it is always the case that x1 is true until x1 is flase and x1 is false until x1 is true
+agreement,E6_judge_solver,n259,2,G ((x1 & x2) -> (X x3 & X X !x3)),(x1 & x2) -> (X(x3) & X(X(!x3))),if x1 and x2 are true then in the next state x3 is true and in the state after the next state x3 is 
+agreement,E6_judge_solver,n261,2,G (x1 -> F (x2 U !x1)),x1 -> F(x2 U !x1),if x1 is true then eventually x2 is true until x1 is false
+agreement,E6_judge_solver,n266,5,G (X X X x1 -> X X X x2),G(X(X(X(x1))) -> x2),it is always the case that if the state after the next state after the next state x1 is true then x2
+agreement,E6_judge_solver,n268,5,G (!X x1 -> X x1),G(X(!x1) -> x1),it is always the case that if in the next state x1 is false then x1 is true
+agreement,E6_judge_solver,n281,3,(X x1 -> X X X x2),X(x1 -> X(X(X(x2)))),in the next state if x1 is true then in the state after the next state after the next state x2 is tr
+agreement,E6_judge_solver,n301,2,G (x1 -> X X X x1),x1 -> X(X(X(x1))),"If the engine is on, the engine will be on 3 states from now"
+fret,first_candidate,fret_fsm_013,2,G ((x3 & x4) -> F x2),(G (((x1 & x3) & x4) -> x2)),The sensor shall change states from TRANSITION to NOMINAL when the autopilot is requesting support (request) and the autopilot reports the correct active mode (mode)
+fret,paraphrase,fret_fsm_002,4,G (x3 -> F x2),(G ((x3 & x1) -> x2)),The autopilot shall change states from TRANSITION to STANDBY when the pilot is in control (standby).
+fret,paraphrase,fret_fsm_005,4,G (x3 -> F x2),(G ((x1 & x3) -> x2)),The autopilot shall change states from NOMINAL to STANDBYwhen the pilot is in control (standby).
+fret,paraphrase,fret_fsm_011v1,4,G ((x1 & !x3) -> F x2),(G ((x1 & (! x3)) -> x2)),The sensor shall change states from NOMINAL to TRANSITION when the autopilot is not requesting suppo
+fret,paraphrase,fret_reg_006,2,x1,(G x1),The Inner Loop Roll Regulator Shall not command transient changes in angular roll acceleration great
+fret,paraphrase,fret_reg_007,2,x1,(G x1),The Inner Loop Pitch Regulator Shall not command transient changes in angular pitch acceleration gre
+fret,paraphrase,fret_ap_000,4,G x2,(G (x1 -> x2)),The altitude hold autopilot shall maintain altitude within 35 feet of the initial condition.
+fret,solver,fret_fsm_002,4,G (x3 -> F x2),(G ((x3 & x1) -> x2)),The autopilot shall change states from TRANSITION to STANDBY when the pilot is in control (standby).
+fret,solver,fret_fsm_005,4,G (x3 -> F x2),(G ((x1 & x3) -> x2)),The autopilot shall change states from NOMINAL to STANDBYwhen the pilot is in control (standby).
+fret,solver,fret_fsm_011v1,4,G ((x1 & !x3) -> F x2),(G ((x1 & (! x3)) -> x2)),The sensor shall change states from NOMINAL to TRANSITION when the autopilot is not requesting suppo
+fret,solver,fret_reg_006,2,x1,(G x1),The Inner Loop Roll Regulator Shall not command transient changes in angular roll acceleration great
+fret,solver,fret_reg_007,2,x1,(G x1),The Inner Loop Pitch Regulator Shall not command transient changes in angular pitch acceleration gre
+fret,solver,fret_ap_000,4,G x2,(G (x1 -> x2)),The altitude hold autopilot shall maintain altitude within 35 feet of the initial condition.
+nl2ltl306,E0_paraphrase_r1,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0_paraphrase_r1,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E0_paraphrase_r1,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0_paraphrase_r1,n137,3,F (a & b),F(a) & F(b),Both a and b hold eventually.
+nl2ltl306,E0_paraphrase_r1,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0_paraphrase_r1,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0_paraphrase_r1,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E0_paraphrase_r1,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0_paraphrase_r1,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0_paraphrase_r1,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0_paraphrase_r1,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E0_paraphrase_r1,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E0_paraphrase_r1,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0_paraphrase_r2,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0_paraphrase_r2,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E0_paraphrase_r2,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0_paraphrase_r2,n137,3,F (a & b),F(a) & F(b),Both a and b hold eventually.
+nl2ltl306,E0_paraphrase_r2,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0_paraphrase_r2,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0_paraphrase_r2,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E0_paraphrase_r2,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0_paraphrase_r2,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0_paraphrase_r2,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0_paraphrase_r2,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E0_paraphrase_r2,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E0_paraphrase_r2,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0_solver_r1,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E0_solver_r1,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0_solver_r1,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0_solver_r1,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0_solver_r1,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0_solver_r1,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E0_solver_r1,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0_solver_r1,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0_solver_r1,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0_solver_r1,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E0_solver_r1,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E0_solver_r1,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0_solver_r2,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E0_solver_r2,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0_solver_r2,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0_solver_r2,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0_solver_r2,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0_solver_r2,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E0_solver_r2,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0_solver_r2,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0_solver_r2,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0_solver_r2,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E0_solver_r2,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E0_solver_r2,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0b_12b_paraphrase,n007,3,G (x1 -> X F x2),G(x1 -> F(x2)),"whenever x1 is true, x2 will be true at some point in the future"
+nl2ltl306,E0b_12b_paraphrase,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0b_12b_paraphrase,n061,3,F G x1,G(F(x1) -> (F(x1) | F(G(x1)))),"If at some point in time, x1 becomes true and stays true, is it always true that x1 eventually becom"
+nl2ltl306,E0b_12b_paraphrase,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E0b_12b_paraphrase,n100,3,x1,F(x1),find science library
+nl2ltl306,E0b_12b_paraphrase,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0b_12b_paraphrase,n137,3,F (a & b),F(a) & F(b),Both a and b hold eventually.
+nl2ltl306,E0b_12b_paraphrase,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0b_12b_paraphrase,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0b_12b_paraphrase,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E0b_12b_paraphrase,n181,3,!(G x1 & G !x2),!(G(F(x1)) & G(!x2)),"it is not the case that the system continually re-sends a request, but never sees it completed"
+nl2ltl306,E0b_12b_paraphrase,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0b_12b_paraphrase,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0b_12b_paraphrase,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0b_12b_paraphrase,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E0b_12b_paraphrase,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E0b_12b_paraphrase,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0b_12b_paraphrase,n302,3,X X F x1,X(X(F(X(x1)))),"After two states have passed, eventually the Engine after these the next state will be on."
+nl2ltl306,E0b_12b_solver,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E0b_12b_solver,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E0b_12b_solver,n061,3,F G x1,G(F(x1) -> (F(x1) | F(G(x1)))),"If at some point in time, x1 becomes true and stays true, is it always true that x1 eventually becom"
+nl2ltl306,E0b_12b_solver,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E0b_12b_solver,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E0b_12b_solver,n131,2,(a -> F b),G (a -> F(b)),If a holds b will eventually hold
+nl2ltl306,E0b_12b_solver,n148,2,!(x1 & x2),G!(x1 & x2),A user cannot join and leave in the same state
+nl2ltl306,E0b_12b_solver,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E0b_12b_solver,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E0b_12b_solver,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E0b_12b_solver,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E0b_12b_solver,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E0b_12b_solver,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E0b_12b_solver,n302,3,X X F x1,X(X(F(X(x1)))),"After two states have passed, eventually the Engine after these the next state will be on."
+nl2ltl306,E12_gemma_pool_12b,n010,3,G (x1 -> F (x2 | X !x3)),G(x1 -> (F(x2) | X(!x3))),"Every time x1 is true, eventually x2 is true or the next x3 is false"
+nl2ltl306,E12_gemma_pool_12b,n019,2,((x1 <-> X X X x1) & ((X x1 <-> X X X X x1) & (X X x1 <-> X X X X X x1))),G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1))))),The pattern of true and false of x1 in the first 3 entries repeats.
+nl2ltl306,E12_gemma_pool_12b,n023,3,G ((x1 & X x1) -> G !X x1),G((x1 & X(x1)) -> X(X(G(!x1)))),"if x1 is true two times in a row, it is never true again."
+nl2ltl306,E12_gemma_pool_12b,n042,4,(x1 U (O x2 & O x3)),x1 U (x2 & x3),x1 is always true until both x2 and x3 once to be true.
+nl2ltl306,E12_gemma_pool_12b,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E12_gemma_pool_12b,n057,3,(G (x1 -> X !x1) & G (!x1 -> X x1)),G((x1 U !x1) & (!x1 U x1)),x1 repeated flips truth values (goes from true to false and back again forever)
+nl2ltl306,E12_gemma_pool_12b,n063,3,(G x1 -> G (x2 W !x3)),G(x1) -> (x2 U !x3),"If x1 is always true, then x2 will always be true until x3 is false"
+nl2ltl306,E12_gemma_pool_12b,n073,5,(F x1 -> F X x2),F(x1) -> F(x1 & X(F(x2))),"If x1 is eventually true, then x2 will be true at some point after."
+nl2ltl306,E12_gemma_pool_12b,n123,3,G (a -> F b),a R b,a releases b
+nl2ltl306,E12_gemma_pool_12b,n133,5,!(F (a & F X a) & F ((a & F X a) & F X X a)),!F(!a & X(F(!a & X(F(!a))))),not a holds at most two timestamps
+nl2ltl306,E12_gemma_pool_12b,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E12_gemma_pool_12b,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E12_gemma_pool_12b,n160,3,(r -> !X b),X(!b) -> r,"r now, if next !b"
+nl2ltl306,E12_gemma_pool_12b,n163,3,(F x1 & G (X x1 -> G !x1)),(!x1) U (x1 & X(G(!x1))),"Red in exactly one state, not necessarily the first"
+nl2ltl306,E12_gemma_pool_12b,n181,3,!(G x1 & G !x2),!(G(F(x1)) & G(!x2)),"it is not the case that the system continually re-sends a request, but never sees it completed"
+nl2ltl306,E12_gemma_pool_12b,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E12_gemma_pool_12b,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E12_gemma_pool_12b,n188,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if one is born then the person is alive until the person is dead
+nl2ltl306,E12_gemma_pool_12b,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E12_gemma_pool_12b,n199,3,G ((x1 & x2) -> (x3 -> X x2)),G((x1 & x2 & x3) -> (x2 U x4)),An upward going lift at the second floor keeps going up if a passenger requests the fifth floor
+nl2ltl306,E12_gemma_pool_12b,n208,3,G ((x1 & (x2 & x3)) -> X x2),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E12_gemma_pool_12b,n226,2,(G (x1 U !x1) & F (!x1 U x1)),G((x1 U !x1) & (F(!x1 U x1)) ),it is always the case that x1 is true until x1 is false and eventually x1 is false until x1 is true
+nl2ltl306,E12_gemma_pool_12b,n228,3,G ((x1 & x2) -> ((x1 & x2) U x3)),G((x1 & x2) U x3),It is always the case that if x1 and x2 are true until at some point x3 becomes true
+nl2ltl306,E12_gemma_pool_12b,n243,3,F (x1 -> G (x1 W !x1)),F((x1) -> G((x1) U (!x1))),eventually if x1 is true then always x1 is true until x1 is false
+nl2ltl306,E12_gemma_pool_12b,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E12_gemma_pool_12b,n253,3,F G ((x1 -> (X x1 & X X !x1)) & (!x1 -> (X !x1 & X X true))),F(G(x1 -> X(x1) & X(X(!x1))) & G(!x1->X(!x1) & X(X(x1)))),eventually it is always the case that if x1 is true then in the next state x1 and in the state after
+nl2ltl306,E12_gemma_pool_12b,n261,3,(x1 -> (F x2 U !x1)),x1 -> F(x2 U !x1),if x1 is true then eventually x2 is true until x1 is false
+nl2ltl306,E12_gemma_pool_12b,n284,2,((x1 -> F !x1) & (!x1 -> F x1)),G((x1 -> F !x1) & (!x1 -> F x1)),if x1 is true then eventually x1 is false and if x1 is false then eventually x1 is true
+nl2ltl306,E12_gemma_pool_12b,n301,2,G (x1 -> X X X x1),x1 -> X(X(X(x1))),"If the engine is on, the engine will be on 3 states from now"
+nl2ltl306,E12_gemma_pool_31b,n010,3,G (x1 -> F (x2 | X !x3)),G(x1 -> (F(x2) | X(!x3))),"Every time x1 is true, eventually x2 is true or the next x3 is false"
+nl2ltl306,E12_gemma_pool_31b,n014,3,G (x2 <-> O !G !x1),G(x2 <-> G(!x1)),Make x2 hold in any and only those states which come after the last state in which x1 holds.
+nl2ltl306,E12_gemma_pool_31b,n019,2,((x1 <-> X X X x1) & ((X x1 <-> X X X X x1) & (X X x1 <-> X X X X X x1))),G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1))))),The pattern of true and false of x1 in the first 3 entries repeats.
+nl2ltl306,E12_gemma_pool_31b,n022,3,(x1 & G (!X x1 & (!X X x1 & X X X x1))),x1 & G(x1 -> X(!x1) & X(X(!x1)) & X(X(X(x1)))),x1 starts true and is true exactly every third state
+nl2ltl306,E12_gemma_pool_31b,n023,3,G ((x1 & X x1) -> G !X x1),G((x1 & X(x1)) -> X(X(G(!x1)))),"if x1 is true two times in a row, it is never true again."
+nl2ltl306,E12_gemma_pool_31b,n042,4,(x1 U (O x2 & O x3)),x1 U (x2 & x3),x1 is always true until both x2 and x3 once to be true.
+nl2ltl306,E12_gemma_pool_31b,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E12_gemma_pool_31b,n057,3,(G (x1 -> X !x1) & G (!x1 -> X x1)),G((x1 U !x1) & (!x1 U x1)),x1 repeated flips truth values (goes from true to false and back again forever)
+nl2ltl306,E12_gemma_pool_31b,n063,3,(G x1 -> G (x2 W !x3)),G(x1) -> (x2 U !x3),"If x1 is always true, then x2 will always be true until x3 is false"
+nl2ltl306,E12_gemma_pool_31b,n073,3,(F x1 -> F X x2),F(x1) -> F(x1 & X(F(x2))),"If x1 is eventually true, then x2 will be true at some point after."
+nl2ltl306,E12_gemma_pool_31b,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E12_gemma_pool_31b,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E12_gemma_pool_31b,n169,3,X X F r,X(X(F(X(r)))),r in 3 or more steps
+nl2ltl306,E12_gemma_pool_31b,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E12_gemma_pool_31b,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E12_gemma_pool_31b,n188,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if one is born then the person is alive until the person is dead
+nl2ltl306,E12_gemma_pool_31b,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E12_gemma_pool_31b,n199,3,G ((x1 & x2) -> (x3 -> X x2)),G((x1 & x2 & x3) -> (x2 U x4)),An upward going lift at the second floor keeps going up if a passenger requests the fifth floor
+nl2ltl306,E12_gemma_pool_31b,n223,3,G X (x1 <-> (x2 <-> X !x2)),G(X(x1) <-> (x2 <-> X(!x2))),it is always the case that in the next state x1 is true if and only if x2 is true if and only if in 
+nl2ltl306,E12_gemma_pool_31b,n226,2,(G (x1 U !x1) & F (!x1 U x1)),G((x1 U !x1) & (F(!x1 U x1)) ),it is always the case that x1 is true until x1 is false and eventually x1 is false until x1 is true
+nl2ltl306,E12_gemma_pool_31b,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E12_gemma_pool_31b,n301,2,G (x1 -> X X X x1),x1 -> X(X(X(x1))),"If the engine is on, the engine will be on 3 states from now"
+nl2ltl306,E1_first_candidate,n007,2,G (x1 -> X F x2),G(x1 -> F(x2)),"whenever x1 is true, x2 will be true at some point in the future"
+nl2ltl306,E1_first_candidate,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E1_first_candidate,n061,2,F G x1,G(F(x1) -> (F(x1) | F(G(x1)))),"If at some point in time, x1 becomes true and stays true, is it always true that x1 eventually becomes true or is it eventually true that x1 is always true?"
+nl2ltl306,E1_first_candidate,n072,2,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E1_first_candidate,n100,2,x1,F(x1),find science library
+nl2ltl306,E1_first_candidate,n103,2,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E1_first_candidate,n137,2,F (a & b),F(a) & F(b),Both a and b hold eventually.
+nl2ltl306,E1_first_candidate,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E1_first_candidate,n181,2,!(G x1 & G !x2),!(G(F(x1)) & G(!x2)),"it is not the case that the system continually re-sends a request, but never sees it completed"
+nl2ltl306,E1_first_candidate,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E1_first_candidate,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E1_first_candidate,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E1_first_candidate,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E1_first_candidate,n196,2,(!x1 W x2),G (x1 -> x2),The saw will not run unless the safety guard is engaged
+nl2ltl306,E1_first_candidate,n223,2,G ((X x1 <-> x2) & (x2 <-> X !x2)),G(X(x1) <-> (x2 <-> X(!x2))),it is always the case that in the next state x1 is true if and only if x2 is true if and only if in the next state x2 is false
+nl2ltl306,E1_first_candidate,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E1_first_candidate,n302,2,X X F x1,X(X(F(X(x1)))),"After two states have passed, eventually the Engine after these the next state will be on."
+nl2ltl306,E1_solver_disttrace,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E1_solver_disttrace,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E1_solver_disttrace,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E1_solver_disttrace,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E1_solver_disttrace,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E1_solver_disttrace,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E1_solver_disttrace,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E1_solver_disttrace,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E1_solver_disttrace,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E1_solver_disttrace,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E1_solver_disttrace,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E1_solver_disttrace,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E1_solver_tnl,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E1_solver_tnl,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E1_solver_tnl,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E1_solver_tnl,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E1_solver_tnl,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E1_solver_tnl,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E1_solver_tnl,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E1_solver_tnl,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E1_solver_tnl,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E1_solver_tnl,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E1_solver_tnl,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E1_solver_tnl,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E1_solver_tnlonly,n025,3,(!(x1 & !x2) U F G x2),(!(x1 & !x2)) U G(x2),"For a while, it is never the case that x1 is true and x2 is false at the same time, but after a cert"
+nl2ltl306,E1_solver_tnlonly,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E1_solver_tnlonly,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E1_solver_tnlonly,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E1_solver_tnlonly,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E1_solver_tnlonly,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E1_solver_tnlonly,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E1_solver_tnlonly,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E1_solver_tnlonly,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E1_solver_tnlonly,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E1_solver_tnlonly,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E1_solver_tnlonly,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E2_convention_paraphrase,n029,2,(x1 -> (!x2 & Y x2)),G(x1 -> (Y(x2) & !x2)),"If x1 is true, then x2 must have just transitioned from true to false."
+nl2ltl306,E2_convention_paraphrase,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E2_convention_paraphrase,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E2_convention_paraphrase,n131,2,(a -> F b),G (a -> F(b)),If a holds b will eventually hold
+nl2ltl306,E2_convention_paraphrase,n137,3,F (a & b),F(a) & F(b),Both a and b hold eventually.
+nl2ltl306,E2_convention_paraphrase,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E2_convention_paraphrase,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E2_convention_paraphrase,n178,2,(x1 -> F x2),G(x1 -> F(x2)),it is the case that if a request is sent then eventually it will be received
+nl2ltl306,E2_convention_paraphrase,n179,2,(x1 -> X x2),G(x1 -> X(x2)),it is the case that if a request is received then next state is for it to be processed
+nl2ltl306,E2_convention_paraphrase,n180,2,(x1 -> F x2),G(x1 -> F(x2)),it is the case that if a request is processed then eventually it will be done
+nl2ltl306,E2_convention_paraphrase,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E2_convention_paraphrase,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E2_convention_paraphrase,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E2_convention_paraphrase,n196,2,(!x1 W x2),G (x1 -> x2),The saw will not run unless the safety guard is engaged
+nl2ltl306,E2_convention_paraphrase,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E2_convention_solver,n029,2,(x1 -> (!x2 & Y x2)),G(x1 -> (Y(x2) & !x2)),"If x1 is true, then x2 must have just transitioned from true to false."
+nl2ltl306,E2_convention_solver,n072,3,G (x1 U F !x2),G(x1 U !x2),it is always true that x1 is true until x2 is eventually False
+nl2ltl306,E2_convention_solver,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E2_convention_solver,n131,2,(a -> F b),G (a -> F(b)),If a holds b will eventually hold
+nl2ltl306,E2_convention_solver,n154,4,G (x1 -> (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E2_convention_solver,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E2_convention_solver,n178,2,(x1 -> F x2),G(x1 -> F(x2)),it is the case that if a request is sent then eventually it will be received
+nl2ltl306,E2_convention_solver,n179,2,(x1 -> X x2),G(x1 -> X(x2)),it is the case that if a request is received then next state is for it to be processed
+nl2ltl306,E2_convention_solver,n180,2,(x1 -> F x2),G(x1 -> F(x2)),it is the case that if a request is processed then eventually it will be done
+nl2ltl306,E2_convention_solver,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E2_convention_solver,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E2_convention_solver,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E2_convention_solver,n196,2,(!x1 W x2),G (x1 -> x2),The saw will not run unless the safety guard is engaged
+nl2ltl306,E2_convention_solver,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E7_dist_explain,n025,3,(!(x1 & !x2) U F G x2),(!(x1 & !x2)) U G(x2),"For a while, it is never the case that x1 is true and x2 is false at the same time, but after a cert"
+nl2ltl306,E7_dist_explain,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E7_dist_explain,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E7_dist_explain,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E7_dist_explain,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E7_dist_explain,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E7_dist_explain,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E7_dist_explain,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E7_dist_explain,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E7_dist_explain,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E7_dist_explain,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E7_dist_explain,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E7_dist_explain,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+nl2ltl306,E7_explain,n051,3,(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)"
+nl2ltl306,E7_explain,n055,2,G (((x1 | x2) | x3) -> F G x4),(x1 | x2 | x3) -> F G(x4),"If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter"
+nl2ltl306,E7_explain,n103,3,(x2 U x1),F(x1) & G(x2),stay on main st and find bookstore
+nl2ltl306,E7_explain,n154,2,G (x1 -> X (x2 U (x3 & x4))),x1 -> X(x2 U (x3 & x4)),"After the button is pressed, the light will turn Red until the elevator arrives at the floor and the"
+nl2ltl306,E7_explain,n155,2,G (x1 -> F !x1),F(x1 -> F(!x1)),"if Red, must have !Red in future"
+nl2ltl306,E7_explain,n170,3,(r -> b),F(r) -> G(b),"if any r, then all b"
+nl2ltl306,E7_explain,n184,2,G (x1 -> F x2),x1 -> F(x2),if you are sad then eventually you will be happy
+nl2ltl306,E7_explain,n185,2,G (x1 -> F x2),x1 -> F(x2),if you send money to your mum then eventually she will receive the money
+nl2ltl306,E7_explain,n187,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you start a lecture then you will talk until the lecture ends
+nl2ltl306,E7_explain,n189,2,G (x1 -> (x2 U x3)),x1 -> (x2 U x3),if you send a requwest then there will be a reply until an acknowledgement is received
+nl2ltl306,E7_explain,n208,3,G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2)),G (x1 & x2 & x3 -> (x2 U x4)),An upwards travelling lift at the second floor does not change its direction when it has passengers 
+nl2ltl306,E7_explain,n252,2,G (x1 -> X x1),x1 -> X(x1),"if x1 is true, x1 must be true in the next state"
+pure,first_candidate,pure14,2,G (d -> (a & (e -> F c))),G(d -> a) & G(e -> F c),All digital messages received by the TCS shall be automatically checked for errors and the errors shall be eventually corrected.
+pure,first_candidate_published,pure03,2,(!d W (r & s)),!d U (r & s),Deregistration of a functional number shall not be carried out until registration of the functional number has been carried out and confirmed as being successful.
+pure,paraphrase,pure02,2,t,Gt,The thermostat shall provide a reading of the current temperature in the space where the thermostat 
+pure,paraphrase,pure07,2,G ((b & c) -> X a),(b & c) -> Xa,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be immediatel"
+pure,paraphrase,pure14,3,G (d -> (a & (e -> F c))),G(d -> a) & G(e -> F c),All digital messages received by the TCS shall be automatically checked for errors and the errors sh
+pure,paraphrase_published,pure02,2,t,Gt,The thermostat shall provide a reading of the current temperature in the space where the thermostat 
+pure,paraphrase_published,pure03,3,(!d W (r & s)),!d U (r & s),Deregistration of a functional number shall not be carried out until registration of the functional 
+pure,paraphrase_published,pure07,2,G ((b & c) -> X a),(b & c) -> Xa,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be immediatel"
+pure,solver,pure02,2,t,Gt,The thermostat shall provide a reading of the current temperature in the space where the thermostat 
+pure,solver,pure07,2,G ((b & c) -> X a),(b & c) -> Xa,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be immediatel"
+pure,solver,pure14,3,G (d -> (a & (e -> F c))),G(d -> a) & G(e -> F c),All digital messages received by the TCS shall be automatically checked for errors and the errors sh
+pure,solver_published,pure02,2,t,Gt,The thermostat shall provide a reading of the current temperature in the space where the thermostat 
+pure,solver_published,pure03,3,(!d W (r & s)),!d U (r & s),Deregistration of a functional number shall not be carried out until registration of the functional 
+pure,solver_published,pure07,2,G ((b & c) -> X a),(b & c) -> Xa,"When a security breach occurs and a contact sensor is set OPEN, the alarm system shall be immediatel"
+pure30,paraphrase,pr009,4,G (x1 -> x3),G((x1 & x2) -> x3),"If the specimen/sample collection record exists, the laboratory result must be linked to the specime"
+pure30,paraphrase,pr011,2,((x1 | x2) -> x3),G((x1 | x2) -> x3),The on board shall be capable of sending train data to the trackside after confirmation by the drive
+pure30,paraphrase,pr022,2,x1,G(x1),The TCS shall be able to store up to 24 hours of payload data. [SSS184] External storage can be util
+pure30,paraphrase,pr024,2,((x1 & x2) -> x3),G ((x1 & x2) -> x3),"If the GSM Release 99 capability and the Immediate Setup 2 feature defined in [EN 301 515, Index [6]"
+pure30,paraphrase,pr032,2,(x1 -> F x2),G (x1 -> F x2),Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defi
+pure30,paraphrase,pr034,2,((x1 -> x3) & (x1 -> x2)),G (x1 -> (x2 & x3)),"Data to enable investigation of accidents need only be stored for at least 24 hours, and shall be ve"
+pure30,solver,pr009,2,(x1 -> (x2 -> x3)),G((x1 & x2) -> x3),"If the specimen/sample collection record exists, the laboratory result must be linked to the specime"
+pure30,solver,pr011,2,((x1 | x2) -> x3),G((x1 | x2) -> x3),The on board shall be capable of sending train data to the trackside after confirmation by the drive
+pure30,solver,pr022,2,x1,G(x1),The TCS shall be able to store up to 24 hours of payload data. [SSS184] External storage can be util
+pure30,solver,pr024,2,((x1 & x2) -> x3),G ((x1 & x2) -> x3),"If the GSM Release 99 capability and the Immediate Setup 2 feature defined in [EN 301 515, Index [6]"
+pure30,solver,pr032,2,(x1 -> F x2),G (x1 -> F x2),Detailed information (as specified in paragraph 3.3 of the Data Item Description DI-IPSC-81433) defi
+pure30,solver,pr034,2,((x1 -> x3) & (x1 -> x2)),G (x1 -> (x2 & x3)),"Data to enable investigation of accidents need only be stored for at least 24 hours, and shall be ve"

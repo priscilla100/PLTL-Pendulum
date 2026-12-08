@@ -1,0 +1,7 @@
+These results were produced on a Linux NVIDIA machine, not the Mac.
+Host: pendulum-macbook   GPU: Quadro P5000   Date: 2026-12-02
+Ollama 0.40.19
+"gemma4:31b-mlx" is an alias of "gemma4:31b" (GGUF) and "gemma4:12b-mlx" of "gemma4:12b".
+The MLX weights the Mac used do not exist on Linux. Treat these runs as a replication on GGUF
+weights: GGUF honors the decoding seed and MLX does not, so run-to-run spread can differ.
+Commit: d02b971883356e827998c997fc5009c22c3fc08c

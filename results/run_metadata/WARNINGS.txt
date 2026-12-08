@@ -1,0 +1,4 @@
+E6_judge_paraphrase: /root/PLTL-MCP/rebuttal_runs/runs/agreement/results/E6_judge_paraphrase.csv: 306 rows, statuses {'OK': 304, 'RANK_ERROR': 2}
+E6_judge_solver: /root/PLTL-MCP/rebuttal_runs/runs/agreement/results/E6_judge_solver.csv: 306 rows, statuses {'OK': 304, 'RANK_ERROR': 2}
+E12_gemma_pool_31b: /root/PLTL-MCP/rebuttal_runs/runs/nl2ltl306/results/E12_gemma_pool_31b.csv: 306 rows, statuses {'OK': 305, 'RANK_ERROR': 1}
+E12_gemma_pool_12b: /root/PLTL-MCP/rebuttal_runs/runs/nl2ltl306/results/E12_gemma_pool_12b.csv: 306 rows, statuses {'OK': 305, 'RANK_ERROR': 1}

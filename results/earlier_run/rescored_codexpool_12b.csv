@@ -1,0 +1,265 @@
+row_id,old_gt,new_gt,candidates,old_top1_correct,old_any_correct,new_rank,new_top1_correct,new_any_correct,flipped
+n000,F(x1 -> G(x2)),F(x1 -> G(x2)),"[""F (x1 -> G x2)"", ""G F (x1 -> G x2)""]",True,True,1,True,True,False
+n001,G(x1 -> (X(!x1) & X(X(x1)))),G(x1 -> (X(!x1) & X(X(x1)))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False
+n002,X(X(X(X(F(x1))))),X(X(X(X(F(x1))))),"[""X X X X F x1"", ""G X X X X F x1""]",True,True,1,True,True,False
+n004,G(x1 -> X(!x1 U x2)),G(x1 -> X(!x1 U x2)),"[""G (x1 -> X (!x1 U x2))"", ""(x1 -> X (!x1 U x2))""]",True,True,1,True,True,False
+n005,F(x1) & G(!x2),F(x1) & G(!x2),"[""(F x1 & G !x2)"", ""G (F x1 & G !x2)""]",True,True,1,True,True,False
+n006,F(x1) -> G(x2),F(x1) -> G(x2),"[""(F x1 -> G x2)"", ""G (F x1 -> G x2)""]",True,True,1,True,True,False
+n007,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> X F x2)"", ""(x1 -> X F x2)"", ""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,True,3,False,True,False
+n009,x1 -> G(x2 U !x3),x1 -> G(x2 U !x3),"[""(x1 -> G (x2 U !x3))"", ""G (x1 -> G (x2 U !x3))""]",True,True,1,True,True,False
+n010,G(x1 -> (F(x2) | X(!x3))),G(x1 -> (F(x2) | X(!x3))),"[""G (x1 -> (F x2 | X !x3))"", ""(x1 -> (F x2 | X !x3))""]",True,True,1,True,True,False
+n011,G((x1 & X(x1)) -> X(X(!x1))),G((x1 & X(x1)) -> X(X(!x1))),"[""G !(x1 & (X x1 & X X x1))"", ""!(x1 & (X x1 & X X x1))""]",True,True,1,True,True,False
+n012,F(x1) & G(x1 -> X(G(!x1))),F(x1) & G(x1 -> X(G(!x1))),"[""(!x1 U (x1 & X G !x1))"", ""G (!x1 U (x1 & X G !x1))"", ""(F x1 & G (x1 -> !Y O x1))"", ""G (F x1 & G (x1 -> !Y O x1))""]",True,True,1,True,True,False
+n013,G((x1 & !x2) | (!x1 & x2) | (!x1 & !x2)),G((x1 & !x2) | (!x1 & x2) | (!x1 & !x2)),"[""G !(x1 & x2)"", ""!(x1 & x2)""]",True,True,1,True,True,False
+n014,G (x1-> X(!x1 U x2)),G(x2 <-> G(!x1)),"[""G (x2 <-> (O x1 & G !x1))"", ""(x2 <-> (O x1 & G !x1))"", ""G (x2 <-> (!x1 & (!x1 S x1)))"", ""(x2 <-> (!x1 & (!x1 S x1)))""]",False,False,0,False,False,False
+n017,G(!(x1 & x3) & !(x2 & x4) & !(x2 & x3) &!(x1 & x4) & ((x2 | x3)  ->!(x1 | x4))),G(!(x1 & x2) & ((x1 | x2) -> !(x3 | x4))),"[""G (!(x1 & x2) & ((x1 -> (!x3 & !x4)) & (x2 -> (!x3 & !x4))))"", ""(!(x1 & x2) & ((x1 -> (!x3 & !x4)) & (x2 -> (!x3 & !x4))))"", ""(G !(x1 & x2) & G ((x1 | x2) -> !(x3 | x4)))"", ""G (G !(x1 & x2) & G ((x1 | x2) -> !(x3 | x4)))""]",False,False,1,True,True,True
+n018,G(x1 &  F(!x1)),G(x1 &  F(!x1)),"[""G (x1 & F !x1)"", ""(x1 & F !x1)""]",True,True,1,True,True,False
+n019,G((x1 & X(!x1) & X(X(x1))) | (!x1 & X(x1) & X(X(!x1)))),G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1))))),"[""G (x1 <-> X X X x1)"", ""(x1 <-> X X X x1)""]",False,False,1,True,True,True
+n020,x1 & X(G(!x1)),x1 & X(G(!x1)),"[""(x1 & X G !x1)"", ""G (x1 & X G !x1)""]",True,True,1,True,True,False
+n021,G ((!x2 & !x3) -> x1),G ((!x2 & !x3) -> x1),"[""G ((!x2 & !x3) -> x1)"", ""((!x2 & !x3) -> x1)""]",True,True,1,True,True,False
+n022,x1 & G(x1 -> X(!x1) & X(X(!x1)) & X(X(X(x1)))),x1 & G(x1 -> X(!x1) & X(X(!x1)) & X(X(X(x1)))),"[""(x1 & (X !x1 & (X X !x1 & G (x1 <-> X X X x1))))"", ""G (x1 & (X !x1 & (X X !x1 & G (x1 <-> X X X x1))))"", ""(((x1 & X !x1) & X X !x1) & G (x1 <-> X X X x1))"", ""G (((x1 & X !x1) & X X !x1) & G (x1 <-> X X X x1))""]",True,True,1,True,True,False
+n023,G((x1 & X(x1)) -> X(X(G(!x1)))),G((x1 & X(x1)) -> X(X(G(!x1)))),"[""G ((x1 & X x1) -> X X G !x1)"", ""((x1 & X x1) -> X X G !x1)"", ""G ((x1 & X x1) -> X X !F x1)"", ""((x1 & X x1) -> X X !F x1)""]",True,True,1,True,True,False
+n025,!(x1 & !x2) U (F(G(x2))),(!(x1 & !x2)) U G(x2),"[""(!(x1 & !x2) U G x2)"", ""G (!(x1 & !x2) U G x2)"", ""(!(x1 & !x2) U F G x2)"", ""G (!(x1 & !x2) U F G x2)""]",False,True,1,True,True,True
+n027,(!x1 & !x3) -> G(x2),(!x1 & !x3) -> G(x2),"[""G ((!x1 & !x3) -> x2)"", ""((!x1 & !x3) -> x2)""]",False,False,0,False,False,False
+n028,G(x2) & F(x1) & F(!x1),G(x2) & F(x1) & F(!x1),"[""(G x2 & (F x1 & F !x1))"", ""G (G x2 & (F x1 & F !x1))""]",True,True,1,True,True,False
+n029,G(X(x1) -> (x2 & !X(x2))),G(x1 -> (Y(x2) & !x2)),"[""G (x1 -> (Y x2 & !x2))"", ""(x1 -> (Y x2 & !x2))"", ""(x1 -> (!x2 & Y x2))"", ""G (x1 -> (!x2 & Y x2))""]",False,False,1,True,True,True
+n030,G(x1<->X(X(X(X(X(x1)))))),G(x1<->X(X(X(X(X(x1)))))),"[""G (x1 <-> X X X X X x1)"", ""(x1 <-> X X X X X x1)""]",True,True,1,True,True,False
+n031,G(!x1) | G(F(x1)),G(!x1) | G(F(x1)),"[""(!F x1 | G F x1)"", ""G (!F x1 | G F x1)"", ""(G !x1 | G F x1)"", ""G (G !x1 | G F x1)""]",True,True,1,True,True,False
+n032,G((x1->(!x & X(x2)) ) & (x2->(!x1 & X(x1)))),G(x1 -> X(!x1 & x2)) & G(x2 -> (!x1 & X(x1))),"[""(G (x1 -> X (!x1 & x2)) & G (x2 -> X (!x1 & x1)))"", ""G (G (x1 -> X (!x1 & x2)) & G (x2 -> X (!x1 & x1)))""]",False,False,0,False,False,False
+n033,x1 & X(!x1) | !x1 & X(x1) -> x2,F(x1) -> F(x2),"[""((F x1 | G (x1 <-> X !x1)) -> F x2)"", ""G ((F x1 | G (x1 <-> X !x1)) -> F x2)""]",False,False,1,True,True,True
+n034,!x1 U (x1 & X (!x1 U (x1 & X G !x1))),!x1 U (x1 & X (!x1 U (x1 & X G !x1))),"[""(!x1 U (x1 & X (!x1 U (x1 & X G !x1))))"", ""G (!x1 U (x1 & X (!x1 U (x1 & X G !x1))))"", ""(!x1 U (x1 & X (!x1 U (x1 & !X F x1))))"", ""G (!x1 U (x1 & X (!x1 U (x1 & !X F x1))))""]",True,True,1,True,True,False
+n035,F(!x2 & !x3 -> G(x1)),F(!x2 & !x3 -> G(x1)),"[""F G ((!x2 & !x3) -> x1)"", ""G F G ((!x2 & !x3) -> x1)""]",False,False,0,False,False,False
+n036,G(x1->!(x2 & x3) & ((x2 | x3)->!x1)),G(x1->!(x2 & x3) & ((x2 | x3)->!x1)),"[""G ((x1 -> (!x2 & !x3)) & ((x2 | x3) -> !x1))"", ""((x1 -> (!x2 & !x3)) & ((x2 | x3) -> !x1))""]",True,True,1,True,True,False
+n039,G(X(x1) & G(F(x1))),X(x1) -> G(F(x1)),"[""(X x1 -> G F x1)"", ""G (X x1 -> G F x1)""]",False,False,1,True,True,True
+n041,x1 U (!x2 & x3),G(x1 U ((!x2) & x3)),"[""G (x1 U (!x2 & x3))"", ""(x1 U (!x2 & x3))""]",False,True,1,True,True,True
+n042,x1 U (x2 & x3),x1 U (x2 & x3),"[""(x1 U (O x2 & O x3))"", ""G (x1 U (O x2 & O x3))""]",False,False,0,False,False,False
+n043,G(x1 ->X(X(!x2))),G(x1 ->X(X(!x2))),"[""G (x1 -> X X !x2)"", ""(x1 -> X X !x2)""]",True,True,1,True,True,False
+n044,x1 -> F(x2),G(x1 -> (X(!x2) & X(X(F(x2))))),"[""G (x1 -> X (!x2 & X F x2))"", ""(x1 -> X (!x2 & X F x2))"", ""G (x1 -> (X !x2 & F x2))"", ""(x1 -> (X !x2 & F x2))""]",False,False,1,True,True,True
+n045,G(x1 -> (X(!x1) & X(X(x1)))),G(x1 -> (Y(!x1) & Y(Y(x1)))),"[""G (x1 -> (Y !x1 & Y Y x1))"", ""(x1 -> (Y !x1 & Y Y x1))""]",False,False,1,True,True,True
+n046,"G!(x1 & x2 & x3 ) & 
+G!(!x1 & !x2 & !x3 ) &
+G((x1 & x2 & !x3 )| (x1 & !x2 & x3 )| (!x1 & x2 & x3 )| (!x1 & !x2 & x3 )| (!x1 & x2 & !x3 )| (x1 & !x2 & !x3 )) & 
+G((x1 & x2 & !x3 )->X((!x1 & x2 & x3 )| (x1 & !x2 & x3 ))) &G((x1 & !x2 & x3 )->X((!x1 & x2 & x3 )| (x1 & x2 & !x3 ))) &
+G((!x1 & x2 & x3 )->X((x1 & !x2 & x3 )| (!x1 & !x2 & x3 ))) &
+G((!x1 & x2 & !x3 )->X((x1 & !x2 & x3 )| (x1 & x2 & !x3 ))) & 
+G((x1 & !x2 & !x3 )->X((x1 & x2 & !x3 )| (!x1 & x2 & x3 )))",G((!(x1 & x2 & x3) & !(!x1 & !x2 & !x3)) & ((x1 <-> x2) -> X(!(x1 <-> x2))) & ((x1 <-> x3) -> X(!(x1 <-> x3))) & ((x2 <-> x3) -> X(!(x2 <-> x3)))),"[""G (!((x1 <-> x2) & (x2 <-> x3)) & (((x1 <-> x2) -> X !(x1 <-> x2)) & (((x1 <-> x3) -> X !(x1 <-> x3)) & ((x2 <-> x3) -> X !(x2 <-> x3)))))"", ""(!((x1 <-> x2) & (x2 <-> x3)) & (((x1 <-> x2) -> X !(x1 <-> x2)) & (((x1 <-> x3) -> X !(x1 <-> x3)) & ((x2 <-> x3) -> X !(x2 <-> x3)))))"", ""(((G !((x1 & (x2 & x3)) | (!x1 & (!x2 & !x3))) & G (((x1 <-> x2) & !(x1 <-> x3)) -> X !(x1 <-> x2))) & G (((x1 <-> x3) & !(x1 <-> x2)) -> X !(x1 <-> x3))) & G (((x2 <-> x3) & !(x2 <-> x1)) -> X !(x2 <-> x3)))"", ""G (((G !((x1 & (x2 & x3)) | (!x1 & (!x2 & !x3))) & G (((x1 <-> x2) & !(x1 <-> x3)) -> X !(x1 <-> x2))) & G (((x1 <-> x3) & !(x1 <-> x2)) -> X !(x1 <-> x3))) & G (((x2 <-> x3) & !(x2 <-> x1)) -> X !(x2 <-> x3)))""]",False,False,1,True,True,True
+n050,F(x1 & x2) -> (!x1 U x1) & F(x2)->F(x1),(F(x1 & x2) -> (!x1 U x1)) & (!F(x1 & x2) -> (F(x2) -> F(x1))),"[""((F (x1 & x2) -> (!x1 U x1)) & (!F (x1 & x2) -> (F x2 -> F x1)))"", ""G ((F (x1 & x2) -> (!x1 U x1)) & (!F (x1 & x2) -> (F x2 -> F x1)))"", ""((F (x1 & x2) -> F x1) & ((!F (x1 & x2) & F x2) -> F x1))"", ""G ((F (x1 & x2) -> F x1) & ((!F (x1 & x2) & F x2) -> F x1))""]",False,False,1,True,True,True
+n051,G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1)),"[""G (((x1 -> X x2) & (x2 -> X x3)) & (x3 -> X x1))"", ""(((x1 -> X x2) & (x2 -> X x3)) & (x3 -> X x1))"", ""(((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1))"", ""G (((G ((x1 & (!x2 & !x3)) | ((x2 & (!x1 & !x3)) | (x3 & (!x1 & !x2)))) & G (x1 -> X x2)) & G (x2 -> X x3)) & G (x3 -> X x1))""]",True,True,1,True,True,False
+n054,G((x1->!x2) & X(!x1->X(x2))),G((x1 -> X(!x2)) & (!x1 -> X(x2))),"[""G X ((x1 -> !x2) & (!x1 -> x2))"", ""X ((x1 -> !x2) & (!x1 -> x2))"", ""G ((x1 -> X !x2) & (!x1 -> X x2))"", ""((x1 -> X !x2) & (!x1 -> X x2))""]",False,False,3,False,True,True
+n055,x1 & x2 & x3 -> X(G(x4)),(x1 | x2 | x3) -> F G(x4),"[""G (((x1 | x2) | x3) -> F G x4)"", ""(((x1 | x2) | x3) -> F G x4)"", ""((x1 | (x2 | x3)) -> F G x4)"", ""G ((x1 | (x2 | x3)) -> F G x4)""]",False,False,2,False,True,True
+n056,G(x1->(X(!x2) & X(x3) & X(X(!x3)))),G(x1 -> (X(!x2) & X(!x3) & X(X(!x3)))),"[""G (x1 -> !(X x2 | (X x3 | X X x3)))"", ""(x1 -> !(X x2 | (X x3 | X X x3)))""]",False,False,1,True,True,True
+n057,G((x1 U !x1) & (!x1 U x1)),G((x1 U !x1) & (!x1 U x1)),"[""(x1 & G (X x1 <-> !x1))"", ""G (x1 & G (X x1 <-> !x1))"", ""G (x1 <-> X !x1)"", ""(x1 <-> X !x1)""]",False,False,0,False,False,False
+n058,G(!x1) -> ((x2 -> X(!x2 & x3)) & (x3 ->X(!x3 & x2))),G(!x1) -> G((x2 & !x3 & X(!x2 & x3)) | (!x2 & x3 & X(x2 & !x3))),"[""(G !x1 -> G (((x2 & !x3) | (x3 & !x2)) & ((x2 -> X x3) & (x3 -> X x2))))"", ""G (G !x1 -> G (((x2 & !x3) | (x3 & !x2)) & ((x2 -> X x3) & (x3 -> X x2))))"", ""(!F x1 -> G (((x2 & !x3) & X (x3 & !x2)) | ((x3 & !x2) & X (x2 & !x3))))"", ""G (!F x1 -> G (((x2 & !x3) & X (x3 & !x2)) | ((x3 & !x2) & X (x2 & !x3))))""]",False,False,1,True,True,True
+n059,x1 & x2 & x3 -> F(x1) & F(x2) & F(x3),(x1 & x2 & x3) -> F(G(x1 & x2 & x3)),"[""((x2 & (x1 & x3)) -> F G (x1 & (x2 & x3)))"", ""G ((x2 & (x1 & x3)) -> F G (x1 & (x2 & x3)))"", ""(((x2 & x1) & x3) -> F G ((x1 & x2) & x3))"", ""G (((x2 & x1) & x3) -> F G ((x1 & x2) & x3))""]",False,False,1,True,True,True
+n060,G(X(!x1->((x2 & X(!x2)) & (!x3 & X(x3))))),G(X(!x1) -> ((x2 & X(!x2)) & (!x3 & X(x3)))),"[""G (X !x1 -> ((Y x2 & !x2) & (Y !x3 & x3)))"", ""(X !x1 -> ((Y x2 & !x2) & (Y !x3 & x3)))"", ""(X !x1 -> (Y x2 & (!x2 & (Y !x3 & x3))))"", ""G (X !x1 -> (Y x2 & (!x2 & (Y !x3 & x3))))""]",False,False,0,False,False,False
+n061,G(F(x1) -> (F(x1) | F(G(x1)))),G(F(x1) -> (F(x1) | F(G(x1)))),"[""F G x1"", ""G F G x1"", ""(F G x1 -> (G F x1 | F G x1))"", ""G (F G x1 -> (G F x1 | F G x1))""]",False,True,3,False,True,False
+n062,G((x3->!x1 & x2) & ((x1 & x2) -> x3) & F(x1 & x2 & x3)),G(((x3 & !x2) -> !x1) & ((x1 & x2) -> x3)) & F(x1 & x2 & x3),"[""((G ((x3 & !x2) -> !x1) & G ((x2 & x1) -> x3)) & F ((x1 & x2) & x3))"", ""G ((G ((x3 & !x2) -> !x1) & G ((x2 & x1) -> x3)) & F ((x1 & x2) & x3))"", ""((((x3 & !x2) -> !x1) & ((x2 & x1) -> x3)) & F (x1 & (x2 & x3)))"", ""G ((((x3 & !x2) -> !x1) & ((x2 & x1) -> x3)) & F (x1 & (x2 & x3)))""]",False,False,1,True,True,True
+n063,G(x1) -> G(x2) U (!x3),G(x1) -> (x2 U !x3),"[""(G x1 -> (x2 U !x3))"", ""G (G x1 -> (x2 U !x3))""]",False,False,1,True,True,True
+n064,G (F(x2 & x3) & (X (x2 -> X(x1))) & G(x4 U x1) & F(x2)),F(x2 & x3) & G(x2 -> X(x1)) & (x4 U x1) & F(x2),"[""((F ((x2 & x3) & X x1) & (x4 U x1)) & F x2)"", ""G ((F ((x2 & x3) & X x1) & (x4 U x1)) & F x2)"", ""((F (x2 & (x3 & X x1)) & (x4 U x1)) & F x2)"", ""G ((F (x2 & (x3 & X x1)) & (x4 U x1)) & F x2)""]",False,False,0,False,False,False
+n067,!x1 U F(x1) & X(G(!x1)),F(x1) & F(G(!x1)),"[""(F x1 & F G !x1)"", ""G (F x1 & F G !x1)""]",False,False,1,True,True,True
+n070,X(x1)->F(x2),X(x1)->F(x2),"[""(X x1 -> F x2)"", ""G (X x1 -> F x2)""]",True,True,1,True,True,False
+n071,G(x1) & X(X(!x2)),G(x1) & !x2 & X(!x2),"[""(G x1 & (!x2 & X !x2))"", ""G (G x1 & (!x2 & X !x2))""]",False,False,1,True,True,True
+n072,G(x1 U F(x2)),G(x1 U !x2),"[""G (x1 U !x2)"", ""(x1 U !x2)"", ""G (x1 U F !x2)"", ""(x1 U F !x2)""]",False,False,1,True,True,True
+n073,F(x1) -> F(x2),F(x1) -> F(x1 & X(F(x2))),"[""(F x1 -> F (x1 & X F x2))"", ""G (F x1 -> F (x1 & X F x2))"", ""((!x1 U (x1 & X F x2)) | G !x1)"", ""G ((!x1 U (x1 & X F x2)) | G !x1)""]",False,False,1,True,True,True
+n074,G((x1 & x2) -> F x3),G((x1 & x2) -> F x3),"[""G ((x1 & x2) -> F x3)"", ""((x1 & x2) -> F x3)""]",True,True,1,True,True,False
+n075,G(x1 -> (F(x2) & F(x3))),G(x1) -> (G(F(x2)) & F(x3)),"[""(G x1 -> (G F x2 & F x3))"", ""G (G x1 -> (G F x2 & F x3))""]",False,False,1,True,True,True
+n077,G(x1->X(!x1) | !x1->X(x1)),G((x1 -> X(!x1)) & (!x1 -> X(x1))),"[""G (x1 <-> !X x1)"", ""(x1 <-> !X x1)"", ""G (X x1 <-> !x1)"", ""(X x1 <-> !x1)""]",False,False,1,True,True,True
+n078,X(x1) | G(x1),X(x1) | G(x1),"[""(X x1 | G x1)"", ""G (X x1 | G x1)""]",True,True,1,True,True,False
+n079,G(x1 U (x2 | x3) & F(x3)),(x1 U (x2 | x3)) & F(x3),"[""((x1 U (x2 | x3)) & F x3)"", ""G ((x1 U (x2 | x3)) & F x3)""]",False,True,1,True,True,True
+n080,G((x1 & x2) ->X(x3)) & F(x3),G((x1 & x2) ->X(x3)) & F(x3),"[""(G (Y (x1 & x2) -> x3) & F x3)"", ""G (G (Y (x1 & x2) -> x3) & F x3)""]",True,True,1,True,True,False
+n081,G(!x2) | G(x2 U x1),G(!x2) | (x2 U x1),"[""(G !x2 | (x2 U x1))"", ""G (G !x2 | (x2 U x1))"", ""(!F x2 | (x2 U x1))"", ""G (!F x2 | (x2 U x1))""]",False,False,1,True,True,True
+n083,G(F(x1 & x2)),F(x1 & x2),"[""F (x1 & x2)"", ""G F (x1 & x2)""]",False,True,1,True,True,True
+n084,G (x1 ->(X(!x1) & X(X(x1)))),G (x1 ->(X(!x1) & X(X(x1)))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False
+n085,( !x1) U (x1 & X(G (!x1))),( !x1) U (x1 & X(G (!x1))),"[""(F x1 & G (x1 -> X G !x1))"", ""G (F x1 & G (x1 -> X G !x1))"", ""(!x1 U (x1 & !X F x1))"", ""G (!x1 U (x1 & !X F x1))""]",True,True,1,True,True,False
+n086,!F(x1 & X(x1 ) & X(X(x1))),!F(x1 & X(x1 ) & X(X(x1))),"[""G !(x1 & (X x1 & X X x1))"", ""!(x1 & (X x1 & X X x1))""]",True,True,1,True,True,False
+n087,G (x1 -> F(x2)),G (x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n089,G(x1 -> X(!x1) & X(X(x1))),G(x1 -> X(!x1) & X(X(x1))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False
+n090,F(x1) & G(x1 -> X(G(!x1))),F(x1) & G(x1 -> X(G(!x1))),"[""(F x1 & G (x1 -> X G !x1))"", ""G (F x1 & G (x1 -> X G !x1))"", ""(!x1 U (x1 & !X F x1))"", ""G (!x1 U (x1 & !X F x1))""]",True,True,1,True,True,False
+n091,G(x1 & X(x1) -> X(X(!x1))),G(x1 & X(x1) -> X(X(!x1))),"[""G !(x1 & (X x1 & X X x1))"", ""!(x1 & (X x1 & X X x1))""]",True,True,1,True,True,False
+n092,G(x1 -> x2 | F(x2)),G(x1 -> x2 | F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n093,F(!x1) & G(!x1 -> X(G(!x1))),F(!x1) & G(!x1 -> X(G(!x1))),"[""(x1 U G !x1)"", ""G (x1 U G !x1)""]",True,True,1,True,True,False
+n096,F(x1),F(x1),"[""F x1"", ""G F x1""]",True,True,1,True,True,False
+n098,F(x1) & G(!x2),F(x1) & G(!x2),"[""(F x1 & G !x2)"", ""G (F x1 & G !x2)"", ""(F x1 & !F x2)"", ""G (F x1 & !F x2)""]",True,True,1,True,True,False
+n100,F(x1),F(x1),"[""F x1"", ""G F x1"", ""x1"", ""G x1""]",True,True,1,True,True,False
+n102,G (!x1) & F(x2),G (!x1) & F(x2),"[""(G !x1 & F x2)"", ""G (G !x1 & F x2)"", ""(!F x1 & F x2)"", ""G (!F x1 & F x2)""]",True,True,1,True,True,False
+n103,F(x1) & G(x2),F(x1) & G(x2),"[""(x2 U x1)"", ""G (x2 U x1)"", ""(G x2 & F x1)"", ""G (G x2 & F x1)""]",False,True,3,False,True,False
+n106,G( a | b | c),G( a | b | c),"[""G (a | (b | c))"", ""(a | (b | c))""]",True,True,1,True,True,False
+n107,G(a -> F(e)),G(a -> F(e)),"[""G (a -> F e)"", ""(a -> F e)""]",True,True,1,True,True,False
+n108,G(!(a & b)),G(!(a & b)),"[""G !(a & b)"", ""!(a & b)"", ""!F (a & b)"", ""G !F (a & b)""]",True,True,1,True,True,False
+n109,G(a -> X(X(X b))),G(a -> X(X(X b))),"[""G (a -> X X X b)"", ""(a -> X X X b)""]",True,True,1,True,True,False
+n110,G(e U (G(F(d)))),G(e U (G(F(d)))),"[""(e U G F d)"", ""G (e U G F d)"", ""(e U F G F d)"", ""G (e U F G F d)""]",True,True,1,True,True,False
+n111,G(a -> b),G(a -> b),"[""G (a -> b)"", ""(a -> b)""]",True,True,1,True,True,False
+n112,G(a & b),G(a & b),"[""G (a & b)"", ""(a & b)""]",True,True,1,True,True,False
+n113,G(a) & G(b -> !c),G(a) & G(b -> !c),"[""(G a & G (b -> !c))"", ""G (G a & G (b -> !c))""]",True,True,1,True,True,False
+n114,G(a -> F (b)) -> G(F(c)),G(a -> F (b)) -> G(F(c)),"[""(G (a -> F b) -> G F c)"", ""G (G (a -> F b) -> G F c)""]",True,True,1,True,True,False
+n115,G(F(a)) -> G(F(b)),G(F(a)) -> G(F(b)),"[""(G F a -> G F b)"", ""G (G F a -> G F b)""]",True,True,1,True,True,False
+n116,G(F(a)) | G(F(b)),G(F(a)) | G(F(b)),"[""G F (a | b)"", ""F (a | b)"", ""(G F a | G F b)"", ""G (G F a | G F b)""]",True,True,1,True,True,False
+n117,F(G(!a)),F(G(!a)),"[""F G !a"", ""G F G !a""]",True,True,1,True,True,False
+n119,G(!(a & b)) & G(a | b),G(!(a & b)) & G(a | b),"[""G (!(a & b) & (a | b))"", ""(!(a & b) & (a | b))"", ""G ((a | b) & !(a & b))"", ""((a | b) & !(a & b))""]",True,True,1,True,True,False
+n120,G ((a <-> b) -> (c <-> d)),G ((a <-> b) -> (c <-> d)),"[""G ((a <-> b) -> (c <-> d))"", ""((a <-> b) -> (c <-> d))""]",True,True,1,True,True,False
+n123,(b U (b & ! a)) | G(b),a R b,"[""(a R b)"", ""G (a R b)"", ""(b W (a & b))"", ""G (b W (a & b))""]",False,False,1,True,True,True
+n124,G !(a & b),G !(a & b),"[""G !(a & b)"", ""!(a & b)"", ""!F (a & b)"", ""G !F (a & b)""]",True,True,1,True,True,False
+n125,G (a & X(b) -> X(X(c))),G (a & X(b) -> X(X(c))),"[""G ((a & X b) -> X X c)"", ""((a & X b) -> X X c)""]",True,True,1,True,True,False
+n126,G (a -> X(F(b))),G (a -> X(F(b))),"[""G (a -> X F b)"", ""(a -> X F b)""]",True,True,1,True,True,False
+n128,G(F(a)) | X(b),G(F(a)) | X(b),"[""(G F a | X b)"", ""G (G F a | X b)""]",True,True,1,True,True,False
+n129,G (a),G (a),"[""G a"", ""a""]",True,True,1,True,True,False
+n130,G (a -> (b | X(b))),G(a -> (X(b) | X(X(b)))),"[""G (a -> (X b & X X b))"", ""(a -> (X b & X X b))""]",False,False,0,False,False,False
+n131,G (a -> F(b)),G (a -> F(b)),"[""G (a -> F b)"", ""(a -> F b)""]",True,True,1,True,True,False
+n132,G(a | X(a) | X(X(a))),G(a | X(a) | X(X(a))),"[""G (!a -> (X a | X X a))"", ""(!a -> (X a | X X a))"", ""G (!a -> X (a | X a))"", ""(!a -> X (a | X a))""]",True,True,1,True,True,False
+n133,G(!a -> (X(!a) | X(X(a)))),!F(!a & X(F(!a & X(F(!a))))),"[""G (!a -> X G (!a -> X G a))"", ""(!a -> X G (!a -> X G a))"", ""!F (!a & X F (!a & X F !a))"", ""G !F (!a & X F (!a & X F !a))""]",False,False,1,True,True,True
+n134,G(a -> (X(!a) | X(X(!a)) | X(X(X(a))))),G(a -> (X(!a) & X(X(!a)))),"[""G (a -> X (!a & X !a))"", ""(a -> X (!a & X !a))""]",False,False,1,True,True,True
+n136,F (a & b),F (a & b),"[""F (a & b)"", ""G F (a & b)""]",True,True,1,True,True,False
+n137,F(a) & F(b),F(a) & F(b),"[""F (a & b)"", ""G F (a & b)"", ""(F a & F b)"", ""G (F a & F b)""]",False,True,3,False,True,False
+n138,G(a <-> X(b)),G(a <-> X(b)),"[""G (a <-> X b)"", ""(a <-> X b)""]",True,True,1,True,True,False
+n139,(a U b) | G(a),(a U b) | G(a),"[""((a U b) | G a)"", ""G ((a U b) | G a)""]",True,True,1,True,True,False
+n140,G(x2 -> x1),G(x2 -> x1),"[""G (x2 -> x1)"", ""(x2 -> x1)""]",True,True,1,True,True,False
+n141,G(x1 -> x2),G(x1 -> x2),"[""G (x1 -> x2)"", ""(x1 -> x2)""]",True,True,1,True,True,False
+n142,G(a -> (c U b)),G(a -> (c U b)),"[""G (a -> (c U b))"", ""(a -> (c U b))""]",True,True,1,True,True,False
+n143,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n144,G(!(a & b)) & G(a | b),G(!(a & b)) & G(a | b),"[""G (!(a & b) & (a | b))"", ""(!(a & b) & (a | b))"", ""G ((a | b) & !(a & b))"", ""((a | b) & !(a & b))""]",True,True,1,True,True,False
+n146,(a U b) | G(a),(a U b) | G(a),"[""((a U b) | G a)"", ""G ((a U b) | G a)""]",True,True,1,True,True,False
+n147,!p U (p U (!p U (p U G(!p)))),!F(p & X(F(p & X(F(p))))),"[""X !F (p & X F (p & X F p))"", ""G X !F (p & X F (p & X F p))"", ""!F (p & F (!p & F (p & F (!p & F p))))"", ""G !F (p & F (!p & F (p & F (!p & F p))))""]",False,False,0,False,False,False
+n148,G!(x1 & x2),G!(x1 & x2),"[""G !(x1 & x2)"", ""!(x1 & x2)""]",True,True,1,True,True,False
+n149,G!(x1 & x2),G!(x1 & x2),"[""G !(x1 & x2)"", ""!(x1 & x2)""]",True,True,1,True,True,False
+n150,G!(x1 & (x2 | x3 | x4)),G!(x1 & (x2 | x3 | x4)),"[""G (!(x1 & x2) & !(x1 & (x3 | x4)))"", ""(!(x1 & x2) & !(x1 & (x3 | x4)))"", ""((!(x1 & x2) & !(x1 & x3)) & !(x1 & x4))"", ""G ((!(x1 & x2) & !(x1 & x3)) & !(x1 & x4))""]",True,True,1,True,True,False
+n151,G!(x1 & (x2 | x1)),G(!(x1 & (x2 | x3))),"[""G (x1 -> !(x2 | x1))"", ""(x1 -> !(x2 | x1))"", ""(x1 -> !x2)"", ""G (x1 -> !x2)""]",True,True,0,False,False,True
+n152,G!(x1 & x2),G!(x1 & x2),"[""G !(x1 & x2)"", ""!(x1 & x2)""]",True,True,1,True,True,False
+n153,G!(x1 & x2),G!(x1 & x2),"[""G !(x1 & x2)"", ""!(x1 & x2)"", ""!F (x1 & x2)"", ""G !F (x1 & x2)""]",True,True,1,True,True,False
+n154,x1 -> X(x2 U (x3 & x4)),x1 -> X(x2 U (x3 & x4)),"[""G (x1 -> (x2 U (x3 & x4)))"", ""(x1 -> (x2 U (x3 & x4)))"", ""G (x1 -> X (x2 U (x3 & x4)))"", ""(x1 -> X (x2 U (x3 & x4)))""]",False,True,4,False,True,False
+n155,F(x1 -> F(!x1)),F(x1 -> F(!x1)),"[""G (x1 -> F !x1)"", ""(x1 -> F !x1)""]",False,True,2,False,True,False
+n156,(r U b) & G(r),(r U b) & G(r),"[""(G r & F b)"", ""G (G r & F b)""]",True,True,1,True,True,False
+n157,r & !X(b),r & !X(b),"[""(r & X !b)"", ""G (r & X !b)""]",True,True,1,True,True,False
+n158,G(r -> X(!r & X(r))),G(r -> X(!r & X(r))),"[""G (r -> X (!r & G (r <-> X !r)))"", ""(r -> X (!r & G (r <-> X !r)))"", ""G (r -> X (!r & X r))"", ""(r -> X (!r & X r))""]",True,True,1,True,True,False
+n159,(r U b) & G(r),(r U b) & G(r),"[""(G r & F b)"", ""G (G r & F b)""]",True,True,1,True,True,False
+n160,r & !X(b),X(!b) -> r,"[""(X !b -> r)"", ""G (X !b -> r)""]",False,False,1,True,True,True
+n161,G(!r),G(!r),"[""G !r"", ""!r"", ""!F r"", ""G !F r""]",True,True,1,True,True,False
+n162,G(x1 -> X(!x1) & X(X(x1))),G(x1 -> X(!x1) & X(X(x1))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False
+n163,(!x1) U (x1 & X(G(!x1))),(!x1) U (x1 & X(G(!x1))),"[""(F x1 & G (x1 -> X G !x1))"", ""G (F x1 & G (x1 -> X G !x1))"", ""(!x1 U (x1 & !X F x1))"", ""G (!x1 U (x1 & !X F x1))""]",True,True,1,True,True,False
+n164,!F(x1 & X(x1) & X(X(x1))),!F(x1 & X(x1) & X(X(x1))),"[""G !(x1 & (X x1 & X X x1))"", ""!(x1 & (X x1 & X X x1))""]",True,True,1,True,True,False
+n165,G(x1-> F(x2)),G(x1-> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n166,(r U !r) & (G(!r -> G(!r))),(r U !r) & (G(!r -> G(!r))),"[""(r U G !r)"", ""G (r U G !r)""]",True,True,1,True,True,False
+n167,G(F(r)),G(F(r)),"[""G F r"", ""F r""]",True,True,1,True,True,False
+n168,x1 -> X(X(X(x1))),x1 -> X(X(X(x1))),"[""(x1 -> X X X x1)"", ""G (x1 -> X X X x1)""]",True,True,1,True,True,False
+n169,X(X(F(X(r)))),X(X(F(X(r)))),"[""X X X F r"", ""G X X X F r""]",True,True,1,True,True,False
+n170,F(r) -> G(b),F(r) -> G(b),"[""(F r -> G b)"", ""G (F r -> G b)"", ""(r -> b)"", ""G (r -> b)""]",True,True,1,True,True,False
+n171,(r U b) & G(r),(r U b) & G(r),"[""(G r & F b)"", ""G (G r & F b)""]",True,True,1,True,True,False
+n172,G(r -> X(!r) & X(X(r))),G(r -> X(!r) & X(X(r))),"[""G (r -> (X !r & X X r))"", ""(r -> (X !r & X X r))""]",True,True,1,True,True,False
+n173,G(r -> !X(g)),G(r -> !X(g)),"[""G (r -> X !g)"", ""(r -> X !g)"", ""G (r -> !X g)"", ""(r -> !X g)""]",True,True,1,True,True,False
+n174,F(b & X(F(b))),F(x1 & X(F(x1))),"[""F (x1 & X F x1)"", ""G F (x1 & X F x1)""]",False,False,1,True,True,True
+n176,!x1 U (x1 & G(!X(x1))),!x1 U (x1 & G(!X(x1))),"[""(F x1 & G (x1 -> X G !x1))"", ""G (F x1 & G (x1 -> X G !x1))"", ""(!x1 U (x1 & ((x1 U !F x1) | G x1)))"", ""G (!x1 U (x1 & ((x1 U !F x1) | G x1)))""]",True,True,1,True,True,False
+n177,G((!x1 | x2) -> X(!x3)),G((!x1 | !x2) -> X(!x3)),"[""G ((!x1 | !x2) -> X !x3)"", ""((!x1 | !x2) -> X !x3)""]",False,False,1,True,True,True
+n178,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n179,G(x1 -> X(x2)),G(x1 -> X(x2)),"[""G (x1 -> X x2)"", ""(x1 -> X x2)""]",True,True,1,True,True,False
+n180,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n181,G(x1 & !x2),!(G(F(x1)) & G(!x2)),"[""!(G x1 & G !x2)"", ""G !(G x1 & G !x2)"", ""!(G F x1 & !F x2)"", ""G !(G F x1 & !F x2)""]",False,False,3,False,True,True
+n182,(x1 & !x2) -> X(x1),(x1 & !x2) -> X(x1),"[""G ((x1 & !x2) -> x1)"", ""((x1 & !x2) -> x1)""]",False,False,0,False,False,False
+n184,x1 -> F(x2),x1 -> F(x2),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,True,2,False,True,False
+n185,x1 -> F(x2),x1 -> F(x2),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,True,2,False,True,False
+n186,x1 -> x2,x1 -> x2,"[""(x1 -> x2)"", ""G (x1 -> x2)""]",True,True,1,True,True,False
+n187,x1 -> (x2 U x3),x1 -> (x2 U x3),"[""G (x1 -> (x2 U x3))"", ""(x1 -> (x2 U x3))""]",False,True,2,False,True,False
+n188,x1 -> (x2 U x3),x1 -> (x2 U x3),"[""(x1 -> (x2 U x3))"", ""G (x1 -> (x2 U x3))""]",True,True,1,True,True,False
+n189,x1 -> (x2 U x3),x1 -> (x2 U x3),"[""G (x1 -> (x2 U x3))"", ""(x1 -> (x2 U x3))""]",False,True,2,False,True,False
+n190,G (x1),G (x1),"[""G x1"", ""x1""]",True,True,1,True,True,False
+n191,G (x1 -> G(F(x2))),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,False,1,True,True,True
+n192,G (F(x1)),G (F(x1)),"[""G F x1"", ""F x1""]",True,True,1,True,True,False
+n193,G (x1 -> G(F(x2))),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,False,1,True,True,True
+n194,G(x1 -> G(!x2 U x3)),G(x1 -> (!x2 W x3)),"[""G (x1 -> (!x2 U x3))"", ""(x1 -> (!x2 U x3))""]",False,False,0,False,False,False
+n195,G (x1 -> G(F(x2))),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,False,1,True,True,True
+n196,G (x1 -> x2),G (x1 -> x2),"[""G (x1 -> x2)"", ""(x1 -> x2)"", ""(!x1 W x2)"", ""G (!x1 W x2)""]",True,True,1,True,True,False
+n197,G(x1 -> G(F(x2))),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,False,1,True,True,True
+n199,G(x1 & x2 & x3 -> (x1 U x4)),G((x1 & x2 & x3) -> (x2 U x4)),"[""G (((x1 & x2) & x3) -> (x2 U x4))"", ""(((x1 & x2) & x3) -> (x2 U x4))"", ""G ((x1 & (x2 & x3)) -> (x2 U x4))"", ""((x1 & (x2 & x3)) -> (x2 U x4))""]",False,False,1,True,True,True
+n200,G(F(x1)) -> G(F(x2)),G(F(x1)) -> G(F(x2)),"[""(G F x1 -> G F x2)"", ""G (G F x1 -> G F x2)""]",True,True,1,True,True,False
+n201,F(G(x1)),F(G(x1)),"[""F G x1"", ""G F G x1""]",True,True,1,True,True,False
+n202,G(F(x1)),G(F(x1)),"[""G F x1"", ""F x1""]",True,True,1,True,True,False
+n203,G!(x1 & !x2),G!(x1 & !x2),"[""G !(x1 & !x2)"", ""!(x1 & !x2)"", ""!F (x1 & !x2)"", ""G !F (x1 & !x2)""]",True,True,1,True,True,False
+n204,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n205,G(F(x1)),G(F(x1)),"[""G F x1"", ""F x1""]",True,True,1,True,True,False
+n206,F(G(x1)),F(G(x1)),"[""F G x1"", ""G F G x1""]",True,True,1,True,True,False
+n207,G(F(x1)) -> G(F(x2)),G(F(x1)) -> G(F(x2)),"[""(G F x1 -> G F x2)"", ""G (G F x1 -> G F x2)""]",True,True,1,True,True,False
+n208,G (x1 & x2 & x3 -> (x2 U x4)),G (x1 & x2 & x3 -> (x2 U x4)),"[""G ((x1 & (x2 & x3)) -> ((x2 U x4) | G x2))"", ""((x1 & (x2 & x3)) -> ((x2 U x4) | G x2))"", ""G (((x1 & x2) & x3) -> (x2 U x4))"", ""(((x1 & x2) & x3) -> (x2 U x4))""]",False,True,3,False,True,False
+n209,G(F(x1)) &G(F(x2)),G(F(x1)) &G(F(x2)),"[""(G F x1 & G F x2)"", ""G (G F x1 & G F x2)""]",True,True,1,True,True,False
+n211,G (x1 -> X(x2)),G (x1 -> X(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",False,False,0,False,False,False
+n212,G(x3 & x2 -> x1),G(x3 & x2 -> x1),"[""G ((x2 & x3) -> x1)"", ""((x2 & x3) -> x1)""]",True,True,1,True,True,False
+n213,X(X(X(X(F(x1))))),X(X(X(X(F(x1))))),"[""X X X X F x1"", ""G X X X X F x1""]",True,True,1,True,True,False
+n214,G(x1 -> F(x2)),G(x1 -> F(x2)),"[""G (x1 -> F x2)"", ""(x1 -> F x2)""]",True,True,1,True,True,False
+n215,G(x1 -> X(!x1) & X(X(x1))),G(x1 -> X(!x1) & X(X(x1))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False
+n216,F(x1) & G(!x2),F(x1) & G(!x2),"[""(F x1 & G !x2)"", ""G (F x1 & G !x2)""]",True,True,1,True,True,False
+n217,G(x1 -> X(!x1 U x2)),G(x1 -> X(!x1 U x2)),"[""G (x1 -> X (!x1 U x2))"", ""(x1 -> X (!x1 U x2))""]",True,True,1,True,True,False
+n218,F(x1 -> G(x2)),F(x1 -> G(x2)),"[""F (x1 -> G x2)"", ""G F (x1 -> G x2)""]",True,True,1,True,True,False
+n219,F(x1 & G(!x2)),F(x1 & G(!x2)),"[""F (x1 & G !x2)"", ""G F (x1 & G !x2)"", ""(!x1 U (x1 & G !x2))"", ""G (!x1 U (x1 & G !x2))""]",True,True,1,True,True,False
+n220,F(x1) -> G(x2),F(x1) -> G(x2),"[""(F x1 -> G x2)"", ""G (F x1 -> G x2)""]",True,True,1,True,True,False
+n221,G(!x1 & F(x1)),G(!x1 & F(x1)),"[""G (!x1 & F x1)"", ""(!x1 & F x1)""]",True,True,1,True,True,False
+n222,G(x1 -> X(!x1)) & G(!x1 -> X(x1)),G(x1 -> X(!x1)) & G(!x1 -> X(x1)),"[""(G (x1 -> X !x1) & G (!x1 -> X x1))"", ""G (G (x1 -> X !x1) & G (!x1 -> X x1))"", ""G ((x1 -> X !x1) & (!x1 -> X x1))"", ""((x1 -> X !x1) & (!x1 -> X x1))""]",True,True,1,True,True,False
+n223,G(X(x1) <-> (x2 <-> X(!x2))),G(X(x1) <-> (x2 <-> X(!x2))),"[""G ((X x1 <-> x2) & (x2 <-> X !x2))"", ""((X x1 <-> x2) & (x2 <-> X !x2))"", ""G (X x1 <-> (x2 <-> X !x2))"", ""(X x1 <-> (x2 <-> X !x2))""]",False,True,3,False,True,False
+n224,x1 -> (X(x1) & X(X(x1)) & X(X(X(!x1)))),x1 -> (X(x1) & X(X(x1)) & X(X(X(!x1)))),"[""(x1 -> (X x1 & (X X x1 & X X X !x1)))"", ""G (x1 -> (X x1 & (X X x1 & X X X !x1)))""]",True,True,1,True,True,False
+n225,G(x1 -> X(!x1)),G(x1 -> X(!x1)),"[""G (x1 -> X !x1)"", ""(x1 -> X !x1)""]",True,True,1,True,True,False
+n226,G((x1 U !x1) & (F(!x1 U x1)) ),G((x1 U !x1) & (F(!x1 U x1)) ),"[""G ((x1 U !x1) & F (!x1 U x1))"", ""((x1 U !x1) & F (!x1 U x1))"", ""G (F !x1 & F x1)"", ""(F !x1 & F x1)""]",True,True,1,True,True,False
+n227,F(x1->(X(X(G(!x1)))) | G(!x1)),F(x1->(X(X(G(!x1)))) | G(!x1)),"[""F (x1 -> X X G (!x1 | G !x1))"", ""G F (x1 -> X X G (!x1 | G !x1))""]",True,True,1,True,True,False
+n228,G((x1 & x2) U x3),G((x1 & x2) U x3),"[""G ((x1 & x2) U x3)"", ""((x1 & x2) U x3)""]",True,True,1,True,True,False
+n229,F(F(x1)),F(x1 & X(F(x1))),"[""F (x1 & X F x1)"", ""G F (x1 & X F x1)""]",False,False,1,True,True,True
+n230,F(G(x1->X!x1) & G(!x1->X(x1))),F(G(x1->X!x1) & G(!x1->X(x1))),"[""F (G (x1 -> X !x1) & G (!x1 -> X x1))"", ""G F (G (x1 -> X !x1) & G (!x1 -> X x1))""]",True,True,1,True,True,False
+n231,x1 U (x2 & X(X(x2))),x1 U (x2 & X(X(x2))),"[""(x1 U (x2 & X X x2))"", ""G (x1 U (x2 & X X x2))""]",True,True,1,True,True,False
+n232,G(G(x1) | F(!x1)),G(G(x1) | F(!x1)),"[""G (G x1 | F !x1)"", ""(G x1 | F !x1)""]",True,True,1,True,True,False
+n233,G(x1 | x2) & x1 U x2 & x2 U x1,G((x1 | x2) & (x1 U x2) & (x2 U x1)),"[""G (((x1 | x2) & (x1 U x2)) & (x2 U x1))"", ""(((x1 | x2) & (x1 U x2)) & (x2 U x1))"", ""G ((x1 | x2) & ((x1 U x2) & (x2 U x1)))"", ""((x1 | x2) & ((x1 U x2) & (x2 U x1)))""]",False,False,1,True,True,True
+n235,F(x2) -> !x2 U (x1 & x3),F(x2 -> (!x2 U (x1 & x3))),"[""F (x2 -> (!x2 U (x1 & x3)))"", ""G F (x2 -> (!x2 U (x1 & x3)))""]",False,False,1,True,True,True
+n236,!F(!x1),!F(!x1),"[""!F !x1"", ""G !F !x1"", ""G x1"", ""x1""]",True,True,1,True,True,False
+n239,G(F(x1)) -> F(G(x1)),G(F(x1)) -> F(G(x1)),"[""G F (x1 -> F G x1)"", ""F (x1 -> F G x1)""]",False,False,0,False,False,False
+n241,(F(x1 & x2) -> G((x1 -> x2) & (x2 -> x1))),(F(x1 & x2) -> G((x1 -> x2) & (x2 -> x1))),"[""(F (x1 & x2) -> G ((x1 -> x2) & (x2 -> x1)))"", ""G (F (x1 & x2) -> G ((x1 -> x2) & (x2 -> x1)))"", ""(F (x1 & x2) -> G (x1 <-> x2))"", ""G (F (x1 & x2) -> G (x1 <-> x2))""]",True,True,1,True,True,False
+n242,!(G(x1)) U G(!x1),!(G(x1) U G(!x1)),"[""!(G x1 U G !x1)"", ""G !(G x1 U G !x1)""]",False,False,1,True,True,True
+n243,F(x1) -> G(x1 U !x1),F((x1) -> G((x1) U (!x1))),"[""F (x1 -> G (x1 U !x1))"", ""G F (x1 -> G (x1 U !x1))"", ""F (x1 -> F !x1)"", ""G F (x1 -> F !x1)""]",False,True,1,True,True,True
+n244,G((x1 -> X(!x1)) & (!x1 -> X(x1))),G((x1 -> X(!x1)) & (!x1 -> X(x1))),"[""G ((x1 -> X !x1) & (!x1 -> X x1))"", ""((x1 -> X !x1) & (!x1 -> X x1))""]",True,True,1,True,True,False
+n245,G(F(X(x1))),G(F(X(x1))),"[""G F X x1"", ""F X x1""]",True,True,1,True,True,False
+n246,G(x1) & G(!x1),G(x1) & G(!x1),"[""(G x1 & G !x1)"", ""G (G x1 & G !x1)""]",True,True,1,True,True,False
+n247,X(X(x1))->X(x1),X(X(x1))->X(x1),"[""(X X x1 -> X x1)"", ""G (X X x1 -> X x1)""]",True,True,1,True,True,False
+n248,F(x1 & G(!x1)),F(x1 & G(!x1)),"[""(F x1 & G !x1)"", ""G (F x1 & G !x1)""]",True,True,1,True,True,False
+n249,G(F(x2) U X(x1)),G(F(x2) U X(x1)),"[""G (F x2 U X x1)"", ""(F x2 U X x1)""]",True,True,1,True,True,False
+n250,X(G(x1)) -> F(x1),X(G(x1)) -> F(x1),"[""X G (x1 -> F x1)"", ""G X G (x1 -> F x1)""]",True,True,1,True,True,False
+n252,x1 -> X(x1),x1 -> X(x1),"[""G (x1 -> X x1)"", ""(x1 -> X x1)""]",False,True,2,False,True,False
+n253,F(G(x1 -> X(x1) & X(X(!x1))) & G(!x1->X(!x1) & X(X(x1)))),F(G(x1 -> X(x1) & X(X(!x1))) & G(!x1->X(!x1) & X(X(x1)))),"[""F G ((x1 -> (X x1 & X X !x1)) & (!x1 -> (X !x1 & X X x1)))"", ""G F G ((x1 -> (X x1 & X X !x1)) & (!x1 -> (X !x1 & X X x1)))""]",True,True,1,True,True,False
+n255,G(x1 U !x1 & !x1 U x1),G(x1 U !x1 & !x1 U x1),"[""G ((x1 U !x1) & (!x1 U x1))"", ""((x1 U !x1) & (!x1 U x1))"", ""G (F !x1 & F x1)"", ""(F !x1 & F x1)""]",True,True,1,True,True,False
+n256,F((x1 <-> X(!x2)) | G(x2)),F(x1) <-> (X(!x2) | G(x2)),"[""(F x1 <-> (X !x2 | G x2))"", ""G (F x1 <-> (X !x2 | G x2))""]",False,False,1,True,True,True
+n257,G(x2 -> !F(x1) & x3 -> !F(x2)),G((x2 -> !F(x1)) & (x3 -> !F(x2))),"[""G ((x2 -> !F x1) & (x3 -> !F x2))"", ""((x2 -> !F x1) & (x3 -> !F x2))""]",False,False,1,True,True,True
+n258,F(G(x1 U x2)),F(G(x1 U x2)),"[""F G (x1 U x2)"", ""G F G (x1 U x2)""]",True,True,1,True,True,False
+n259,(x1 & x2) -> (X(x3) & X(X(!x3))),(x1 & x2) -> (X(x3) & X(X(!x3))),"[""((x1 & x2) -> (X x3 & X X !x3))"", ""G ((x1 & x2) -> (X x3 & X X !x3))""]",True,True,1,True,True,False
+n260,(x1 -> X(x1)) & (X(x1) -> X(X(x1))),(x1 -> X(x1)) & (X(x1) -> X(X(x1))),"[""((x1 -> X x1) & (X x1 -> X X x1))"", ""G ((x1 -> X x1) & (X x1 -> X X x1))"", ""(x1 -> (X x1 & (X x1 -> X X x1)))"", ""G (x1 -> (X x1 & (X x1 -> X X x1)))""]",True,True,1,True,True,False
+n261,x1 -> F(x2 U !x1),x1 -> F(x2 U !x1),"[""(x1 -> F (x2 U !x1))"", ""G (x1 -> F (x2 U !x1))"", ""(x1 -> F (true U !x1))"", ""G (x1 -> F (true U !x1))""]",True,True,1,True,True,False
+n262,X(X(X(x1))) -> (F(!x2) & x3),X(X(X(x1))) -> F(!x2 & x3),"[""(X X x1 -> F (!x2 & x3))"", ""G (X X x1 -> F (!x2 & x3))""]",False,False,0,False,False,False
+n264,G(F(X(X(X(x1))))),G(F(X(X(X(x1))))),"[""G F X X x1"", ""F X X x1""]",True,True,1,True,True,False
+n265,G((x1 -> ! x2) & (x2 -> ! x1)),G((x1 -> ! x2) & (x2 -> ! x1)),"[""G ((x1 -> !x2) & (x2 -> !x1))"", ""((x1 -> !x2) & (x2 -> !x1))""]",True,True,1,True,True,False
+n266,G(X(X(X(x1))) -> x2),G(X(X(X(x1))) -> x2),"[""G (X X x1 -> x2)"", ""(X X x1 -> x2)""]",False,False,0,False,False,False
+n267,F(G(F(x1))),F(G(F(x1))),"[""F G F x1"", ""G F G F x1""]",True,True,1,True,True,False
+n268,G(X(!x1) -> x1),G(X(!x1) -> x1),"[""G (X !x1 -> x1)"", ""(X !x1 -> x1)""]",True,True,1,True,True,False
+n269,G(x1->!x2 & !x3) & G(x2 | x3 -> !x1),G(x1->!x2 & !x3) & G(x2 | x3 -> !x1),"[""(G (x1 -> (!x2 & !x3)) & G ((x2 | x3) -> !x1))"", ""G (G (x1 -> (!x2 & !x3)) & G ((x2 | x3) -> !x1))""]",True,True,1,True,True,False
+n270,G(x1 -> (X(x2) & X(X(!x3)))),G(x1 -> (X(x2) & X(X(!x3)))),"[""G (x1 -> (X x2 & X X !x3))"", ""(x1 -> (X x2 & X X !x3))""]",True,True,1,True,True,False
+n272,G(!x1) -> (G(x1) | F(x2)),G((!x1) -> (G(x1) | F(x2))),"[""G (!x1 -> G (x1 | F x2))"", ""(!x1 -> G (x1 | F x2))"", ""G (!x1 -> (G x1 | F x2))"", ""(!x1 -> (G x1 | F x2))""]",False,False,1,True,True,True
+n273,G(G(x1) -> F(x2)),G(G(x1) -> F(x2)),"[""G (G x1 -> F x2)"", ""(G x1 -> F x2)""]",True,True,1,True,True,False
+n274,(x1 U x2) | G(x1 -> X(!x1)),(x1 U x2) | G(x1 -> X(!x1)),"[""((x1 U x2) | G (x1 -> X !x1))"", ""G ((x1 U x2) | G (x1 -> X !x1))""]",True,True,1,True,True,False
+n275,G(X(x1) & F(x1 -> x2)),G(X(x1) & F(x1 -> x2)),"[""G (X x1 & F (x1 -> x2))"", ""(X x1 & F (x1 -> x2))""]",True,True,1,True,True,False
+n276,X(!x1 U x1) -> F(!x1),X(!x1 U x1) -> F(!x1),"[""(X (!x1 U x1) -> F !x1)"", ""G (X (!x1 U x1) -> F !x1)"", ""(X F x1 -> F !x1)"", ""G (X F x1 -> F !x1)""]",True,True,1,True,True,False
+n277,F(x2 & x1) -> (x1 U x2) | (X(x2)),F(x2 & x1) -> (x1 U x2) | (X(x2)),"[""((F x2 & x1) -> (x1 U (x2 | X x2)))"", ""G ((F x2 & x1) -> (x1 U (x2 | X x2)))""]",False,False,0,False,False,False
+n278,x1 -> F(G(x1)),x1 -> F(G(x1)),"[""(x1 -> F G X x1)"", ""G (x1 -> F G X x1)""]",True,True,1,True,True,False
+n279,x4 <-> F(x1 & x2 & x3),x4 <-> F(x1 & x2 & x3),"[""(x4 <-> F (x1 & (x2 & x3)))"", ""G (x4 <-> F (x1 & (x2 & x3)))"", ""((F ((x1 & x2) & x3) -> x4) & (!F ((x1 & x2) & x3) -> !x4))"", ""G ((F ((x1 & x2) & x3) -> x4) & (!F ((x1 & x2) & x3) -> !x4))""]",True,True,1,True,True,False
+n280,G(((!x1) -> (!x2)) & ((!x2)->(!x1))) & F(x1 & x2),G(((!x1) -> (!x2)) & ((!x2)->(!x1))) & F(x1 & x2),"[""(G ((!x1 -> !x2) & (!x2 -> !x1)) & F (x1 & x2))"", ""G (G ((!x1 -> !x2) & (!x2 -> !x1)) & F (x1 & x2))""]",True,True,1,True,True,False
+n281,X(x1)->X(X(X(x2))),X(x1 -> X(X(X(x2)))),"[""X (x1 -> X X x2)"", ""G X (x1 -> X X x2)""]",True,True,0,False,False,True
+n282,G(x1 & !x2),G(x1 & !x2),"[""(G ((x1 & !x2) & (x1 -> !x2)) -> G !x2)"", ""G (G ((x1 & !x2) & (x1 -> !x2)) -> G !x2)"", ""((G (x1 & !x2) & (x1 -> !x2)) -> G !x2)"", ""G ((G (x1 & !x2) & (x1 -> !x2)) -> G !x2)""]",False,False,0,False,False,False
+n283,F(G(x1)) | G(F(x1)),F(G(x1)) | G(F(x1)),"[""(F G x1 | G F x1)"", ""G (F G x1 | G F x1)"", ""F (G x1 | G F x1)"", ""G F (G x1 | G F x1)""]",True,True,1,True,True,False
+n284,G((x1 -> F !x1) & (!x1 -> F x1)),G((x1 -> F !x1) & (!x1 -> F x1)),"[""G ((x1 -> F !x1) & (!x1 -> F x1))"", ""((x1 -> F !x1) & (!x1 -> F x1))""]",True,True,1,True,True,False
+n285,(x1 <-> x2) U (x1 U x3),x1 <-> (x2 U (x1 U x3)),"[""(x1 <-> (x2 U (x1 U x3)))"", ""G (x1 <-> (x2 U (x1 U x3)))""]",False,False,1,True,True,True
+n286,G(!(x1 & x2)) & G(x1 | x2),G(!x1 & !x2) & G(x1 | x2),"[""(G (!x1 & !x2) & G (x1 | x2))"", ""G (G (!x1 & !x2) & G (x1 | x2))""]",False,False,1,True,True,True
+n287,G(x1 | x2) & X(G(x2)),G(x1 | x2) & X(G(x2)),"[""G ((x1 | x2) & X G x2)"", ""((x1 | x2) & X G x2)""]",True,True,1,True,True,False
+n289,G(F(x1) | F(x2)),G(F(x1) | F(x2)),"[""G (F x1 | F x2)"", ""(F x1 | F x2)""]",True,True,1,True,True,False
+n291,F(x1) -> G(x1),F(x1) -> G(x1),"[""(F x1 -> G x1)"", ""G (F x1 -> G x1)""]",True,True,1,True,True,False
+n292,G(F(x1 -> X(x2 U !x3))),G(F(x1 -> X(x2 U !x3))),"[""G F (x1 -> X (x2 U !x3))"", ""F (x1 -> X (x2 U !x3))""]",True,True,1,True,True,False
+n293,G(F(x1 -> !x1)),G(F(x1 -> !x1)),"[""G F (x1 -> !x1)"", ""F (x1 -> !x1)""]",True,True,1,True,True,False
+n294,G(F(G(x1))) & F(G(F(x2))),G(F(G(x1))) & F(G(F(x2))),"[""G (F G x1 & F G F x2)"", ""(F G x1 & F G F x2)""]",True,True,1,True,True,False
+n295,x1 -> X(X(X(x1))),x1 -> X(X(X(x1))),"[""(x1 -> X X X x1)"", ""G (x1 -> X X X x1)""]",True,True,1,True,True,False
+n296,X(X(F(X(x1)))),X(X(F(X(x1)))),"[""X X X F x1"", ""G X X X F x1"", ""F X X X x1"", ""G F X X X x1""]",True,True,1,True,True,False
+n297,F(x1) -> G(x2),F(x1) -> G(x2),"[""(F x1 -> G x2)"", ""G (F x1 -> G x2)""]",True,True,1,True,True,False
+n298,x1 -> X(X(X(x1))),x1 -> X(X(X(x1))),"[""(x1 -> X X X x1)"", ""G (x1 -> X X X x1)""]",True,True,1,True,True,False
+n299,(x1 U x2) & G(x1),(x1 U x2) & G(x1),"[""(F x2 & G x1)"", ""G (F x2 & G x1)""]",True,True,1,True,True,False
+n300,G(x1 -> (X(!x1) & X(X(x1)))),G(x1 -> (X(!x1) & X(X(x1)))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))"", ""G (x1 -> X (!x1 & X x1))"", ""(x1 -> X (!x1 & X x1))""]",True,True,1,True,True,False
+n301,x1 -> X(X(X(x1))),x1 -> X(X(X(x1))),"[""(x1 -> X X X x1)"", ""G (x1 -> X X X x1)""]",True,True,1,True,True,False
+n302,X(X(F(X(x1)))),X(X(F(X(x1)))),"[""X X F x1"", ""G X X F x1"", ""X X F X x1"", ""G X X F X x1""]",False,True,3,False,True,False
+n303,(F(x1)) -> (G(x2)),(F(x1)) -> (G(x2)),"[""(F x1 -> G x2)"", ""G (F x1 -> G x2)""]",True,True,1,True,True,False
+n304,((x1) U (x2)) & G(x1),((x1) U (x2)) & G(x1),"[""((x1 U x2) & G x1)"", ""G ((x1 U x2) & G x1)""]",True,True,1,True,True,False
+n305,G(x1 -> (X(!x1 ) & X(X(x1)))),G(x1 -> (X(!x1 ) & X(X(x1)))),"[""G (x1 -> (X !x1 & X X x1))"", ""(x1 -> (X !x1 & X X x1))""]",True,True,1,True,True,False

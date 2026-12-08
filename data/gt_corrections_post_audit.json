@@ -1,0 +1,26 @@
+{
+  "_comment": [
+    "Ground-truth corrections applied to nl2ltl_finalized.csv AFTER the original",
+    "dual-judge audit of 10 rows (baseline_experiments/24_trace_labeling_judge/",
+    "results/gt_fixes_applied.json). Same format: row_id -> {old, new}.",
+    "Kept separate from that file because it is the recorded output of that",
+    "experiment and should not be edited after the fact.",
+    "Corrections are written into the corpus itself, so every system scores",
+    "against identical references."
+  ],
+  "n062": {
+    "old": "G((x3->!x1 & x2) & ((x1 & x2) -> x3) & F(x1 & x2 & x3))",
+    "new": "G(((x3 & !x2) -> !x1) & ((x1 & x2) -> x3)) & F(x1 & x2 & x3)",
+    "applied": "2026-07-28",
+    "defects": [
+      "The first conjunct 'x3 -> !x1 & x2' drops the sentence's exemption -- 'Amy will not be present if Catherine is there UNLESS BARBARA IS ALSO THERE to mediate'. Without the exemption the formula forbids all three being present, while the last clause requires exactly that, so the reference is UNSATISFIABLE while the sentence is satisfiable.",
+      "F sat inside the G, which strengthens 'eventually they will all hang out together' into 'infinitely often'. The sentence states a single eventuality."
+    ],
+    "evidence": [
+      "BLACK: old formula UNSAT; new formula SAT.",
+      "BLACK: moving only the F outside the G leaves it UNSAT, isolating the missing exemption as the cause rather than operator scope.",
+      "Five independent configurations -- Compass gold-AP, Compass no-AP, codex orchestrator gold-AP and no-AP, and a bare one-shot with no scaffolding -- all produced a formula BLACK confirms equivalent to 'new' as their top candidate. Unanimity against a label is the signature of a wrong label."
+    ],
+    "provenance": "The replacement was derived from the English and fixed BEFORE the stored system predictions were inspected; the predictions are corroboration, not the source. Deliberately left unapplied until now because the other 10 corrections went through a dual-judge audit and this had a single reading -- the unanimous independent agreement is what settled it."
+  }
+}

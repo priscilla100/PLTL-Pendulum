@@ -1,0 +1,9 @@
+judgment,pair,raw_agreement,kappa
+agrees with reference,GPT-Claude,0.863,0.648
+agrees with reference,GPT-Gemini,0.853,0.628
+agrees with reference,Claude-Gemini,0.925,0.818
+agrees with reference,Fleiss (3 models),0.820,0.700
+flags ambiguous,GPT-Claude,0.788,0.483
+flags ambiguous,GPT-Gemini,0.853,0.694
+flags ambiguous,Claude-Gemini,0.739,0.428
+flags ambiguous,Fleiss (3 models),0.690,0.529

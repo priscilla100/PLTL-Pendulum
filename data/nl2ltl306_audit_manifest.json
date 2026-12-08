@@ -1,0 +1,3533 @@
+[
+  {
+    "id": "n000",
+    "natural_language": "it eventually holds that if x1 is true then x2 is true thereafter",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1 -> G(x2))",
+    "revised_gt": "F(x1 -> G(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n001",
+    "natural_language": "whenever x1 is true, it becomes false in the next state and true again in the state after that",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 -> (X(!x1) & X(X(x1))))",
+    "revised_gt": "G(x1 -> (X(!x1) & X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n002",
+    "natural_language": "x1 is true sometime after 4 or more transitions",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(X(X(X(F(x1)))))",
+    "revised_gt": "X(X(X(X(F(x1)))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n003",
+    "natural_language": "at some point x1 is true and x2 is false thereafter",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1 & G(X(!x2)))",
+    "revised_gt": "F(x1 & G(X(!x2)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "F(x1 & G(!x2))"
+    ]
+  },
+  {
+    "id": "n004",
+    "natural_language": "whenever x1 is true, x1 must be false in the future until x2 holds (and x2 will hold at some point in the future)",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> X(!x1 U x2))",
+    "revised_gt": "G(x1 -> X(!x1 U x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n005",
+    "natural_language": "x1 is true at some point and x2 is always false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1) & G(!x2)",
+    "revised_gt": "F(x1) & G(!x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n006",
+    "natural_language": "if x1 is ever true at some point, x2 must always be true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1) -> G(x2)",
+    "revised_gt": "F(x1) -> G(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n007",
+    "natural_language": "whenever x1 is true, x2 will be true at some point in the future",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n008",
+    "natural_language": "Whenever x1 holds, it cannot hold again until x2 does",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> X(!x1 U x2))",
+    "revised_gt": "G(x1 -> X(!x1 U x2))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> X(!x1 W x2))"
+    ]
+  },
+  {
+    "id": "n009",
+    "natural_language": "If x1, then it is always the case that x2 is true until x3 is false.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 -> G(x2 U !x3)",
+    "revised_gt": "x1 -> G(x2 U !x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n010",
+    "natural_language": "Every time x1 is true, eventually x2 is true or the next x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1 -> (F(x2) | X(!x3)))",
+    "revised_gt": "G(x1 -> (F(x2) | X(!x3)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n011",
+    "natural_language": "x1 cannot be true three states in a row",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 & X(x1)) -> X(X(!x1)))",
+    "revised_gt": "G((x1 & X(x1)) -> X(X(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n012",
+    "natural_language": "x1 is true in exactly one state.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(x1) & G(x1 -> X(G(!x1)))",
+    "revised_gt": "F(x1) & G(x1 -> X(G(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n013",
+    "natural_language": "Considering x1 and x2 as two threads both attempting to add lock on a variable. describe the rule that \"No more than one thread can have that lock\". Take true as success on locking and false as failure.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G((x1 & !x2) | (!x1 & x2) | (!x1 & !x2))",
+    "revised_gt": "G((x1 & !x2) | (!x1 & x2) | (!x1 & !x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n014",
+    "natural_language": "Make x2 hold in any and only those states which come after the last state in which x1 holds.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G (x1-> X(!x1 U x2))",
+    "revised_gt": "G(x2 <-> G(!x1))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n015",
+    "natural_language": "Given a request signal x1, the grant signal x2 should eventually be asserted.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> F(X(x2)))",
+    "revised_gt": "G(x1 -> F(X(x2)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> F(x2))"
+    ]
+  },
+  {
+    "id": "n016",
+    "natural_language": "It is never eventually false that if x1 is true then x2 and x3 are true, but only after x4 is true (which will happen).",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3 , x4 : x4",
+    "original_gt": "G (F(x4 -> (!(F !x1->(x2 & x3)))))",
+    "revised_gt": "F(x4 & G(x1 -> (x2 & x3)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!x4 U (x4 & X(G(x1 -> (x2 & x3))))",
+      "F(x4) & G(x4 -> G(x1 -> (x2 & x3)))",
+      "G(x1 -> (!(x2 & x3) U x4))"
+    ]
+  },
+  {
+    "id": "n017",
+    "natural_language": "There are 2 clients who perform read/write on the same file. Only one client can write at a time and while writing no one can read the file. x1 is true if client 1 is writing, x2 is true if client 2 is writing, x3 is true is true if client 1 is reading, x4 is true if client 2 is reading.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3, x4 : x4",
+    "original_gt": "G(!(x1 & x3) & !(x2 & x4) & !(x2 & x3) &!(x1 & x4) & ((x2 | x3)  ->!(x1 | x4)))",
+    "revised_gt": "G(!(x1 & x2) & ((x1 | x2) -> !(x3 | x4)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n018",
+    "natural_language": "It is always true that x1 is true and that x1 will eventually become false.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 &  F(!x1))",
+    "revised_gt": "G(x1 &  F(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n019",
+    "natural_language": "The pattern of true and false of x1 in the first 3 entries repeats.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 & X(!x1) & X(X(x1))) | (!x1 & X(x1) & X(X(!x1))))",
+    "revised_gt": "G((x1 -> X(X(X(x1)))) & (!x1 -> X(X(X(!x1)))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n020",
+    "natural_language": "x1 starts true, and then never again becomes true.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "x1 & X(G(!x1))",
+    "revised_gt": "x1 & X(G(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n021",
+    "natural_language": "x1 will always be true if x2 is false, unless x3 is also true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G ((!x2 & !x3) -> x1)",
+    "revised_gt": "G ((!x2 & !x3) -> x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n022",
+    "natural_language": "x1 starts true and is true exactly every third state",
+    "atomic_props": "x1 : x1",
+    "original_gt": "x1 & G(x1 -> X(!x1) & X(X(!x1)) & X(X(X(x1))))",
+    "revised_gt": "x1 & G(x1 -> X(!x1) & X(X(!x1)) & X(X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n023",
+    "natural_language": "if x1 is true two times in a row, it is never true again.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 & X(x1)) -> X(X(G(!x1))))",
+    "revised_gt": "G((x1 & X(x1)) -> X(X(G(!x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n024",
+    "natural_language": "There are three people running a relay race. Person x1 will go first, then eventually person x2 will go, then finally x3 will go until the end of the race. Only one person is running in the relay race at once.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 & (!x2 | !x3) -> F(x2 & (!x1 | !x3)) -> F(x3 & (!x2 | !x1)) & G(x3)",
+    "revised_gt": "(x1 & !x2 & !x3) & ((x1 & !x2 & !x3) U ((x2 & !x1 & !x3) & ((x2 & !x1 & !x3) U G(x3 & !x1 & !x2))))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 & (x1 U (x2 & (x2 U G(x3)))) & G(!(x1 & x2) & !(x1 & x3) & !(x2 & x3))",
+      "(x1 & !x2 & !x3) U ((x2 & !x1 & !x3) U G(x3 & !x1 & !x2))"
+    ]
+  },
+  {
+    "id": "n025",
+    "natural_language": "For a while, it is never the case that x1 is true and x2 is false at the same time, but after a certain point, x2 will eventually always be true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "!(x1 & !x2) U (F(G(x2)))",
+    "revised_gt": "(!(x1 & !x2)) U G(x2)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n026",
+    "natural_language": "if x1 is true at the beginning then x2 is true at the end",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1->F(x2))",
+    "revised_gt": "x1 -> F(x2)",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 -> F(G(x2))"
+    ]
+  },
+  {
+    "id": "n027",
+    "natural_language": "x2 always holds if x1 and x3 do not hold",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "(!x1 & !x3) -> G(x2)",
+    "revised_gt": "(!x1 & !x3) -> G(x2)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n028",
+    "natural_language": "x2 is always true, whereas x1 is only sometimes true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x2) & F(x1) & F(!x1)",
+    "revised_gt": "G(x2) & F(x1) & F(!x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n029",
+    "natural_language": "If x1 is true, then x2 must have just transitioned from true to false.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(X(x1) -> (x2 & !X(x2)))",
+    "revised_gt": "G(x1 -> (Y(x2) & !x2))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n030",
+    "natural_language": "trace of x1 is repeated with with the period of 5 (x at time t+5 will always be x at t)",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1<->X(X(X(X(X(x1))))))",
+    "revised_gt": "G(x1<->X(X(X(X(X(x1))))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n031",
+    "natural_language": "x1 will never be true or it'll keep being true, at least occasionally, forever",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(!x1) | G(F(x1))",
+    "revised_gt": "G(!x1) | G(F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n032",
+    "natural_language": "Whenever x1 is true, x1 is false and x2 is true in the state after; whenever x2 is true, x1 is false and x1 is true in the state after",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G((x1->(!x & X(x2)) ) & (x2->(!x1 & X(x1))))",
+    "revised_gt": "G(x1 -> X(!x1 & x2)) & G(x2 -> (!x1 & X(x1)))",
+    "changed": true,
+    "status": "EXCLUDED (sentence changed)",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Excluded: correction 12 (gt_corrections_post_audit.json) edits the English of this row and gives a different reference; the stored runs saw the original sentence, so neither reference can be scored against them.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n033",
+    "natural_language": "If it at least rains once, or on alternating days, (rain being the boolean x1), the bean will eventually sprout (x2).",
+    "atomic_props": "\"rain\" : x1 , \"sprout\" : x2",
+    "original_gt": "x1 & X(!x1) | !x1 & X(x1) -> x2",
+    "revised_gt": "F(x1) -> F(x2)",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n034",
+    "natural_language": "x1 is true exactly twice",
+    "atomic_props": "x1 : x1",
+    "original_gt": "!x1 U (x1 & X (!x1 U (x1 & X G !x1)))",
+    "revised_gt": "!x1 U (x1 & X (!x1 U (x1 & X G !x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n035",
+    "natural_language": "It is eventually true that x1 is always true when x2 and x3 false.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "F(!x2 & !x3 -> G(x1))",
+    "revised_gt": "F(!x2 & !x3 -> G(x1))",
+    "changed": false,
+    "status": "INTENTIONAL-CHALLENGE",
+    "reason": "Vacuous-implication-inside-quantifier misconception trap (same pattern as n000); GT is deliberately the easy-to-get-wrong-but-correct reading.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n036",
+    "natural_language": "for every state if x1 is true, then x2 and x3 should be false, if x2 or x3 is true, x1 is false.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1->!(x2 & x3) & ((x2 | x3)->!x1))",
+    "revised_gt": "G(x1->!(x2 & x3) & ((x2 | x3)->!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n037",
+    "natural_language": "x1 is always eventually true unless x2 is false and x3's next state is true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(F(x1) U (!x2) & X(x3))",
+    "revised_gt": "G((!x2 & X(x3)) | F(x1))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(!(!x2 & X(x3)) -> F(x1))",
+      "G(F(x1)) W (!x2 & X(x3))",
+      "(G F x1) W (!x2 & X x3)"
+    ]
+  },
+  {
+    "id": "n038",
+    "natural_language": "It is always the case that x1 happens immediately before x2.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> X(x2))",
+    "revised_gt": "G(x1 -> X(x2))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(X(x2) -> x1)"
+    ]
+  },
+  {
+    "id": "n039",
+    "natural_language": "If x1 is true in the next step then x1 will always eventually be true.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(X(x1) & G(F(x1)))",
+    "revised_gt": "X(x1) -> G(F(x1))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n040",
+    "natural_language": "Either for every 5th time step x1 and x2 is true or for every 3rd time step x3 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "X(X(X(X(X(x1 & x2))))) | X(X(X(x3)))",
+    "revised_gt": "X(X(X(X(X(x1 & x2))))) | X(X(X(x3)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "((!(x1 & x2) & X(!(x1 & x2) & X(!(x1 & x2) & X(!(x1 & x2) & X(x1 & x2))))) & G((x1 & x2) <-> X(X(X(X(X(x1 & x2))))))) | ((!x3 & X(!x3 & X(x3))) & G(x3 <-> X(X(X(x3)))))",
+      "((x1 & x2) & G((x1 & x2) -> X X X X X (x1 & x2))) | (x3 & G(x3 -> X X X x3))",
+      "((x1 & x2) & G((x1 & x2) -> X(X(X(X(X(x1 & x2))))))) | (x3 & G(x3 -> X(X(X(x3)))))"
+    ]
+  },
+  {
+    "id": "n041",
+    "natural_language": "It always holds that x1 is true until x2 is false and x3 is true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 U (!x2 & x3)",
+    "revised_gt": "G(x1 U ((!x2) & x3))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n042",
+    "natural_language": "x1 is always true until both x2 and x3 once to be true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 U (x2 & x3)",
+    "revised_gt": "x1 U (x2 & x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n043",
+    "natural_language": "x1 is only true when x2 in the next next state is not true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 ->X(X(!x2)))",
+    "revised_gt": "G(x1 ->X(X(!x2)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n044",
+    "natural_language": "when x1 is true, x2 will eventually (but not immediately) be true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "x1 -> F(x2)",
+    "revised_gt": "G(x1 -> (X(!x2) & X(X(F(x2)))))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence. [Review 2026-11-22] Reclassified ambiguous: \"eventually (but not immediately)\" admits X!x2 & XXF x2 and XF x2.",
+    "alternative_formulas": [
+      "x1 -> F(x2)"
+    ]
+  },
+  {
+    "id": "n045",
+    "natural_language": "It's always true that if x1 is true that in the previous state x1 is false, and that x1 was true 2 states ago",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 -> (X(!x1) & X(X(x1))))",
+    "revised_gt": "G(x1 -> (Y(!x1) & Y(Y(x1))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n046",
+    "natural_language": "At any point, exactly 2 of x1, x2, and x3 have the same truth value, and the variables that have the same truth value switch at each step.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G!(x1 & x2 & x3 ) & \nG!(!x1 & !x2 & !x3 ) &\nG((x1 & x2 & !x3 )| (x1 & !x2 & x3 )| (!x1 & x2 & x3 )| (!x1 & !x2 & x3 )| (!x1 & x2 & !x3 )| (x1 & !x2 & !x3 )) & \nG((x1 & x2 & !x3 )->X((!x1 & x2 & x3 )| (x1 & !x2 & x3 ))) &G((x1 & !x2 & x3 )->X((!x1 & x2 & x3 )| (x1 & x2 & !x3 ))) &\nG((!x1 & x2 & x3 )->X((x1 & !x2 & x3 )| (!x1 & !x2 & x3 ))) &\nG((!x1 & x2 & !x3 )->X((x1 & !x2 & x3 )| (x1 & x2 & !x3 ))) & \nG((x1 & !x2 & !x3 )->X((x1 & x2 & !x3 )| (!x1 & x2 & x3 )))",
+    "revised_gt": "G((!(x1 & x2 & x3) & !(!x1 & !x2 & !x3)) & ((x1 <-> x2) -> X(!(x1 <-> x2))) & ((x1 <-> x3) -> X(!(x1 <-> x3))) & ((x2 <-> x3) -> X(!(x2 <-> x3))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n047",
+    "natural_language": "x3 is true if and only if x1 and x2 are true in the previous state and x1 and x2 are eventually true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G (x3 <-> (X(x1 & x2) & F(x1 & x2)))",
+    "revised_gt": "G(x3 <-> (Y(x1 & x2) & F(x1 & x2)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!x3 & G(X(x3) <-> (x1 & x2 & X(F(x1 & x2))))",
+      "G(X(x3) <-> ((x1 & x2) & F(x1 & x2)))",
+      "G(X(x3) <-> (x1 & x2 & X(F(x1 & x2))))"
+    ]
+  },
+  {
+    "id": "n048",
+    "natural_language": "x1 is sometimes true until x2 is true and must be false after (x1)",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "(x1 U x2) & G(x2 -> F (!x1))",
+    "revised_gt": "(x1 U x2) & G(x2 -> F (!x1))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "F(x1 & !x2 & F(x2)) & G(x2 -> X(G(!x1)))",
+      "x1 U (x2 & X G(!x1))",
+      "(!x2 U (x1 & !x2)) & G(x2 -> G(!x1))"
+    ]
+  },
+  {
+    "id": "n049",
+    "natural_language": "It always holds that after x1 is true, x2 will be true. x3 will not be true until both x1 and x2 are true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1 -> F x2) & (!x3 U (x1 & x2))",
+    "revised_gt": "G(x1 -> F x2) & (!x3 U (x1 & x2))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> X(F(x2))) & (!x3 W (x1 & x2))",
+      "G(x1 -> F(x2)) & (!x3 U (x1 & x2))",
+      "G(x1 -> F(x2)) & (!x3 W (x1 & x2))"
+    ]
+  },
+  {
+    "id": "n050",
+    "natural_language": "if (x1 and x2) is eventually true, then x1 is false until it is true. Otherwise, if x2 is eventually true, then x1 is also eventually true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1 & x2) -> (!x1 U x1) & F(x2)->F(x1)",
+    "revised_gt": "(F(x1 & x2) -> (!x1 U x1)) & (!F(x1 & x2) -> (F(x2) -> F(x1)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n051",
+    "natural_language": "Given states x1, x2, and x3: always transitioning in a cycle (ex. x1 -> x2 -> x3 -> x1 ...)",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1))",
+    "revised_gt": "G(x1->X(x2)) & G(x2->X(x3)) & G(x3->X(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n052",
+    "natural_language": "If we know that x1 will eventually be true, then we know that x2 will be true until x1 is true. Otherwise, all we know is that x3 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "F(x1)->(x2 U x1) & G(x3)",
+    "revised_gt": "(F(x1) -> (x2 U x1)) & (!F(x1) -> x3)",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "(F(x1) -> (x2 U x1)) & (!F(x1) -> G(x3))"
+    ]
+  },
+  {
+    "id": "n053",
+    "natural_language": "When x1 is true, then x3 will become true eventually after x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1->F(x3 & F(x2)))",
+    "revised_gt": "G(x1 -> F(x2 & X F(x3)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> F(x2 & X(F(x3))))",
+      "G(x1 -> F(x2 & F(x3)))"
+    ]
+  },
+  {
+    "id": "n054",
+    "natural_language": "It always holds that x2 is false if x1 is true and x2 is true if x1 is false in the next state",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G((x1->!x2) & X(!x1->X(x2)))",
+    "revised_gt": "G((x1 -> X(!x2)) & (!x1 -> X(x2)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Reclassified ambiguous: \"in the next state\" may attach to both clauses or only the second.",
+    "alternative_formulas": [
+      "G((x1->!x2) & X(!x1->X(x2)))"
+    ]
+  },
+  {
+    "id": "n055",
+    "natural_language": "If any of x1, x2, x3 is true, x4 will be true at some point of time and stay true thereafter",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3, x4 : x4",
+    "original_gt": "x1 & x2 & x3 -> X(G(x4))",
+    "revised_gt": "(x1 | x2 | x3) -> F G(x4)",
+    "changed": true,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n056",
+    "natural_language": "When x1, it cannot become x2 immediately or become x3 in less than 3 steps.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1->(X(!x2) & X(x3) & X(X(!x3))))",
+    "revised_gt": "G(x1 -> (X(!x2) & X(!x3) & X(X(!x3))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n057",
+    "natural_language": "x1 repeated flips truth values (goes from true to false and back again forever)",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 U !x1) & (!x1 U x1))",
+    "revised_gt": "G((x1 U !x1) & (!x1 U x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n058",
+    "natural_language": "if x1 is never true, then x2 and x3 will always alternate which is true, with only one being true at a time.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(!x1) -> ((x2 -> X(!x2 & x3)) & (x3 ->X(!x3 & x2)))",
+    "revised_gt": "G(!x1) -> G((x2 & !x3 & X(!x2 & x3)) | (!x2 & x3 & X(x2 & !x3)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n059",
+    "natural_language": "if x2 is true and x1 is true and x3 is true, then it eventually holds that x1 and x2 and x3 are always true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 & x2 & x3 -> F(x1) & F(x2) & F(x3)",
+    "revised_gt": "(x1 & x2 & x3) -> F(G(x1 & x2 & x3))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n060",
+    "natural_language": "if next value of x1 is false, then x2 must just transitioned from true to false, and x3 must just transitioned from false to true",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(X(!x1->((x2 & X(!x2)) & (!x3 & X(x3)))))",
+    "revised_gt": "G(X(!x1) -> ((x2 & X(!x2)) & (!x3 & X(x3))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n061",
+    "natural_language": "If at some point in time, x1 becomes true and stays true, is it always true that x1 eventually becomes true or is it eventually true that x1 is always true?",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(F(x1) -> (F(x1) | F(G(x1))))",
+    "revised_gt": "G(F(x1) -> (F(x1) | F(G(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n062",
+    "natural_language": "Amy, Barbara, and Catherine are friends who sometimes hang out in the lounge. However, there is an argument going on right now, such that some people will not hang out if certain others are there. Amy will not be present in the lounge if Catherine is there unless Barbara is also there to mediate. If Barbara and Amy are in the lounge together, Catherine will be hanging out with Barbara regardless of if they hang in the lounge of not. Eventually however, they will all hang out in the lounge together. Use x1, x2, and x3 to represent if Amy, Barbara, and Catherine are in the lounge respectively.",
+    "atomic_props": "\"Amy\" : x1, \"Barbara\" : x2, \"Catherine\" : x3",
+    "original_gt": "G(((x3 & !x2) -> !x1) & ((x1 & x2) -> x3)) & F(x1 & x2 & x3)",
+    "revised_gt": "G(((x3 & !x2) -> !x1) & ((x1 & x2) -> x3)) & F(x1 & x2 & x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n063",
+    "natural_language": "If x1 is always true, then x2 will always be true until x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1) -> G(x2) U (!x3)",
+    "revised_gt": "G(x1) -> (x2 U !x3)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n064",
+    "natural_language": "x2 and x3 will become true on the same step x1 will become true the step after x2 becomes true x4 will be true until x1 is true x2 will be true at some point",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3, x4 : x4",
+    "original_gt": "G (F(x2 & x3) & (X (x2 -> X(x1))) & G(x4 U x1) & F(x2))",
+    "revised_gt": "F(x2 & x3) & G(x2 -> X(x1)) & (x4 U x1) & F(x2)",
+    "changed": true,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n065",
+    "natural_language": "Call x1 the variable of, did I take my medicine? I try to always take my medicine on time, but sometimes I forget. However, I never forget more than once in a row.",
+    "atomic_props": "\"did I take my medicine?\" : x1",
+    "original_gt": "G(!x1 -> X(x1))",
+    "revised_gt": "F(!x1) & G(!x1 -> X(x1))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(!x1 -> X x1)",
+      "G(!x1 -> Xx1)"
+    ]
+  },
+  {
+    "id": "n066",
+    "natural_language": "Parents with high education will always have children who would also pursue education.",
+    "atomic_props": "\"Parents with high education\" : x1 , \"children who would also pursue education\": x2",
+    "original_gt": "G(x1 -> G(x2))",
+    "revised_gt": "G(x1 -> G(x2))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> x2)"
+    ]
+  },
+  {
+    "id": "n067",
+    "natural_language": "The variable x1 will be true at least once, but at some point it will never be true again",
+    "atomic_props": "x1 : x1",
+    "original_gt": "!x1 U F(x1) & X(G(!x1))",
+    "revised_gt": "F(x1) & F(G(!x1))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n068",
+    "natural_language": "if x1 is true, x2 and x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1-> !(x2 & x3))",
+    "revised_gt": "G(x1-> !(x2 & x3))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> (!x2 & !x3))"
+    ]
+  },
+  {
+    "id": "n069",
+    "natural_language": "whenever x1 is true, x2 is true until x3 is true and x3 is true if x2 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G((x1->x2 U x3) & (x2->x3))",
+    "revised_gt": "G((x1->x2 U x3) & (x2->x3))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> ((x2 U x3) & (x2 -> x3)))",
+      "G(x1 -> (x2 U x3)) & G(x2 -> x3)"
+    ]
+  },
+  {
+    "id": "n070",
+    "natural_language": "If x1's next state is true, x2 will eventually be true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "X(x1)->F(x2)",
+    "revised_gt": "X(x1)->F(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n071",
+    "natural_language": "x1 is always true and x2 is false for at least the first two time steps.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1) & X(X(!x2))",
+    "revised_gt": "G(x1) & !x2 & X(!x2)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n072",
+    "natural_language": "it is always true that x1 is true until x2 is eventually False",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 U F(x2))",
+    "revised_gt": "G(x1 U !x2)",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n073",
+    "natural_language": "If x1 is eventually true, then x2 will be true at some point after.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1) -> F(x2)",
+    "revised_gt": "F(x1) -> F(x1 & X(F(x2)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n074",
+    "natural_language": "It is always the case that when x1 and x2 are true, then sometimes x3 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G((x1 & x2) -> F x3)",
+    "revised_gt": "G((x1 & x2) -> F x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n075",
+    "natural_language": "If it's always sunny outside (x1), then the plants will always eventually grow (x2) and you will also eventually get a sunburn (x3).",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1 -> (F(x2) & F(x3)))",
+    "revised_gt": "G(x1) -> (G(F(x2)) & F(x3))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n076",
+    "natural_language": "x1 is true only when x3 is false, until the reverse is true eventually.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G((x1->!x3) U (!x1->x3))",
+    "revised_gt": "G((x1->!x3) U (!x1->x3))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "(x1 -> !x3) U (!x1 & x3)",
+      "(x1 -> !x3) U (x1 -> x3)"
+    ]
+  },
+  {
+    "id": "n077",
+    "natural_language": "The truth value of x1 alternates at each state.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1->X(!x1) | !x1->X(x1))",
+    "revised_gt": "G((x1 -> X(!x1)) & (!x1 -> X(x1)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n078",
+    "natural_language": "x1 is true in the next state, or x1 is true in all states.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(x1) | G(x1)",
+    "revised_gt": "X(x1) | G(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n079",
+    "natural_language": "x1 is always true until x2 is true or x3 is true, and x3 will be true eventually.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G(x1 U (x2 | x3) & F(x3))",
+    "revised_gt": "(x1 U (x2 | x3)) & F(x3)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n080",
+    "natural_language": "x3 is always true if x1 and x2 are true in the previous state. x3 will eventually be true.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "G((x1 & x2) ->X(x3)) & F(x3)",
+    "revised_gt": "G((x1 & x2) ->X(x3)) & F(x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n081",
+    "natural_language": "x2 is never true or x2 is true until x1 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(!x2) | G(x2 U x1)",
+    "revised_gt": "G(!x2) | (x2 U x1)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n082",
+    "natural_language": "Jack got 50 in his midterm exam but he didn't want to fail that course and Jack had 100 in his final.",
+    "atomic_props": "x1 : x1 , x2 : x2 , x3 : x3",
+    "original_gt": "x1 & x2 & X(x3)",
+    "revised_gt": "x1 & x2 & X(x3)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 & !x2 & x3",
+      "x1 & x2 & F(x3)",
+      "x1 & x2 & x3"
+    ]
+  },
+  {
+    "id": "n083",
+    "natural_language": "x1 and x2 will eventually become true at the same time.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(F(x1 & x2))",
+    "revised_gt": "F(x1 & x2)",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n084",
+    "natural_language": "Whenever the Red light is on, it turns off in the next state and on again in the state after that.",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "G (x1 ->(X(!x1) & X(X(x1))))",
+    "revised_gt": "G (x1 ->(X(!x1) & X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n085",
+    "natural_language": "The Red light is on in exactly one state, but not necessarily the first state.",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "( !x1) U (x1 & X(G (!x1)))",
+    "revised_gt": "( !x1) U (x1 & X(G (!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n086",
+    "natural_language": "The Red light cannot stay lit for three states in a row.",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "!F(x1 & X(x1 ) & X(X(x1)))",
+    "revised_gt": "!F(x1 & X(x1 ) & X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n087",
+    "natural_language": "Whenever the Red light is on, the Blue light will turn on at some point.",
+    "atomic_props": "\"Red light\" : x1, \"Blue\": x2",
+    "original_gt": "G (x1 -> F(x2))",
+    "revised_gt": "G (x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n088",
+    "natural_language": "The Red light is lit for a finite number of steps, and then never again becomes lit.",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "(x1) U (G(!x1))",
+    "revised_gt": "(x1) U (G(!x1))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "F(G(!x1))"
+    ]
+  },
+  {
+    "id": "n089",
+    "natural_language": "Whenever the Red light is on, it is off in the next state and on again in the state after that",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "revised_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n090",
+    "natural_language": "The Red light is on in exactly one state, but not necessarily the first state",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "F(x1) & G(x1 -> X(G(!x1)))",
+    "revised_gt": "F(x1) & G(x1 -> X(G(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n091",
+    "natural_language": "The Red light cannot stay on for three states in a row",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "G(x1 & X(x1) -> X(X(!x1)))",
+    "revised_gt": "G(x1 & X(x1) -> X(X(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n092",
+    "natural_language": "Whenever the Red light is on, the Blue light will be on then or at some point in the future",
+    "atomic_props": "\"Red light\" : x1, \"Blue\": x2",
+    "original_gt": "G(x1 -> x2 | F(x2))",
+    "revised_gt": "G(x1 -> x2 | F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n093",
+    "natural_language": "The Red light is on for zero or more states, and then turns off and remains off in the future",
+    "atomic_props": "\"Red light\" : x1",
+    "original_gt": "F(!x1) & G(!x1 -> X(G(!x1)))",
+    "revised_gt": "F(!x1) & G(!x1 -> X(G(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n094",
+    "natural_language": "The robot has to go to the cafe on Main street, then stop by a bank, then go to McDonald’s, but only after visiting the bank",
+    "atomic_props": "\"Cafe\" : x1, \"bank\" : x2, \"McDonald's\" : x3",
+    "original_gt": "F (x1 & F (x2)) & F (x3 & (!x3 U x2))",
+    "revised_gt": "F(x1 & X(F(x2 & X(F(x3))))) & G(x3 -> Y(O(x2)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "F(x1 & X(F(x2 & X(F(x3))))) & (!x3 U (x2 & !x3))",
+      "F(x1 & F(x2 & F(x3))) & (!x3 U x2)"
+    ]
+  },
+  {
+    "id": "n095",
+    "natural_language": "Once the pump has been turned been on, an initial pressure reading will be taken and displayed, and thereafter the displayed value for the pressure will be updated every 2 seconds.",
+    "atomic_props": "\"Pump on\" : x1, \"initial pressure reading\" : x2, \"update pressure reading\" : x3",
+    "original_gt": "G(x1 -> (X(x2) & G(X(X(x3)))))",
+    "revised_gt": "G(x1 -> (X(x2) & G(X(X(x3)))))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!x1 W (x1 & F(x2 & X(!x3 & X(x3 & G(x3 -> X(!x3 & X(x3)))))))",
+      "G(x1 -> X(x2 & X(G(x3))))",
+      "G(x1 -> (x2 & X(G(x3))))"
+    ]
+  },
+  {
+    "id": "n096",
+    "natural_language": "move to the Red",
+    "atomic_props": "\"Red room\" : x1",
+    "original_gt": "F(x1)",
+    "revised_gt": "F(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n097",
+    "natural_language": "go through blue room to green room",
+    "atomic_props": "\"blue room\" : x1, \"green room\" : x2",
+    "original_gt": "F(x1) & F(x2)",
+    "revised_gt": "F(x1 & X(F(x2)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 U x2",
+      "F(x1 & F x2)"
+    ]
+  },
+  {
+    "id": "n098",
+    "natural_language": "go to the blue room but avoid the Red room",
+    "atomic_props": "\"blue room\" : x1, \"red room\" : x2",
+    "original_gt": "F(x1) & G(!x2)",
+    "revised_gt": "F(x1) & G(!x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n099",
+    "natural_language": "go through Red or yellow to get to green",
+    "atomic_props": "\"Red room\" : x1, \"yellow room\" : x2, \"green room\" : x3",
+    "original_gt": "F(x1 | x2) & F(x3)",
+    "revised_gt": "F((x1 | x2) & X(F(x3)))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "(!x3) U ((x1 | x2) & !x3 & F(x3))",
+      "(!x3) U (x1 | x2)",
+      "!x3 W (x1 | x2)"
+    ]
+  },
+  {
+    "id": "n100",
+    "natural_language": "find science library",
+    "atomic_props": "\"science library\" : x1",
+    "original_gt": "F(x1)",
+    "revised_gt": "F(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n101",
+    "natural_language": "go to fedex office and then go to cvs",
+    "atomic_props": "\"fedex office\" : x1, \"cvs\" : x2",
+    "original_gt": "F(x1 & X F x2)",
+    "revised_gt": "F(x1 & X F x2)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "F(x1 & X(F(x2)))",
+      "F(x1 & F(x2))"
+    ]
+  },
+  {
+    "id": "n102",
+    "natural_language": "stay away from main st and find chipotle",
+    "atomic_props": "\"main st\" : x1, \"chipotle\" : x2",
+    "original_gt": "G (!x1) & F(x2)",
+    "revised_gt": "G (!x1) & F(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n103",
+    "natural_language": "stay on main st and find bookstore",
+    "atomic_props": "\"bookstore\" : x1 , \"main st\" : x2",
+    "original_gt": "F(x1) & G(x2)",
+    "revised_gt": "F(x1) & G(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n104",
+    "natural_language": "If b holds then, in the next step, c holds until a holds or always c holds.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "b -> X((c U a) | (G(c)))",
+    "revised_gt": "b -> X((c U a) | (G(c)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "b -> X(c W a)",
+      "G(b -> X(c W a))"
+    ]
+  },
+  {
+    "id": "n105",
+    "natural_language": "If b holds at some point, a has to hold somewhere beforehand.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "(F(b) -> (!b U (a & !b)))",
+    "revised_gt": "(F(b) -> (!b U (a & !b)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!b W (a & !b)",
+      "(!b) W a",
+      "!b W a"
+    ]
+  },
+  {
+    "id": "n106",
+    "natural_language": "One of the following aps will hold at all instances: a,b,c.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G( a | b | c)",
+    "revised_gt": "G( a | b | c)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n107",
+    "natural_language": "Every a is eventually followed by a e.",
+    "atomic_props": "a : a, e : e",
+    "original_gt": "G(a -> F(e))",
+    "revised_gt": "G(a -> F(e))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n108",
+    "natural_language": "It is never the case that a and b hold at the same time.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(!(a & b))",
+    "revised_gt": "G(!(a & b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n109",
+    "natural_language": "Whenever a is enabled, b is enabled three steps later.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(a -> X(X(X b)))",
+    "revised_gt": "G(a -> X(X(X b)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n110",
+    "natural_language": "e must hold everywhere until from some point on, d holds infinitely often.",
+    "atomic_props": "e : e, d : d",
+    "original_gt": "G(e U (G(F(d))))",
+    "revised_gt": "G(e U (G(F(d))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n111",
+    "natural_language": "Whenever a holds, b holds as well.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(a -> b)",
+    "revised_gt": "G(a -> b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n112",
+    "natural_language": "Both a and b hold in every time step.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(a & b)",
+    "revised_gt": "G(a & b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n113",
+    "natural_language": "a holds always and whenever b holds, c does not hold.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G(a) & G(b -> !c)",
+    "revised_gt": "G(a) & G(b -> !c)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n114",
+    "natural_language": "If it is the case that every a is eventually followed by a b, then c needs to holds infinitely often.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G(a -> F (b)) -> G(F(c))",
+    "revised_gt": "G(a -> F (b)) -> G(F(c))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n115",
+    "natural_language": "If a holds infinitely often, then b holds infinitely often as well.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(F(a)) -> G(F(b))",
+    "revised_gt": "G(F(a)) -> G(F(b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n116",
+    "natural_language": "Either a or b holds infinitely often",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(F(a)) | G(F(b))",
+    "revised_gt": "G(F(a)) | G(F(b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n117",
+    "natural_language": "a never holds from some point in time on.",
+    "atomic_props": "a : a",
+    "original_gt": "F(G(!a))",
+    "revised_gt": "F(G(!a))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n118",
+    "natural_language": "Whenever a and b do not hold, c holds eventually.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G (!(a & b) -> F(c))",
+    "revised_gt": "G (!(a & b) -> F(c))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G((!a & !b) -> F(c))"
+    ]
+  },
+  {
+    "id": "n119",
+    "natural_language": "a and b never occur at the same time but one of them holds in every time step.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(!(a & b)) & G(a | b)",
+    "revised_gt": "G(!(a & b)) & G(a | b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n120",
+    "natural_language": "Whenever the inputs a and b are the same, the outputs c and d are the same.",
+    "atomic_props": "a : a, b : b, c : c, d : d",
+    "original_gt": "G ((a <-> b) -> (c <-> d))",
+    "revised_gt": "G ((a <-> b) -> (c <-> d))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n121",
+    "natural_language": "a can only happen if b happened before",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> Y O b)",
+    "revised_gt": "G (a -> Y O b)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!a W (b & !a)",
+      "!a W b"
+    ]
+  },
+  {
+    "id": "n122",
+    "natural_language": "Once a happened, b will not happen again.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> X(G(!b)))",
+    "revised_gt": "G (a -> X(G(!b)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(a -> X(G(!b)))",
+      "G(a -> G(!b))"
+    ]
+  },
+  {
+    "id": "n123",
+    "natural_language": "a releases b",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "(b U (b & ! a)) | G(b)",
+    "revised_gt": "a R b",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n124",
+    "natural_language": "a and b will not occur at the same time",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G !(a & b)",
+    "revised_gt": "G !(a & b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n125",
+    "natural_language": "Whenever a holds and b holds in the next step, then c holds one step after b.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G (a & X(b) -> X(X(c)))",
+    "revised_gt": "G (a & X(b) -> X(X(c)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n126",
+    "natural_language": "Whenever a holds, b holds eventually from the next step on.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> X(F(b)))",
+    "revised_gt": "G (a -> X(F(b)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n127",
+    "natural_language": "a holds in every fifth step.",
+    "atomic_props": "a : a",
+    "original_gt": "a & G(a -> X(!a) & X(X(!a)) & X(X(X(!a))) & X(X(X(X(!a)))) & X(X(X(X(X(a))))))",
+    "revised_gt": "a & G(a -> X(!a) & X(X(!a)) & X(X(X(!a))) & X(X(X(X(!a)))) & X(X(X(X(X(a))))))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "X(X(X(X(a)))) & G(a -> X(!a & X(!a & X(!a & X(!a & X(a))))))",
+      "a & G(a -> X X X X X a)",
+      "a & G(a -> X(X(X(X(X(a))))))"
+    ]
+  },
+  {
+    "id": "n128",
+    "natural_language": "Either a holds infinitely often or b holds in the next step.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(F(a)) | X(b)",
+    "revised_gt": "G(F(a)) | X(b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n129",
+    "natural_language": "a will hold at all instances.",
+    "atomic_props": "a : a",
+    "original_gt": "G (a)",
+    "revised_gt": "G (a)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n130",
+    "natural_language": "Whenever a holds, b must hold in the next two steps",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> (b | X(b)))",
+    "revised_gt": "G(a -> (X(b) | X(X(b))))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "All 3 independent models agree with this ground truth. [Review 2026-11-22] Reclassified ambiguous: \"b must hold in the next two steps\": at one of the two steps or at both.",
+    "alternative_formulas": [
+      "G (a -> (b | X(b)))"
+    ]
+  },
+  {
+    "id": "n131",
+    "natural_language": "If a holds b will eventually hold",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> F(b))",
+    "revised_gt": "G (a -> F(b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n132",
+    "natural_language": "a must always hold, but if is execeeds, it allow two timestamps to recover.",
+    "atomic_props": "a : a",
+    "original_gt": "G(a | X(a) | X(X(a)))",
+    "revised_gt": "G(a | X(a) | X(X(a)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n133",
+    "natural_language": "not a holds at most two timestamps",
+    "atomic_props": "a : a",
+    "original_gt": "G(!a -> (X(!a) | X(X(a))))",
+    "revised_gt": "!F(!a & X(F(!a & X(F(!a)))))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n134",
+    "natural_language": "a can only hold every three timestamps",
+    "atomic_props": "a : a",
+    "original_gt": "G(a -> (X(!a) | X(X(!a)) | X(X(X(a)))))",
+    "revised_gt": "G(a -> (X(!a) & X(X(!a))))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n135",
+    "natural_language": "Every a is followed by a b.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G ( a -> X(b))",
+    "revised_gt": "G ( a -> X(b))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(a -> X(F(b)))",
+      "G(a -> F(b))"
+    ]
+  },
+  {
+    "id": "n136",
+    "natural_language": "Eventually a and b hold.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "F (a & b)",
+    "revised_gt": "F (a & b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n137",
+    "natural_language": "Both a and b hold eventually.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "F(a) & F(b)",
+    "revised_gt": "F(a) & F(b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n138",
+    "natural_language": "It is always the case that a is the same as b in the next step.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(a <-> X(b))",
+    "revised_gt": "G(a <-> X(b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n139",
+    "natural_language": "a holds until b holds or always a holds",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "(a U b) | G(a)",
+    "revised_gt": "(a U b) | G(a)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n140",
+    "natural_language": "The coffee machine is always ready when somebody is at the room",
+    "atomic_props": "\"Coffe machine\" : x1, \"room\" : x2",
+    "original_gt": "G(x2 -> x1)",
+    "revised_gt": "G(x2 -> x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n141",
+    "natural_language": "Lights are only on if somebody is in the room",
+    "atomic_props": "\"Lights\" : x1, \"room\" : x2",
+    "original_gt": "G(x1 -> x2)",
+    "revised_gt": "G(x1 -> x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n142",
+    "natural_language": "Globally if a holds then c is true until b.",
+    "atomic_props": "a : a, b : b, c : c",
+    "original_gt": "G(a -> (c U b))",
+    "revised_gt": "G(a -> (c U b))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n143",
+    "natural_language": "Every request r is eventually followed by a grant g",
+    "atomic_props": "\"Request\" : x1, \"grant\" : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n144",
+    "natural_language": "a and b never occur at the same time but one of them holds in every time step.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G(!(a & b)) & G(a | b)",
+    "revised_gt": "G(!(a & b)) & G(a | b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n145",
+    "natural_language": "a can only happen if b happened before.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "G (a -> Y O b)",
+    "revised_gt": "G (a -> Y O b)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!a W (b & !a)",
+      "!a W b"
+    ]
+  },
+  {
+    "id": "n146",
+    "natural_language": "a holds until b holds or always a holds.",
+    "atomic_props": "a : a, b : b",
+    "original_gt": "(a U b) | G(a)",
+    "revised_gt": "(a U b) | G(a)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n147",
+    "natural_language": "an event has to occur at most 2 times in the future.",
+    "atomic_props": "\"An event\" : p",
+    "original_gt": "!p U (p U (!p U (p U G(!p))))",
+    "revised_gt": "!F(p & X(F(p & X(F(p)))))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n148",
+    "natural_language": "A user cannot join and leave in the same state",
+    "atomic_props": "“join\" : x1, “leave” : x2",
+    "original_gt": "G!(x1 & x2)",
+    "revised_gt": "G!(x1 & x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n149",
+    "natural_language": "An object version cannot be added and removed in the same state",
+    "atomic_props": "“add\" : x1, “remove” : x2",
+    "original_gt": "G!(x1 & x2)",
+    "revised_gt": "G!(x1 & x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n150",
+    "natural_language": "A subject cannot be created and simultaneously killed. Also the subject cannot perform read or update operations in the same state in which it was created ",
+    "atomic_props": "“create\" : x1, “kill\" : x2, “read\" : x3, “update\" : x4",
+    "original_gt": "G!(x1 & (x2 | x3 | x4))",
+    "revised_gt": "G!(x1 & (x2 | x3 | x4))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n151",
+    "natural_language": "A version being updated to say v2 cannot be simultaneously read or further updated by any subject in the same state",
+    "atomic_props": "“update” : x1, ”read” : x2, ”further updated” : x3",
+    "original_gt": "G!(x1 & (x2 | x1))",
+    "revised_gt": "G(!(x1 & (x2 | x3)))",
+    "changed": true,
+    "status": "EXCLUDED (vocabulary changed)",
+    "reason": "All 3 independent models agree with this ground truth. [Review 2026-11-22] Excluded: the audit added atom x3 to the vocabulary; systems were run with the original two-atom vocabulary, so the revised reference was unreachable.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n152",
+    "natural_language": "An object cannot be created and updated in the same state",
+    "atomic_props": "“create” : x1, “update” : x2",
+    "original_gt": "G!(x1 & x2)",
+    "revised_gt": "G!(x1 & x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n153",
+    "natural_language": "An object may not be added and read in the same state ",
+    "atomic_props": "“add” : x1, “read” : x2",
+    "original_gt": "G!(x1 & x2)",
+    "revised_gt": "G!(x1 & x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n154",
+    "natural_language": "After the button is pressed, the light will turn Red until the elevator arrives at the floor and the doors open.",
+    "atomic_props": "\"Button is pressed” : x1, \"the light will turn red” : x2, \"the elevator arrives at the floor” : x3, \"the doors open” : x4",
+    "original_gt": "x1 -> X(x2 U (x3 & x4))",
+    "revised_gt": "x1 -> X(x2 U (x3 & x4))",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n155",
+    "natural_language": "if Red, must have !Red in future",
+    "atomic_props": "“red” : x1",
+    "original_gt": "F(x1 -> F(!x1))",
+    "revised_gt": "F(x1 -> F(!x1))",
+    "changed": false,
+    "status": "INTENTIONAL-CHALLENGE",
+    "reason": "Vacuous-implication-inside-quantifier misconception trap (same pattern as n000); GT is deliberately the easy-to-get-wrong-but-correct reading.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n156",
+    "natural_language": "always r, eventually b",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "(r U b) & G(r)",
+    "revised_gt": "(r U b) & G(r)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n157",
+    "natural_language": "r now, !b next",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "r & !X(b)",
+    "revised_gt": "r & !X(b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n158",
+    "natural_language": "whenever r, off/on evermore",
+    "atomic_props": "r : r",
+    "original_gt": "G(r -> X(!r & X(r)))",
+    "revised_gt": "G(r -> X(!r & X(r)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n159",
+    "natural_language": "r for all states, b for some",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "(r U b) & G(r)",
+    "revised_gt": "(r U b) & G(r)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n160",
+    "natural_language": "r now, if next !b",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "r & !X(b)",
+    "revised_gt": "X(!b) -> r",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n161",
+    "natural_language": "never r",
+    "atomic_props": "r : r",
+    "original_gt": "G(!r)",
+    "revised_gt": "G(!r)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n162",
+    "natural_language": "Whenever Red, it is off in the next state and on again in the state after that.",
+    "atomic_props": "“Red” : x1",
+    "original_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "revised_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n163",
+    "natural_language": "Red in exactly one state, not necessarily the first",
+    "atomic_props": "“Red” : x1",
+    "original_gt": "(!x1) U (x1 & X(G(!x1)))",
+    "revised_gt": "(!x1) U (x1 & X(G(!x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n164",
+    "natural_language": "Red cannot stay on 3 states in a row",
+    "atomic_props": "“Red\" : x1",
+    "original_gt": "!F(x1 & X(x1) & X(X(x1)))",
+    "revised_gt": "!F(x1 & X(x1) & X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n165",
+    "natural_language": "Whenever Red, then Blue then or later",
+    "atomic_props": "“Red\" : x1, “Blue” : x2",
+    "original_gt": "G(x1-> F(x2))",
+    "revised_gt": "G(x1-> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n166",
+    "natural_language": "r for zero or more, then !r forevermore",
+    "atomic_props": "r : r",
+    "original_gt": "(r U !r) & (G(!r -> G(!r)))",
+    "revised_gt": "(r U !r) & (G(!r -> G(!r)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n167",
+    "natural_language": "r infinitely often",
+    "atomic_props": "r : r",
+    "original_gt": "G(F(r))",
+    "revised_gt": "G(F(r))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n168",
+    "natural_language": "if Red now, then Red in 3 steps",
+    "atomic_props": "“Red” : x1",
+    "original_gt": "x1 -> X(X(X(x1)))",
+    "revised_gt": "x1 -> X(X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n169",
+    "natural_language": "r in 3 or more steps",
+    "atomic_props": "r : r",
+    "original_gt": "X(X(F(X(r))))",
+    "revised_gt": "X(X(F(X(r))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n170",
+    "natural_language": "if any r, then all b",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "F(r) -> G(b)",
+    "revised_gt": "F(r) -> G(b)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n171",
+    "natural_language": "always r and eventually b",
+    "atomic_props": "r : r, b : b",
+    "original_gt": "(r U b) & G(r)",
+    "revised_gt": "(r U b) & G(r)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n172",
+    "natural_language": "whenever r, off next on next-next",
+    "atomic_props": "r : r",
+    "original_gt": "G(r -> X(!r) & X(X(r)))",
+    "revised_gt": "G(r -> X(!r) & X(X(r)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n173",
+    "natural_language": "whenever r, cannot be next with g",
+    "atomic_props": "r : r , g : g",
+    "original_gt": "G(r -> !X(g))",
+    "revised_gt": "G(r -> !X(g))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n174",
+    "natural_language": "There are at least two states in which the Blue light is on",
+    "atomic_props": "“Blue\" : x1",
+    "original_gt": "F(b & X(F(b)))",
+    "revised_gt": "F(x1 & X(F(x1)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n175",
+    "natural_language": "Blue on in 1, off in 2, alts evermore",
+    "atomic_props": "“Blue\" : x1",
+    "original_gt": "x1 & G(x1 -> X(!x1 & X(x1)))",
+    "revised_gt": "x1 & G(x1 -> X(!x1 & X(x1)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "X(x1 & G(x1 <-> X(!x1)))",
+      "X(x1) & X(X(!x1)) & G(x1 <-> X(!x1))",
+      "x1 & G(x1 <-> X(!x1))"
+    ]
+  },
+  {
+    "id": "n176",
+    "natural_language": "Red is on exactly once.",
+    "atomic_props": "“Red\" : x1",
+    "original_gt": "!x1 U (x1 & G(!X(x1)))",
+    "revised_gt": "!x1 U (x1 & G(!X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n177",
+    "natural_language": "It is always the case that if the you dont have a passport or a ticket then you cannot board a flight next",
+    "atomic_props": "“passport\" : x1, “ticket\" : x2, \"board flight” : x3",
+    "original_gt": "G((!x1 | x2) -> X(!x3))",
+    "revised_gt": "G((!x1 | !x2) -> X(!x3))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n178",
+    "natural_language": "it is the case that if a request is sent then eventually it will be received ",
+    "atomic_props": "\"Request\" : x1, \"received\" : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n179",
+    "natural_language": "it is the case that if a request is received then next state is for it to be processed",
+    "atomic_props": "“received\" : x1, “processed\" : x2",
+    "original_gt": "G(x1 -> X(x2))",
+    "revised_gt": "G(x1 -> X(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n180",
+    "natural_language": "it is the case that if a request is processed then eventually it will be done ",
+    "atomic_props": "“processed\" : x1, “done\" : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n181",
+    "natural_language": "it is not the case that the system continually re-sends a request, but never sees it completed",
+    "atomic_props": "“request\": x1, “completed\" : x2",
+    "original_gt": "G(x1 & !x2)",
+    "revised_gt": "!(G(F(x1)) & G(!x2))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n182",
+    "natural_language": "when you are sad and not rich then you must be sad",
+    "atomic_props": "“sad\" : x1, ”rich” : x2",
+    "original_gt": "(x1 & !x2) -> X(x1)",
+    "revised_gt": "(x1 & !x2) -> X(x1)",
+    "changed": false,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n183",
+    "natural_language": "if have you have not resigned and you are sad then eventually you will be famous",
+    "atomic_props": "\"resigned\" : x1, \"sad\": x2, “famous” : x3",
+    "original_gt": "(!x1 & x2) -> F(x3 )",
+    "revised_gt": "(!x1 & x2) -> F(x3 )",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "(!x1 & x2) -> F(x3)",
+      "G((!resigned & sad) -> F(famous))",
+      "G((!x1 & x2) -> F(x3))"
+    ]
+  },
+  {
+    "id": "n184",
+    "natural_language": "if you are sad then eventually you will be happy",
+    "atomic_props": "“sad” : x1, ”happy” : x2",
+    "original_gt": "x1 -> F(x2)",
+    "revised_gt": "x1 -> F(x2)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n185",
+    "natural_language": "if you send money to your mum then eventually she will receive the money",
+    "atomic_props": "“send” : x1,”receive” : x2",
+    "original_gt": "x1 -> F(x2)",
+    "revised_gt": "x1 -> F(x2)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n186",
+    "natural_language": "if you win a lottery then you are rich",
+    "atomic_props": "\"lottery win” : x1, ”rich\" : x2",
+    "original_gt": "x1 -> x2",
+    "revised_gt": "x1 -> x2",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n187",
+    "natural_language": "if you start a lecture then you will talk until the lecture ends",
+    "atomic_props": "\"start lecture\" : x1, “talk” : x2, \"end lecture” : x3",
+    "original_gt": "x1 -> (x2 U x3)",
+    "revised_gt": "x1 -> (x2 U x3)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n188",
+    "natural_language": "if one is born then the person is alive until the person is dead",
+    "atomic_props": "“born\" : x1, “alive”: x2, “dead” : x3",
+    "original_gt": "x1 -> (x2 U x3)",
+    "revised_gt": "x1 -> (x2 U x3)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n189",
+    "natural_language": "if you send a requwest then there will be a reply until an acknowledgement is received",
+    "atomic_props": "“request\" : x1, “reply\" : x2, “acknowledgement\" : x3",
+    "original_gt": "x1 -> (x2 U x3)",
+    "revised_gt": "x1 -> (x2 U x3)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n190",
+    "natural_language": "DeviceEnabled always holds on every computation path.",
+    "atomic_props": "“DeviceEnabled\" : x1",
+    "original_gt": "G (x1)",
+    "revised_gt": "G (x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n191",
+    "natural_language": "whenever Request occurs, it will be eventually Acknowledged.",
+    "atomic_props": "“request\" : x1, “acknowledgement\" : x2",
+    "original_gt": "G (x1 -> G(F(x2)))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n192",
+    "natural_language": "from any state one will eventually get to a Restart state.",
+    "atomic_props": "“restart” : x1",
+    "original_gt": "G (F(x1))",
+    "revised_gt": "G (F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n193",
+    "natural_language": "whenever the reset button is pressed one will eventually get to the Restart state.",
+    "atomic_props": "“reset\" : x1, “restart” : x2",
+    "original_gt": "G (x1 -> G(F(x2)))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n194",
+    "natural_language": "If the door is locked, it will not open until someone unlocks it",
+    "atomic_props": "“locked\" : x1, “open” : x2, “unlocked\" : x3",
+    "original_gt": "G(x1 -> G(!x2 U x3))",
+    "revised_gt": "G(x1 -> (!x2 W x3))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n195",
+    "natural_language": "If you press ctrl-C, you will get a command line prompt",
+    "atomic_props": "\"press ctrl-C” : x1, \"get a command line prompt” : x2",
+    "original_gt": "G (x1 -> G(F(x2)))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n196",
+    "natural_language": "The saw will not run unless the safety guard is engaged",
+    "atomic_props": "\"run the saw” : x1, \"engage safety guard” : x2",
+    "original_gt": "G (x1 -> x2)",
+    "revised_gt": "G (x1 -> x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n197",
+    "natural_language": "Pressing Start will eventually result in heat",
+    "atomic_props": "\"Press start” : x1, “heat” : x2",
+    "original_gt": "G(x1 -> G(F(x2)))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n198",
+    "natural_language": "The oven doesn’t heat up until the door is closed.",
+    "atomic_props": "\"Oven heat up” : x1, \"Door closed” : x2",
+    "original_gt": "G ( !x2 -> !x1 )",
+    "revised_gt": "G ( !x2 -> !x1 )",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!x1 W x2"
+    ]
+  },
+  {
+    "id": "n199",
+    "natural_language": "An upward going lift at the second floor keeps going up if a passenger requests the fifth floor",
+    "atomic_props": "“At the second floor” :  x1, “going up” : x2, “request on fifth floor” : x3, “arrive at the fifth floor” : x4",
+    "original_gt": "G(x1 & x2 & x3 -> (x1 U x4))",
+    "revised_gt": "G((x1 & x2 & x3) -> (x2 U x4))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n200",
+    "natural_language": "If Enabled infinitely often then Running infinitely often",
+    "atomic_props": "“enable\" : x1 , “running\" : x2",
+    "original_gt": "G(F(x1)) -> G(F(x2))",
+    "revised_gt": "G(F(x1)) -> G(F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n201",
+    "natural_language": "Eventually the state becomes permanently Done",
+    "atomic_props": "\"State done” : x1",
+    "original_gt": "F(G(x1))",
+    "revised_gt": "F(G(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n202",
+    "natural_language": "DeviceEnabled holds infinitely often along every path",
+    "atomic_props": "“DeviceEnabled\" : x1",
+    "original_gt": "G(F(x1))",
+    "revised_gt": "G(F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n203",
+    "natural_language": "It is impossible to get to a state where started holds, but ready does not hold",
+    "atomic_props": "\"start state” : x1, \"ready state” : x2",
+    "original_gt": "G!(x1 & !x2)",
+    "revised_gt": "G!(x1 & !x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n204",
+    "natural_language": "For any state, if a request (of some resource) occurs, then it will eventually be acknowledged",
+    "atomic_props": "“request\" : x1, “acknowledgement\" : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n205",
+    "natural_language": "A certain process is enabled infinitely often on every computation path",
+    "atomic_props": "\"A process is enabled” : x1",
+    "original_gt": "G(F(x1))",
+    "revised_gt": "G(F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n206",
+    "natural_language": "Whatever happens, a certain process will eventually be permanently deadlocked",
+    "atomic_props": "\"A deadlock process” : x1",
+    "original_gt": "F(G(x1))",
+    "revised_gt": "F(G(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n207",
+    "natural_language": "If the process is enabled infinitely often, then it runs infinitely often",
+    "atomic_props": "\"An enabled process” : x1, \"the process run” : x2",
+    "original_gt": "G(F(x1)) -> G(F(x2))",
+    "revised_gt": "G(F(x1)) -> G(F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n208",
+    "natural_language": "An upwards travelling lift at the second floor does not change its direction when it has passengers wishing to go to the fifth floor",
+    "atomic_props": "“At the second floor” :  x1, “going up” : x2, “button pressed for fifth floor” : x3, “arrive at the fifth floor” : x4",
+    "original_gt": "G (x1 & x2 & x3 -> (x2 U x4))",
+    "revised_gt": "G (x1 & x2 & x3 -> (x2 U x4))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n209",
+    "natural_language": "the robot should “always eventually” reach (always return to) region A, and also always eventually reach region B",
+    "atomic_props": "\"region A\" : x1, \"region B\" : x2",
+    "original_gt": "G(F(x1)) &G(F(x2))",
+    "revised_gt": "G(F(x1)) &G(F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n210",
+    "natural_language": " the robot is not in B, or, if it is, in the next state it will not be in B until it has been to A.",
+    "atomic_props": "A : x1, B : x2",
+    "original_gt": "G(x2->X(!x2 U x1))",
+    "revised_gt": "G(x2->X(!x2 U x1))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "!x2 | X(!x2 U x1)"
+    ]
+  },
+  {
+    "id": "n211",
+    "natural_language": "If a TSAFE command is sent to an aircraft, controller/AutoResolver should then hand off the control of this aircraft",
+    "atomic_props": "\"Send TSAFE command” : x1, \"hand off controller” : x2",
+    "original_gt": "G (x1 -> X(x2))",
+    "revised_gt": "G (x1 -> X(x2))",
+    "changed": false,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n212",
+    "natural_language": "Always make coffee at 7am on weekdays",
+    "atomic_props": "\"make coffee” : x1, “7am\" : x2, “weekdays” : x3",
+    "original_gt": "G(x3 & x2 -> x1)",
+    "revised_gt": "G(x3 & x2 -> x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n213",
+    "natural_language": "x1 will hold eventually after the fourth time step",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(X(X(X(F(x1)))))",
+    "revised_gt": "X(X(X(X(F(x1)))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n214",
+    "natural_language": "It always holds that, if x1 is true x2 will eventually be true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> F(x2))",
+    "revised_gt": "G(x1 -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n215",
+    "natural_language": "It always holds that whenever x1 is true, it is false in the next state, and x1 is true in the state after the next.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "revised_gt": "G(x1 -> X(!x1) & X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n216",
+    "natural_language": "It eventually holds that x1 is true, and it always holds that x2 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1) & G(!x2)",
+    "revised_gt": "F(x1) & G(!x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n217",
+    "natural_language": "It always holds that when x1 is true then in the next state x1 is false until x2 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 -> X(!x1 U x2))",
+    "revised_gt": "G(x1 -> X(!x1 U x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n218",
+    "natural_language": "It eventually holds that if x1 is true then it always holds that x2 is true.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1 -> G(x2))",
+    "revised_gt": "F(x1 -> G(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n219",
+    "natural_language": "There is eventually a state in which x1 holds, and in that state and all after, x2 does not hold.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1 & G(!x2))",
+    "revised_gt": "F(x1 & G(!x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n220",
+    "natural_language": "if x1 will happen at some point in the future, x2 will always holds",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x1) -> G(x2)",
+    "revised_gt": "F(x1) -> G(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n221",
+    "natural_language": "it is always the case that x1 is false and eventually x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(!x1 & F(x1))",
+    "revised_gt": "G(!x1 & F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n222",
+    "natural_language": "It always holds that if x1 is true, x1 will be false at the next state, and it is always true that if x1 is false, x1 will be true at the next state",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 -> X(!x1)) & G(!x1 -> X(x1))",
+    "revised_gt": "G(x1 -> X(!x1)) & G(!x1 -> X(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n223",
+    "natural_language": "it is always the case that in the next state x1 is true if and only if x2 is true if and only if in the next state x2 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(X(x1) <-> (x2 <-> X(!x2)))",
+    "revised_gt": "G(X(x1) <-> (x2 <-> X(!x2)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n224",
+    "natural_language": "if x1 is true in the current state, then it is true in the next, and true in the state after, and false in the state after that",
+    "atomic_props": "x1 : x1",
+    "original_gt": "x1 -> (X(x1) & X(X(x1)) & X(X(X(!x1))))",
+    "revised_gt": "x1 -> (X(x1) & X(X(x1)) & X(X(X(!x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n225",
+    "natural_language": "It always holds that if x1 is true at some state, then x1 is false following at the next state.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 -> X(!x1))",
+    "revised_gt": "G(x1 -> X(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n226",
+    "natural_language": "it is always the case that x1 is true until x1 is false and eventually x1 is false until x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 U !x1) & (F(!x1 U x1)) )",
+    "revised_gt": "G((x1 U !x1) & (F(!x1 U x1)) )",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n227",
+    "natural_language": "eventually if x1 is true then in the state after the next state it is always the case that x1 is false or x1 is false forever",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(x1->(X(X(G(!x1)))) | G(!x1))",
+    "revised_gt": "F(x1->(X(X(G(!x1)))) | G(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n228",
+    "natural_language": "It is always the case that if x1 and x2 are true until at some point x3 becomes true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G((x1 & x2) U x3)",
+    "revised_gt": "G((x1 & x2) U x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n229",
+    "natural_language": "eventually at some point after x1 is true it will eventually be true again",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(F(x1))",
+    "revised_gt": "F(x1 & X(F(x1)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n230",
+    "natural_language": "eventually it is always the case that if x1 is true then in the next state x1 is false and always if x1 is false then in the next state x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(G(x1->X!x1) & G(!x1->X(x1)))",
+    "revised_gt": "F(G(x1->X!x1) & G(!x1->X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n231",
+    "natural_language": "x1 always happen until we reach a state in which x2 happen and x2 happen in two states after.",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "x1 U (x2 & X(X(x2)))",
+    "revised_gt": "x1 U (x2 & X(X(x2)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n232",
+    "natural_language": "It always holds that either x1 is always true or x1 is eventually false.",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(G(x1) | F(!x1))",
+    "revised_gt": "G(G(x1) | F(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n233",
+    "natural_language": "it is always the case that x1 or x2 are true and x1 is true until x2 is true and x2 is true until x1 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 | x2) & x1 U x2 & x2 U x1",
+    "revised_gt": "G((x1 | x2) & (x1 U x2) & (x2 U x1))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Reclassified ambiguous: \"always\" may scope over all three conjuncts or only the first.",
+    "alternative_formulas": [
+      "G(x1 | x2) & x1 U x2 & x2 U x1"
+    ]
+  },
+  {
+    "id": "n234",
+    "natural_language": "it is always the case that if x1 is true then the after that x2 or x3 will be true and always if x1 is true then x2 or x3 will be false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(x1 -> X(x2 | x3)) & G(x1-> (!x2 & !x3))",
+    "revised_gt": "G(x1 -> X(x2 | x3)) & G(x1-> (!x2 & !x3))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 -> X F(x2 | x3)) & G(x1 -> (!x2 | !x3))",
+      "G(x1 -> X(x2 | x3)) & G(x1 -> (!x2 | !x3))",
+      "G(x1 -> X(x2 | x3)) & G(x1 -> !(x2 | x3))"
+    ]
+  },
+  {
+    "id": "n235",
+    "natural_language": "eventually if x2 is true then x2 is false until x1 and x3 are true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "F(x2) -> !x2 U (x1 & x3)",
+    "revised_gt": "F(x2 -> (!x2 U (x1 & x3)))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n236",
+    "natural_language": "it is not the case that eventually x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "!F(!x1)",
+    "revised_gt": "!F(!x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n237",
+    "natural_language": "it is always the case that x1 is true and always x2 is true until x1 is true and eventually x2 remain true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 & (G(x2) U x1) & F(x2))",
+    "revised_gt": "G(x1 & (G(x2) U x1) & F(x2))",
+    "changed": false,
+    "status": "AMBIGUOUS (defective-NL)",
+    "reason": "Sentence is grammatically broken/tangled; no confident single reading exists.",
+    "alternative_formulas": [
+      "G((x1 & G(x2)) U (x1 & F(G(x2))))",
+      "G(x1 & (x2 U x1) & F(G(x2)))"
+    ]
+  },
+  {
+    "id": "n238",
+    "natural_language": "it is always the case that x1 is true and x2 us false and eventaully x3 is true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(x1& !x2) & F(x3)",
+    "revised_gt": "G(x1& !x2) & F(x3)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 & !x2 & F(x3))"
+    ]
+  },
+  {
+    "id": "n239",
+    "natural_language": "it is always the case that eventually if x1 is true then eventually always x1 will be true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(F(x1)) -> F(G(x1))",
+    "revised_gt": "G(F(x1)) -> F(G(x1))",
+    "changed": false,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n240",
+    "natural_language": "if x1 is true and x2 is false then eventually x1 is false until x2 happens",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "x1 & !x2 -> F(!x1 U x2 )",
+    "revised_gt": "x1 & !x2 -> F(!x1 U x2 )",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G((x1 & !x2) -> F(!x1 U x2))",
+      "(x1 & !x2) -> F(!x1 U x2)"
+    ]
+  },
+  {
+    "id": "n241",
+    "natural_language": "if eventually x1 and 2 is true then always if x1 is true then x2 is true and if x2 is true then x1 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "(F(x1 & x2) -> G((x1 -> x2) & (x2 -> x1)))",
+    "revised_gt": "(F(x1 & x2) -> G((x1 -> x2) & (x2 -> x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n242",
+    "natural_language": "it is not the case that always x1 is true until always x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "!(G(x1)) U G(!x1)",
+    "revised_gt": "!(G(x1) U G(!x1))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n243",
+    "natural_language": "eventually if x1 is true then always x1 is true until x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(x1) -> G(x1 U !x1)",
+    "revised_gt": "F((x1) -> G((x1) U (!x1)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n244",
+    "natural_language": "it is always the case that if x1 is true then in the next state x1 is false and if x1 is false then in the next state x1 will be true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 -> X(!x1)) & (!x1 -> X(x1)))",
+    "revised_gt": "G((x1 -> X(!x1)) & (!x1 -> X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n245",
+    "natural_language": "it is always the case thate eventually in the next state x1 will be true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(F(X(x1)))",
+    "revised_gt": "G(F(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n246",
+    "natural_language": "it is always the caswe that x1 is true and it is always the caswe that x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1) & G(!x1)",
+    "revised_gt": "G(x1) & G(!x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n247",
+    "natural_language": "if the state after the next state x1 is true then in the next state x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(X(x1))->X(x1)",
+    "revised_gt": "X(X(x1))->X(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n248",
+    "natural_language": "eventually x1 is true and it is always the case that x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(x1 & G(!x1))",
+    "revised_gt": "F(x1 & G(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n249",
+    "natural_language": "it is always the case that eventually x2 is true until in the next state x1 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(F(x2) U X(x1))",
+    "revised_gt": "G(F(x2) U X(x1))",
+    "changed": false,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n250",
+    "natural_language": "in the next state, it is always the case that if x1 is true then eventually x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(G(x1)) -> F(x1)",
+    "revised_gt": "X(G(x1)) -> F(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n251",
+    "natural_language": "x3 is true until x1 is true or x3 is always true and eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "x3 U ((x1 | G(x3)) & F(x2))",
+    "revised_gt": "x3 U ((x1 | G(x3)) & F(x2))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "(x3 U x1) | (G(x3) & F(x2))",
+      "(x3 W x1) & F(x2)"
+    ]
+  },
+  {
+    "id": "n252",
+    "natural_language": "if x1 is true, x1 must be true in the next state",
+    "atomic_props": "x1 : x1",
+    "original_gt": "x1 -> X(x1)",
+    "revised_gt": "x1 -> X(x1)",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n253",
+    "natural_language": "eventually it is always the case that if x1 is true then in the next state x1 and in the state after the states x1 is false and always if x1 is false then in the next state x1 is false and then state after the next state is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(G(x1 -> X(x1) & X(X(!x1))) & G(!x1->X(!x1) & X(X(x1))))",
+    "revised_gt": "F(G(x1 -> X(x1) & X(X(!x1))) & G(!x1->X(!x1) & X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n254",
+    "natural_language": "if x1 is true then it is always the case the x2 is false and eventually x1 is false until x1 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "(x1 -> G(!x2 & F(!x1 U x1)))",
+    "revised_gt": "(x1 -> G(!x2 & F(!x1 U x1)))",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 -> G(!x2 & F(!x1 U x1))",
+      "x1 -> ((G(!x2) & F(!x1)) U x1)",
+      "x1 -> (G(!x2) & F(!x1 U x1))"
+    ]
+  },
+  {
+    "id": "n255",
+    "natural_language": "it is always the case that x1 is true until x1 is flase and x1 is false until x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(x1 U !x1 & !x1 U x1)",
+    "revised_gt": "G(x1 U !x1 & !x1 U x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n256",
+    "natural_language": "eventually x1 is true if and only if in the next state x2 is false or it is always the case that x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F((x1 <-> X(!x2)) | G(x2))",
+    "revised_gt": "F(x1) <-> (X(!x2) | G(x2))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Reclassified ambiguous: \"eventually\" may scope over x1 alone or the whole biconditional.",
+    "alternative_formulas": [
+      "F((x1 <-> X(!x2)) | G(x2))"
+    ]
+  },
+  {
+    "id": "n257",
+    "natural_language": "it is always the case that if x2 is true and then it is not the case that eventually x1 is true and if x3 is true then it is not the case that eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(x2 -> !F(x1) & x3 -> !F(x2))",
+    "revised_gt": "G((x2 -> !F(x1)) & (x3 -> !F(x2)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n258",
+    "natural_language": "eventually it is always the case that x1 is true until x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(G(x1 U x2))",
+    "revised_gt": "F(G(x1 U x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n259",
+    "natural_language": "if x1 and x2 are true then in the next state x3 is true and in the state after the next state x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "(x1 & x2) -> (X(x3) & X(X(!x3)))",
+    "revised_gt": "(x1 & x2) -> (X(x3) & X(X(!x3)))",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n260",
+    "natural_language": "if x1 is true then in the next state x1 is true and if in the next state x1 is true then it is the case that in the state after the next state x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "(x1 -> X(x1)) & (X(x1) -> X(X(x1)))",
+    "revised_gt": "(x1 -> X(x1)) & (X(x1) -> X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n261",
+    "natural_language": "if x1 is true then eventually x2 is true until x1 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "x1 -> F(x2 U !x1)",
+    "revised_gt": "x1 -> F(x2 U !x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n262",
+    "natural_language": "if the state after the next state after the next state x1 is true then eventually x2 is false and x3 is true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "X(X(X(x1))) -> (F(!x2) & x3)",
+    "revised_gt": "X(X(X(x1))) -> F(!x2 & x3)",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Reclassified ambiguous: \"eventually x2 is false and x3 is true\": F over both conjuncts or only the first.",
+    "alternative_formulas": [
+      "X(X(X(x1))) -> (F(!x2) & x3)"
+    ]
+  },
+  {
+    "id": "n263",
+    "natural_language": "it is always the case that x1 is true until x2 isn true and it is always the case that x1 and x2 are false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 U x2) & G(!(x1 & x2))",
+    "revised_gt": "G(x1 U !x2) & G(!x1 & !x2)",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(x1 U x2) & G(!x1 & !x2)",
+      "G(x1 U (x2 & G(!x1 & !x2)))"
+    ]
+  },
+  {
+    "id": "n264",
+    "natural_language": "it is always the case that eventually the state after the next state after the next state x1is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(F(X(X(X(x1)))))",
+    "revised_gt": "G(F(X(X(X(x1)))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n265",
+    "natural_language": "it is always the case that if x1 is true then x2 is false and if x2 is tue then x1 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G((x1 -> ! x2) & (x2 -> ! x1))",
+    "revised_gt": "G((x1 -> ! x2) & (x2 -> ! x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n266",
+    "natural_language": "it is always the case that if the state after the next state after the next state x1 is true then x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(X(X(X(x1))) -> x2)",
+    "revised_gt": "G(X(X(X(x1))) -> x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n267",
+    "natural_language": "eventually, it is always the case that x1 is eventually true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(G(F(x1)))",
+    "revised_gt": "F(G(F(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n268",
+    "natural_language": "it is always the case that if in the next state x1 is false then x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(X(!x1) -> x1)",
+    "revised_gt": "G(X(!x1) -> x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n269",
+    "natural_language": "it is always the case that if x1 is true then x2 is false and x3 is false and it is always the case that if x2 or x3 is true then x1 is false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(x1->!x2 & !x3) & G(x2 | x3 -> !x1)",
+    "revised_gt": "G(x1->!x2 & !x3) & G(x2 | x3 -> !x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n270",
+    "natural_language": "it is always the case that if x1 is true then in the next state x2 is true and in the state after the next state x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(x1 -> (X(x2) & X(X(!x3))))",
+    "revised_gt": "G(x1 -> (X(x2) & X(X(!x3))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n271",
+    "natural_language": "it is always the case that if eventually x1 is true then in the next state x1 is false and if x2 is true then x2 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(F(x1 -> X(!x1)) & x2 -> !x2)",
+    "revised_gt": "G (((F (x1)) -> (X (!(x1)))) & ((x2) -> (!(x2))))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G((F(x1) -> X(!x1)) & (x2 -> !x2))",
+      "G((F(x1) -> X(!x1)) & (x2 -> X(!x2)))",
+      "G(F(x1) -> (X(!x1) & (x2 -> !x2)))"
+    ]
+  },
+  {
+    "id": "n272",
+    "natural_language": "it is always the case that is x1 is false then it is always the case that x1 is true or eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(!x1) -> (G(x1) | F(x2))",
+    "revised_gt": "G((!x1) -> (G(x1) | F(x2)))",
+    "changed": true,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n273",
+    "natural_language": "it is always the case that if x1 is always true then eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(G(x1) -> F(x2))",
+    "revised_gt": "G(G(x1) -> F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n274",
+    "natural_language": "x1 is true until x2 happens to be true or it is always the case that if x1 is true then in the next state x1 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "(x1 U x2) | G(x1 -> X(!x1))",
+    "revised_gt": "(x1 U x2) | G(x1 -> X(!x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n275",
+    "natural_language": "is it always the case that in the next state x1 is true and eventually if x1 is true then x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(X(x1) & F(x1 -> x2))",
+    "revised_gt": "G(X(x1) & F(x1 -> x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n276",
+    "natural_language": "if in the next state x1 is false until x1 is true then eventually x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "X(!x1 U x1) -> F(!x1)",
+    "revised_gt": "X(!x1 U x1) -> F(!x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n277",
+    "natural_language": "if eventually x2 and x1 is true then x1 is true until x2 happens to be true or in the next state x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "F(x2 & x1) -> (x1 U x2) | (X(x2))",
+    "revised_gt": "F(x2 & x1) -> (x1 U x2) | (X(x2))",
+    "changed": false,
+    "status": "VALID (models wrong)",
+    "reason": "Models share a bias (dropped qualifier, over/under-generalization, or default \"eventually\" reading) that is wrong for this specific sentence.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n278",
+    "natural_language": "if x1 is true then eventually it is always the case that in the next state x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "x1 -> F(G(x1))",
+    "revised_gt": "x1 -> F(G(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n279",
+    "natural_language": "if eventually x1,x2 and x3 is true then x4 is true and if it is not the case that eventually x1,x2 and x3 is true then x4 is false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3, x4: x4",
+    "original_gt": "x4 <-> F(x1 & x2 & x3)",
+    "revised_gt": "x4 <-> F(x1 & x2 & x3)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n280",
+    "natural_language": "it is always the case that if x1 is false then x2 is false and if x2 is false then x1 is false. and eventually x1 and x2 are true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(((!x1) -> (!x2)) & ((!x2)->(!x1))) & F(x1 & x2)",
+    "revised_gt": "G(((!x1) -> (!x2)) & ((!x2)->(!x1))) & F(x1 & x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n281",
+    "natural_language": "in the next state if x1 is true then in the state after the next state after the next state x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "X(x1)->X(X(X(x2)))",
+    "revised_gt": "X(x1 -> X(X(X(x2))))",
+    "changed": true,
+    "status": "CORRECTED",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n282",
+    "natural_language": "it is always the case that x1 is true and x2 is false and if x1 is true x2 cannot be true in the same state then it is always the case that x2 is false",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 & !x2)",
+    "revised_gt": "G(x1 & !x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n283",
+    "natural_language": "eventually it is always the case that x1 is true or it is always the case that eventually x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(G(x1)) | G(F(x1))",
+    "revised_gt": "F(G(x1)) | G(F(x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n284",
+    "natural_language": "if x1 is true then eventually x1 is false and if x1 is false then eventually x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G((x1 -> F !x1) & (!x1 -> F x1))",
+    "revised_gt": "G((x1 -> F !x1) & (!x1 -> F x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n285",
+    "natural_language": "x1 is true if and only if x2 is true until it is the case that x1 is until x3 is true",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "(x1 <-> x2) U (x1 U x3)",
+    "revised_gt": "x1 <-> (x2 U (x1 U x3))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "Verified annotation/semantic error -- see GT_AUDIT_PASS2_BUCKET_*.md for full reasoning. [Review 2026-11-22] Reclassified ambiguous: nested \"until ... until\" with \"if and only if\" has more than one parse.",
+    "alternative_formulas": [
+      "(x1 <-> x2) U (x1 U x3)"
+    ]
+  },
+  {
+    "id": "n286",
+    "natural_language": "it is always the case that x1 and x2 are false and it is always the case that x1 or x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(!(x1 & x2)) & G(x1 | x2)",
+    "revised_gt": "G(!(x1 & x2)) & G(x1 | x2)",
+    "changed": false,
+    "status": "AMBIGUOUS (defective-NL)",
+    "reason": "All 3 independent models agree with this ground truth. [Review 2026-11-22] Reclassified ambiguous (defective NL): read literally, \"x1 and x2 are false\" plus \"x1 or x2 is true\" is contradictory (the audit's G(!x1 & !x2) & G(x1 | x2), unsatisfiable); the source reference reads it as \"not both\" (exactly one). Source reference retained, row excluded.",
+    "alternative_formulas": [
+      "G(!x1 & !x2) & G(x1 | x2)"
+    ]
+  },
+  {
+    "id": "n287",
+    "natural_language": "it is always the case that x1 or x2 is true and in the next state it is always the case that x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(x1 | x2) & X(G(x2))",
+    "revised_gt": "G(x1 | x2) & X(G(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n288",
+    "natural_language": "if it is always the case that x1 is false and in the next state x1 is true then in the next state eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G((!x1 & X(x1)) -> X(F(x2)))",
+    "revised_gt": "(G(!x1 & X(x1))) -> X(F(x2))",
+    "changed": true,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "G(!x1 & X(x1)) -> X(F(x2))",
+      "G((!x1 & X x1) -> X(F x2))",
+      "G((!x1 & X x1) -> X F x2)"
+    ]
+  },
+  {
+    "id": "n289",
+    "natural_language": "it is always the case that eventually x1 is true or eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(F(x1) | F(x2))",
+    "revised_gt": "G(F(x1) | F(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n290",
+    "natural_language": "if x1 is true then in the next state x1 is false and eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "x1 -> X(!x1) & F(x2)",
+    "revised_gt": "x1 -> X(!x1) & F(x2)",
+    "changed": false,
+    "status": "AMBIGUOUS",
+    "reason": "English genuinely admits more than one non-equivalent formalization; retained, alternatives recorded.",
+    "alternative_formulas": [
+      "x1 -> (X(!x1) & F(x2))",
+      "G(x1 -> (X(!x1) & F(x2)))",
+      "G(x1 -> X(!x1 & F(x2)))"
+    ]
+  },
+  {
+    "id": "n291",
+    "natural_language": "if eventually x1 is true then it is always the case that x1 is true",
+    "atomic_props": "x1 : x1",
+    "original_gt": "F(x1) -> G(x1)",
+    "revised_gt": "F(x1) -> G(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n292",
+    "natural_language": "it is always the case that eventually if x1 is true then in the next state x2 is true until x3 is false",
+    "atomic_props": "x1 : x1 , x2 : x2, x3 : x3",
+    "original_gt": "G(F(x1 -> X(x2 U !x3)))",
+    "revised_gt": "G(F(x1 -> X(x2 U !x3)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n293",
+    "natural_language": "it is always the case that eventually if x1 is true then x1 is false",
+    "atomic_props": "x1 : x1",
+    "original_gt": "G(F(x1 -> !x1))",
+    "revised_gt": "G(F(x1 -> !x1))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n294",
+    "natural_language": "it is always the case that eventually it is always the case that x1 is true and eventually it is always the case that eventually x2 is true",
+    "atomic_props": "x1 : x1 , x2 : x2",
+    "original_gt": "G(F(G(x1))) & F(G(F(x2)))",
+    "revised_gt": "G(F(G(x1))) & F(G(F(x2)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n295",
+    "natural_language": "if Red is initially lit, then it is also lit after three steps",
+    "atomic_props": "“red\" : x1",
+    "original_gt": "x1 -> X(X(X(x1)))",
+    "revised_gt": "x1 -> X(X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n296",
+    "natural_language": "Red is lit after 3 or more steps",
+    "atomic_props": "“red\" : x1",
+    "original_gt": "X(X(F(X(x1))))",
+    "revised_gt": "X(X(F(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n297",
+    "natural_language": "if Red is eventually lit then Blue is always lit",
+    "atomic_props": "“red” : x1, “blue” : x2",
+    "original_gt": "F(x1) -> G(x2)",
+    "revised_gt": "F(x1) -> G(x2)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n298",
+    "natural_language": "if Red is initially lit, then it is also lit after three steps",
+    "atomic_props": "“red” : x1",
+    "original_gt": "x1 -> X(X(X(x1)))",
+    "revised_gt": "x1 -> X(X(X(x1)))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n299",
+    "natural_language": "Blue is eventually lit and Red is always lit",
+    "atomic_props": "“red” : x1, “blue” : x2",
+    "original_gt": "(x1 U x2) & G(x1)",
+    "revised_gt": "(x1 U x2) & G(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n300",
+    "natural_language": "whenever Red is lit, it turns off in the next state and on again in the state after that",
+    "atomic_props": "“red” : x1",
+    "original_gt": "G(x1 -> (X(!x1) & X(X(x1))))",
+    "revised_gt": "G(x1 -> (X(!x1) & X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n301",
+    "natural_language": "If the engine is on, the engine will be on 3 states from now",
+    "atomic_props": "\"Engine on” : x1",
+    "original_gt": "x1 -> X(X(X(x1)))",
+    "revised_gt": "x1 -> X(X(X(x1)))",
+    "changed": false,
+    "status": "VALID (intentional-convention)",
+    "reason": "Bare-conditional row matching this corpus's established \"if\"=one-shot / \"whenever\"=global convention; models default to a durable-rule reading regardless of that convention.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n302",
+    "natural_language": "After two states have passed, eventually the Engine after these the next state will be on.",
+    "atomic_props": "\"Engine on” : x1",
+    "original_gt": "X(X(F(X(x1))))",
+    "revised_gt": "X(X(F(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n303",
+    "natural_language": "If the engine eventually turns on, then the light is always on.",
+    "atomic_props": "\"Engine on” : x1, “light on\" : x2",
+    "original_gt": "(F(x1)) -> (G(x2))",
+    "revised_gt": "(F(x1)) -> (G(x2))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n304",
+    "natural_language": "the engine will be on until the light turns on, and the engine is always on",
+    "atomic_props": "\"Engine on” : x1, \"Light on” : x2",
+    "original_gt": "((x1) U (x2)) & G(x1)",
+    "revised_gt": "((x1) U (x2)) & G(x1)",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  },
+  {
+    "id": "n305",
+    "natural_language": "If the engine is on, then in the next state the engine is not on and two states later it turns back on.",
+    "atomic_props": "\"Engine on” : x1",
+    "original_gt": "G(x1 -> (X(!x1 ) & X(X(x1))))",
+    "revised_gt": "G(x1 -> (X(!x1 ) & X(X(x1))))",
+    "changed": false,
+    "status": "KEEP",
+    "reason": "All 3 independent models agree with this ground truth.",
+    "alternative_formulas": []
+  }
+]
