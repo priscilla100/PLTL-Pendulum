@@ -1,4 +1,4 @@
-# Artifact: Coverage vs. Selection in NL-to-LTL Translation
+# Coverage vs. Selection in NL-to-LTL Translation
 
 This folder holds everything needed to check the paper's numbers: data, frozen candidate pools,
 every per-row output, and scripts that recompute the tables. Datasets are described in full in
